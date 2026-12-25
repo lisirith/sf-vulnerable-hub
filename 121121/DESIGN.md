@@ -12,4 +12,4 @@ Dates show when a source was last confirmed. Never label a shelter as having bed
 
 Amber notices say what a visitor should do: a closing with its dates, a holiday, or details we could not confirm. A place closed today moves to the end of its list. Extra bad-weather shelter comes first while it is open (blue), because it needs no waitlist. On city holidays never claim that a place with ordinary hours is open.
 
-The daily check may publish only facts it read on the official page and could validate. When in doubt it keeps the published value, warns the visitor to call, and asks a person.
+The daily check may publish only facts it read on the official page and could validate. When in doubt it keeps the published value, warns the visitor to call, and asks a person. A place nobody could confirm for over a month says when it was last confirmed. A site that asks for proof of being human is left alone, never worked around.

@@ -19,7 +19,7 @@ const URLS = {
    One request at a time per site with a pause between, different sites in parallel. A site that answers with a
    bot check does not want to be read from here: it is left alone for the rest of the run, never worked around. */
 function makeReader(options) {
-  const o = Object.assign({ fetch: globalThis.fetch, pause: 300, timeout: 20000, retryWait: 3000 }, options);
+  const o = Object.assign({ fetch: globalThis.fetch, pause: Number(process.env.SF_TEST_PAUSE || 300), timeout: 20000, retryWait: 3000 }, options);
   const cache = new Map(), lanes = new Map(), walls = new Map(), wait = ms => new Promise(r => setTimeout(r, ms));
   async function once(url) {
     const res = await o.fetch(url, { headers: { 'User-Agent': AGENT, Accept: 'text/html,application/json;q=0.9,*/*;q=0.8', 'Accept-Language': 'en-US,en' }, redirect: 'follow', signal: AbortSignal.timeout(o.timeout) });

@@ -1,14 +1,11 @@
 'use strict';
 // Exercises the daily check offline. The samples keep the wording and layout the official pages had on
 // 24 December 2026; each test changes one thing and looks at what the tool decides.
-const test = require('node:test'), assert = require('node:assert/strict'), fs = require('node:fs'), path = require('node:path');
-const T = require('../tools/lib/text.cjs'), S = require('../tools/lib/sources.cjs'), { run, tidyHours, sameHours, validHours, validPhone } = require('../tools/lib/check.cjs'), Issue = require('../tools/report-issue.cjs');
-const fixture = name => JSON.parse(fs.readFileSync(path.join(__dirname, 'fixtures', name), 'utf8'));
+const test = require('node:test'), assert = require('node:assert/strict');
+const T = require('../tools/lib/text.cjs'), S = require('../tools/lib/sources.cjs'), R = require('../tools/lib/report.cjs'), { run, tidyHours, sameHours, validHours, validPhone } = require('../tools/lib/check.cjs'), Issue = require('../tools/report-issue.cjs'), Home = require('../tools/home-check.cjs');
+const { fixture, body, rawFood } = require('./helpers.cjs');
 const PAGES = fixture('official-pages.json'), DIR = fixture('directory.json');
 const U = Object.assign({}, S.URLS), url = id => DIR.data.resources.find(r => r.id === id).sources[0].url;
-const escape = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
-const body = p => (p.raw ? p.raw : p.cards ? p.cards.map(c => '<li class="usa-card__container item-list">' + c + '</li>').join('') + '<p>x</p>'.repeat(10) : p.page ? '<script id="__NEXT_DATA__" type="application/json">' + JSON.stringify({ props: { pageProps: { page: Object.assign({ pad: Array(8).fill('.') }, p.page) } } }) + '</script>' : p.lines.concat(Array(8).fill('.')).map(l => '<p>' + escape(l) + '</p>').join(''));
-const rawFood = (places, generated) => JSON.stringify({ generated_at: generated, sites: places.map(p => ({ id: p.id.replace(/^fb-[a-z]+-/, ''), type: p.kind, county: 'sf', name: p.name, address: p.address.split(',')[0], city: 'San Francisco', zip: p.zip, lat: p.lat, lng: p.lng, phone: p.phoneIsHotline ? null : p.phone, status: p.status, distro_day: p.day || null, distro_start: p.start || null, distro_end: p.end || null, distro_next: p.next, enroll_pattern: p.enroll || null, enroll_time: p.enrollTime || null, senior_only: p.senior, wheelchair: p.wheelchair, low_cook: p.lowCook, languages: p.langs, service_zips: p.zips, serves_whole_county: p.whole, info: p.info })) });
 
 /* Runs the check. `edit` may change the pages, `status` maps a URL to an HTTP failure. */
 async function check(options) {
@@ -233,4 +230,29 @@ test('The issue opens, stays quiet, updates and closes', async () => {
   assert(!/@someone|<img|http:\/\/evil/.test(open[0].body)); assert.equal(await Issue.sync({ review: [item] }, call), 'unchanged #7');
   assert.equal(await Issue.sync({ review: [item, Object.assign({}, item, { id: 'dolores' })] }, call), 'updated #7'); assert.equal(await Issue.sync({ review: [] }, call), 'closed #7');
   assert.equal(calls.filter(c => c === 'POST /issues').length, 1);
+});
+test('The check on the owner’s computer uploads news, open questions and refreshed dates, but not every day', async () => {
+  const before = d => ({ data: d || DIR.data, state: DIR.state, log: '' });
+  const calm = await check({ today: '2026-12-25' }); assert(Home.toUpload(before(), calm, '2026-12-25') === null);
+  const quiet = (p, d) => { p[U.hsh].page.alert = []; d.data.resources = d.data.resources.filter(x => !x.id.startsWith('weather-')); delete d.data.resources.find(x => x.id === 'st-anthony-clothing').notice; };
+  const week = await check({ today: '2026-12-30', edit: quiet }), sent = Home.toUpload(before(), week, '2026-12-30'); assert(sent, 'dates are refreshed before visitors would see them age'); assert.equal(JSON.parse(sent.files['data/auto-state.json']).pending, true); assert(!('UPDATES.md' in sent.files));
+
+  const asks = p => swap(p, 'line-shelter', '9:00am to 5:00pm, Monday', '10:00am to 5:00pm, Monday'), odd = await check({ edit: asks }), up = Home.toUpload(before(), odd, DIR.today), state = JSON.parse(up.files['data/auto-state.json']);
+  assert.equal(state.home.review.length, 1); assert.match(up.message, /^Home update 2026-12-24: review flags/);
+  const again = await check({ today: '2026-12-25', edit: (p, d) => { asks(p); d.data = JSON.parse(up.files['data/resources.json']); d.state = state; } }); assert(Home.toUpload({ data: JSON.parse(up.files['data/resources.json']), state, log: '' }, again, '2026-12-25') === null, 'the same question is not sent twice');
+  // GitHub cannot read that page, so it keeps asking until this computer has seen it settled.
+  const cloud = await check({ today: '2026-12-25', status: cityWall, edit: (p, d) => { d.data = JSON.parse(up.files['data/resources.json']); d.state = state; } });
+  assert.deepEqual(R.stillOpen(cloud.state.home, cloud).map(x => x.id), ['line-shelter']); assert.deepEqual(R.stillOpen(state.home, again), [], 'where the page can be read, its own answer counts'); assert(cloud.place('line-shelter').unconfirmed);
+});
+test('The public log keeps one block per day, whatever the line endings', () => {
+  const one = R.addToLog('', [{ name: 'A', field: 'hours', from: '1', to: '2', url: 'https://a.example/' }], '2026-12-24'), two = R.addToLog(one.replace(/\n/g, '\r\n'), [{ name: 'B <x>', field: 'phone', from: '3', to: '4', url: 'https://b.example/' }], '2026-12-24'), three = R.addToLog(two, [{ name: 'C', field: 'phone', from: '5', to: '6', url: 'https://c.example/' }], '2026-12-25');
+  assert.equal((three.match(/^# /gm) || []).length, 1); assert.deepEqual(three.match(/^## .*$/gm), ['## 2026-12-25', '## 2026-12-24']); assert(!/\r|<x>/.test(three)); assert.equal((three.match(/^- /gm) || []).length, 3);
+});
+test('A failed upload is explained', () => {
+  assert.equal(Home.pushProblem("fatal: could not read Username for 'https://github.com': terminal prompts disabled"), 'signin'); assert.equal(Home.pushProblem('fatal: Cannot prompt because user interactivity has been disabled.'), 'signin');
+  assert.equal(Home.pushProblem(' ! [rejected]  abc -> main (fetch first)'), 'moved'); assert.equal(Home.pushProblem("fatal: unable to access 'https://github.com/': Could not resolve host: github.com"), 'other');
+});
+test('Windows accepts the daily task as written (it is not created here)', { skip: process.platform !== 'win32' && 'Windows only' }, () => {
+  const out = Home.powershell(Home.taskScript('C:\\Program Files\\nodejs\\node.exe', "C:\\It's here\\tools\\home-check.cjs") + '[pscustomobject]@{ run = $a.Execute; args = $a.Arguments; dir = $a.WorkingDirectory; at = $t.StartBoundary; late = $s.StartWhenAvailable; battery = $s.DisallowStartIfOnBatteries; limit = $s.ExecutionTimeLimit } | ConvertTo-Json -Compress'), task = JSON.parse(out);
+  assert.match(task.run, /System32\\conhost\.exe$/i); assert.equal(task.args, '--headless "C:\\Program Files\\nodejs\\node.exe" "C:\\It\'s here\\tools\\home-check.cjs"'); assert.equal(task.dir, "C:\\It's here"); assert.match(task.at, /T12:10:00$/); assert.equal(task.late, true); assert.equal(task.battery, false); assert.equal(task.limit, 'PT10M');
 });

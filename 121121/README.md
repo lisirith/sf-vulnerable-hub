@@ -8,7 +8,7 @@
 
 GitHub 每天清晨 5:23（夏令时 6:23）自动运行一次，不需要开电脑，也不花钱：
 
-1. 读取约 60 个官方页面：Food Bank 官方数据、旧金山市政府、人类服务局、Public Works 和各机构官网。
+1. 读取官方页面：Food Bank 官方数据、人类服务局、Public Works 和各机构官网。市政府网站 sf.gov 要靠电脑补查，见下面。
 2. 逐条比对电话、地址、开放时间、资格说明、临时关闭通知，以及天气收容和冬季收容。
 3. 有变化就改资料、重建网站、跑测试，通过后提交到 GitHub，Vercel 随即更新网站，最后确认线上已经是新版本。
 4. 没有变化时不提交；但至少每 6 天更新一次核查日期。
@@ -17,7 +17,7 @@ GitHub 每天清晨 5:23（夏令时 6:23）自动运行一次，不需要开电
 
 | 情况 | 怎么做 |
 | --- | --- |
-| 官网读不到（超时、被拦） | 不改动。超过 45 天一直读不到才提醒人。 |
+| 官网读不到（超时、要求人工验证） | 不改动，也不绕过验证。21 天没有核对成功就提醒人；满 30 天，这条资料会提示访客出发前先致电。 |
 | 官网内容和网站一致 | 更新这条资料的核查日期。 |
 | 官网有新的、合理的内容 | 自动更新，并记入 `UPDATES.md`。新地址必须能在市政府地址库里查到。 |
 | 官网读到了，但找不到原来的内容 | 保留原内容，网站上提示“出发前请先致电”，并提醒人确认。 |
@@ -27,6 +27,14 @@ GitHub 每天清晨 5:23（夏令时 6:23）自动运行一次，不需要开电
 另外，使用者打开 Food Bank 分类时，网页会直接读取 Food Bank 当时的官方数据，不用等每天的更新。
 
 收容所的床位和食物余量没有任何公开的实时数据，所以页面只显示公布信息，并明确说明这一点。家暴庇护所地址保密，只显示热线，不显示地图标记。
+
+### 市政府网站由电脑补查
+
+sf.gov 会要求 GitHub 的服务器做人工验证，所以云端读不到它，但普通电脑可以正常打开。约四成资料（收容所、住房接入点、诊所和部分热线）只能由电脑核对。
+
+双击 **`开启每日补查.cmd`**，在弹出的窗口登录一次 GitHub。以后这台电脑每天中午 12:10 自动核对一次，不会弹出窗口；那时没开机，就在下次开机后补上。它只上传资料，重建、测试和发布仍由 GitHub 完成。结果记在 `补查记录.txt`。想停用就双击 `关闭每日补查.cmd`。
+
+不开启也可以：每两三周手动做一次，运行 `node tools/auto-update.cjs` 和 `node tools/sync-repo.cjs`，然后在 GitHub Desktop 提交并 Push。
 
 ### 手动运行一次
 
@@ -50,7 +58,7 @@ GitHub 每天清晨 5:23（夏令时 6:23）自动运行一次，不需要开电
 1. 界面模板在 `src/index.html`，样式在 `css/site.css`，主逻辑在 `js/app.js`，地图导航在 `js/nav.js`，文案和共用函数在 `js/core.js`。
 2. 新增地点：写进 `data/resources.json`，运行 `node tools/geocode.cjs` 补坐标，并在 `tools/lib/sources.cjs` 的 `RULES` 里写明怎么核对，否则测试会失败。
 3. 运行 `node tools/auto-update.cjs --check` 只看会改什么；去掉 `--check` 会更新资料并重建网站。
-4. 运行 `npm test`、`npm run test:smoke`；有 Playwright 时再运行 `npm run test:ui`。`npm run test:live` 会真实访问地图和路线服务，只在需要时用。
+4. 运行 `npm test`、`npm run test:smoke`；改了 `tools/` 里的同步或补查时再运行 `npm run test:sync`；有 Playwright 时再运行 `npm run test:ui`。`npm run test:live` 会真实访问地图和路线服务，只在需要时用。
 5. 运行 `node tools/sync-repo.cjs`，然后在 GitHub Desktop 提交并 Push。
 
 `sync-repo.cjs` 会先取回机器人在 GitHub 上做的更新，再把成品放到仓库根目录、源码放到 `121121/`、定时任务放到 `.github/workflows/`。同一个资料文件两边都改过时它会停下来，不会互相覆盖。
@@ -59,6 +67,7 @@ GitHub 每天清晨 5:23（夏令时 6:23）自动运行一次，不需要开电
 
 仓库 `lisirith/sf-vulnerable-hub` 的 `main` 分支自动部署到 Vercel，本机克隆在 `文档\GitHub\sf-vulnerable-hub`。
 
+- GitHub Desktop 提示 `Could not resolve host: github.com` 时，关掉加速器再推送。
 - **仓库要保持公开。** 免费的 GitHub 定时任务和 Vercel 免费版都要求这一点；改成私有后，机器人的提交会被 Vercel 拦下。
 - 不要删除根目录的 `googlec61804f1f8ef0124.html`，它是 Google Search Console 的验证文件。`sitemap.xml` 会告诉 Google 资料最近一次变化的日期。
 - `contactEmail` 不能留空。FOSSGIS 路线服务要求网站公开联系邮箱，留空时站内步行导航会自动关闭。

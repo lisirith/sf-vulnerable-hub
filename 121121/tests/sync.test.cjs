@@ -1,33 +1,11 @@
 'use strict';
-// Plays through updates from both sides in throwaway repositories: the owner works on this project, the daily
-// job works on GitHub, and tools/sync-repo.cjs must never lose what either of them did.
-const { describe, it } = require('node:test'), assert = require('node:assert/strict'), fs = require('node:fs'), os = require('node:os'), path = require('node:path'), { execFile, execFileSync } = require('node:child_process');
-const project = path.resolve(__dirname, '..'), BIG = { encoding: 'utf8', maxBuffer: 1e8 };
-const run = (file, args) => new Promise(done => execFile(file, args, BIG, (e, out, err) => done({ code: e ? e.code : 0, out: out + err })));
-const gitPath = (() => { const base = path.join(process.env.LOCALAPPDATA || '', 'GitHubDesktop'), apps = fs.existsSync(base) ? fs.readdirSync(base).filter(n => n.startsWith('app-')).sort().reverse() : []; for (const g of ['git'].concat(apps.map(a => path.join(base, a, 'resources/app/git/cmd/git.exe')))) { try { execFileSync(g, ['--version'], { stdio: 'ignore' }); return g; } catch (_) { /* next */ } } return null; })();
+// Plays through updates from both sides in throwaway repositories: the owner works on this project, the daily job
+// and the owner's scheduled check work on GitHub's copy. None of them may lose what another one did.
+const { describe, it } = require('node:test'), assert = require('node:assert/strict'), fs = require('node:fs'), path = require('node:path');
+const { fixture, rawFood, gitPath, sandbox, run } = require('./helpers.cjs'), Home = require('../tools/home-check.cjs'), C = require('../js/core.js');
+const PAGES = fixture('official-pages.json'), DIR = fixture('directory.json');
 
-async function sandbox(play) {
-  const work = fs.mkdtempSync(path.join(os.tmpdir(), 'sf-neighbor-sync-')), home = path.join(work, 'project'), bare = path.join(work, 'github.git'), clone = path.join(work, 'clone'), job = path.join(work, 'job');
-  try {
-    const git = async (cwd, ...a) => { const r = await run(gitPath, ['-C', cwd, ...a]); assert.equal(r.code, 0, a.join(' ') + '\n' + r.out); return r.out.trim(); };
-    const save = async (cwd, name, text) => { await git(cwd, 'add', '-A'); await git(cwd, '-c', 'user.name=' + name, '-c', 'user.email=someone@example.invalid', 'commit', '-qm', text); await git(cwd, 'push', '-q', 'origin', 'HEAD:main'); };
-    const file = dir => path.join(dir, 'data/resources.json'), load = dir => JSON.parse(fs.readFileSync(file(dir), 'utf8'));
-    const edit = (dir, id, change) => { const d = load(dir); change(d.resources.find(r => r.id === id)); fs.writeFileSync(file(dir), JSON.stringify(d, null, 1) + '\n'); };
-    fs.cpSync(project, home, { recursive: true, filter: f => !/^(\.original|\.claude|\.git|qa|dist)(\\|\/|$)/.test(path.relative(project, f)) });
-    await run(gitPath, ['init', '-q', '--bare', '--initial-branch=main', bare]); await run(gitPath, ['clone', '-q', bare, job]);
-    fs.writeFileSync(path.join(job, 'first.txt'), 'first\n'); await save(job, 'owner', 'first'); await run(gitPath, ['clone', '-q', bare, clone]);
-    const s = {
-      home, clone, git, edit, place: (dir, id) => load(dir).resources.find(r => r.id === id), published: path.join(clone, '121121'),
-      sync: (...flags) => run(process.execPath, [path.join(home, 'tools/sync-repo.cjs'), clone, ...flags]),
-      owner: text => save(clone, 'owner', text),
-      robot: async (id, change) => { await git(job, 'pull', '-q', 'origin', 'main'); edit(path.join(job, '121121'), id, change); await save(job, 'github-actions[bot]', 'Auto update'); }
-    };
-    const first = await s.sync(); assert.equal(first.code, 0, first.out); await s.owner('site');
-    await play(s);
-  } finally { fs.rmSync(work, { recursive: true, force: true, maxRetries: 5, retryDelay: 200 }); }
-}
-
-describe('Two-way sync', { concurrency: true, skip: !gitPath && 'Git is not installed' }, () => {
+describe('Working from two sides', { concurrency: true, skip: !gitPath && 'Git is not installed' }, () => {
   it('brings updates home, and going back to an old value counts as an edit', () => sandbox(async s => {
     assert(fs.existsSync(path.join(s.clone, '.github/workflows/auto-update.yml')) && fs.existsSync(path.join(s.clone, 'index.html')));
     await s.robot('glide', x => { x.unconfirmed = '2026-12-24'; });
@@ -38,6 +16,7 @@ describe('Two-way sync', { concurrency: true, skip: !gitPath && 'Git is not inst
     await s.robot('dolores', x => { x.phone = '4155550100'; });
     r = await s.sync(); assert.equal(r.code, 0, r.out); assert.equal(s.place(s.home, 'dolores').phone, '4155550100'); assert(!s.place(s.home, 'glide').unconfirmed);
   }));
+
   it('stops when both sides changed the same file, and changes nothing then', () => sandbox(async s => {
     assert.equal((await s.sync()).code, 0); assert.equal(await s.git(s.clone, 'status', '--porcelain'), '', 'nothing changed, nothing to commit');
     await s.robot('dolores', x => { x.phone = '4155550101'; }); s.edit(s.home, 'glide', x => { x.phone = '4155550102'; });
@@ -48,4 +27,34 @@ describe('Two-way sync', { concurrency: true, skip: !gitPath && 'Git is not inst
     await s.robot('glide', x => { x.name = 'GLIDE!'; });
     r = await s.sync(); assert.equal(r.code, 1); assert.match(r.out, /还有没提交的改动/); assert.equal(s.place(s.published, 'glide').phone, '4155550102');
   }));
+
+  it('a change only the owner’s computer can see reaches the website', () => sandbox(async s => {
+    const swords = DIR.data.resources.find(r => r.id === 'ap-swords').sources[0].url, pages = structuredClone(PAGES); pages[swords].page.contact[0].value.phone[0].value.phone_number = '628-555-0199';
+    const web = (name, more) => { const f = path.join(s.work, name + '.json'); fs.writeFileSync(f, JSON.stringify(Object.assign({ pages, food: rawFood(DIR.foodbank.places, DIR.foodbank.generated), foodSource: DIR.foodbank.source }, more))); return { SF_TEST_WEB: f, SF_TEST_PAUSE: '1' }; };
+    const tool = (dir, name, env, ...a) => run(process.execPath, ['--require', path.join(__dirname, 'helpers.cjs'), path.join(dir, 'tools', name), '--today', '2026-12-25', ...a], env);
+    const github = () => s.git(s.clone, 'ls-remote', 'origin', 'refs/heads/main'), before = await github(), stay = await s.git(s.clone, 'rev-parse', 'HEAD'), here = web('here'), cloud = Object.assign(web('cloud', { wall: true }), { RUNNER_TEMP: s.work, GITHUB_OUTPUT: path.join(s.work, 'output.txt') });
+    const inCloud = () => tool(s.source, 'auto-update.cjs', cloud, '--repo', s.job), output = () => fs.readFileSync(cloud.GITHUB_OUTPUT, 'utf8').trim().split('\n').pop();
+
+    // GitHub's servers meet the bot check: nothing changes, nothing is published.
+    await s.pull(); let r = await inCloud(); assert.equal(r.code, 0, r.out); assert.match(r.out, /人工验证（HTTP 202）/); assert.equal(output(), 'publish=false'); assert.equal(await s.git(s.job, 'status', '--porcelain'), '');
+
+    // This computer sees the new number and uploads the data, without touching the clone's files or branch.
+    r = await tool(s.home, 'home-check.cjs', here, '--clone', s.clone); assert.equal(r.code, 0, r.out); assert.match(r.out, /已上传，更新 1 处/); assert.notEqual(await github(), before);
+    assert.equal(await s.git(s.clone, 'status', '--porcelain'), ''); assert.equal(await s.git(s.clone, 'rev-parse', 'HEAD'), stay); assert.match(fs.readFileSync(path.join(s.home, '补查记录.txt'), 'utf8'), /Swords to Plowshares/);
+    assert.equal(await s.git(s.clone, 'show', '--format=%an', '--name-only', 'origin/main'), ['SF Neighbor home check', '', '121121/UPDATES.md', '121121/data/auto-state.json', '121121/data/resources.json'].join('\n'));
+
+    // The upload makes GitHub rebuild the site, although it still cannot read the city's page itself.
+    await s.pull(); assert.equal(s.place(s.source, 'ap-swords').phone, '6285550199'); r = await inCloud(); assert.equal(r.code, 0, r.out); assert.equal(output(), 'publish=true');
+    assert(fs.readFileSync(path.join(s.job, 'index.html'), 'utf8').includes('"phone":"6285550199"')); assert(fs.readFileSync(path.join(s.job, 'plain-zh.html'), 'utf8').includes(C.formatPhone('6285550199'))); assert(!('pending' in JSON.parse(fs.readFileSync(path.join(s.source, 'data/auto-state.json'), 'utf8'))));
+    await s.bot('Auto check'); r = await inCloud(); assert.equal(output(), 'publish=false', 'only once');
+
+    // A second look the same day has nothing to add, and the owner's next sync brings everything home.
+    const now = await github(); r = await tool(s.home, 'home-check.cjs', here, '--clone', s.clone); assert.match(r.out, /不用上传/); assert.equal(await github(), now);
+    r = await s.sync(); assert.equal(r.code, 0, r.out); assert.equal(s.place(s.home, 'ap-swords').phone, '6285550199'); assert(!fs.existsSync(path.join(s.published, '补查记录.txt')), 'the log stays on this computer');
+
+    // While the tool here is being changed, the scheduled check waits.
+    fs.appendFileSync(path.join(s.home, 'tools/lib/check.cjs'), '\n// half finished\n'); r = await tool(s.home, 'home-check.cjs', here, '--clone', s.clone); assert.match(r.out, /跳过/); assert.equal(await github(), now);
+    // An upload that lost a race is recognized, so it starts again from the newest version.
+    await s.robot('glide', x => { x.name = 'GLIDE!'; }); const late = await run(gitPath, ['-C', s.clone, 'push', '--quiet', 'origin', stay + '~1:refs/heads/main']); assert.notEqual(late.code, 0); assert.equal(Home.pushProblem(late.out), 'moved', late.out);
+  }, home => { const put = (n, v, i) => fs.writeFileSync(path.join(home, 'data', n), JSON.stringify(v, null, i) + '\n'); put('resources.json', DIR.data, 1); put('foodbank.json', DIR.foodbank); put('auto-state.json', DIR.state, 1); }));
 });
