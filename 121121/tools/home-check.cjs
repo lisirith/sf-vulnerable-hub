@@ -64,34 +64,36 @@ async function check(repo, attempt) {
   say(facts + '。已上传，更新 ' + result.changes.length + ' 处；GitHub 会在几分钟内重建并发布网站。');
 }
 
-/* Windows Task Scheduler: once a day around noon, or as soon as the computer is on after that. No window, no admin rights. */
-function powershell(script) {
-  const r = spawnSync('powershell.exe', ['-NoProfile', '-NonInteractive', '-EncodedCommand', Buffer.from('$ErrorActionPreference = "Stop"; $ProgressPreference = "SilentlyContinue"; [Console]::OutputEncoding = [Text.Encoding]::UTF8; ' + script, 'utf16le').toString('base64')], { encoding: 'utf8', windowsHide: true });
-  if (r.status !== 0) throw new Error('Windows 任务计划没有设好：' + (r.stderr || r.stdout || '').trim().split('\n')[0]);
+/* Windows Task Scheduler: once a day around noon, or as soon as the computer is on after that. No window, no admin rights.
+   The commands are plain and readable, and names and paths travel in the environment, so security software can judge them. */
+function powershell(script, values) {
+  const r = spawnSync('powershell.exe', ['-NoProfile', '-NonInteractive', '-Command', "$ErrorActionPreference = 'Stop'; [Console]::OutputEncoding = [Text.Encoding]::UTF8; " + script + '; exit 0'], { encoding: 'utf8', windowsHide: true, env: Object.assign({}, process.env, values) });
+  if (r.status !== 0) throw new Error('Windows 任务计划没有设好（' + ((r.stderr || r.stdout || '').trim().split(/\r?\n/)[0] || '没有给出原因') + '）。如果 360 等安全软件弹出提示，请选“允许”，然后再双击一次。');
   return r.stdout.trim();
 }
-const quote = s => "'" + s.replace(/'/g, "''") + "'";
-function taskScript(node, script) {
-  return '$a = New-ScheduledTaskAction -Execute "$env:SystemRoot\\System32\\conhost.exe" -Argument ' + quote('--headless "' + node + '" "' + script + '"') + ' -WorkingDirectory ' + quote(path.dirname(path.dirname(script))) + '; '
-    + '$t = New-ScheduledTaskTrigger -Daily -At "12:10"; $t.StartBoundary = (Get-Date).ToString("yyyy-MM-dd") + "T12:10:00"; ' // Local time all year round.
-    + '$s = New-ScheduledTaskSettingsSet -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -RunOnlyIfNetworkAvailable -MultipleInstances IgnoreNew -ExecutionTimeLimit (New-TimeSpan -Minutes 10); ';
-}
+const taskValues = (node, script) => ({ SF_TASK: TASK, SF_ABOUT: '每天核对一次旧金山市政府网站上的资料，有变化就更新 SF Neighbor 网站。', SF_ARGS: '--headless "' + node + '" "' + script + '"', SF_DIR: path.dirname(path.dirname(script)) });
+const TASK_SCRIPT = "$a = New-ScheduledTaskAction -Execute ($env:SystemRoot + '\\System32\\conhost.exe') -Argument $env:SF_ARGS -WorkingDirectory $env:SF_DIR; "
+  + "$t = New-ScheduledTaskTrigger -Daily -At '12:10'; $t.StartBoundary = (Get-Date).ToString('yyyy-MM-dd') + 'T12:10:00'; " // Local time all year round.
+  + '$s = New-ScheduledTaskSettingsSet -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -RunOnlyIfNetworkAvailable -MultipleInstances IgnoreNew -ExecutionTimeLimit (New-TimeSpan -Minutes 10); ';
 async function setup(repo) {
   await repo.fetchLatest();
   console.log('第 1 步，共 3 步：登录 GitHub\n如果弹出登录窗口，请选 “Sign in with your browser”，再在浏览器里点 “Authorize”。\n登录信息由 Windows 保管，这个工具看不到。\n');
   try { repo.raw(['push', '--dry-run', '--quiet', 'origin', 'origin/main:refs/heads/main'], { stdio: 'inherit' }); } catch (_) { throw new Error('GitHub 没有登录成功，没有设置每日补查。可以再双击一次重试。'); }
-  console.log('GitHub 登录正常。\n\n第 2 步：设成每天自动运行');
-  powershell(taskScript(process.execPath, __filename) + 'Register-ScheduledTask -TaskName ' + quote(TASK) + ' -Description ' + quote('每天核对一次旧金山市政府网站上的资料，有变化就更新 SF Neighbor 网站。') + ' -Action $a -Trigger $t -Settings $s -Force | Out-Null');
-  say('已开启每日补查：每天中午 12:10 自动运行；那时没开机，就在下次开机后补上。');
+  console.log('GitHub 登录正常。\n\n第 2 步：设成每天自动运行\n如果 360 等安全软件问要不要允许，请选“允许”。');
+  const values = taskValues(process.execPath, __filename);
+  powershell(TASK_SCRIPT + 'Register-ScheduledTask -TaskName $env:SF_TASK -Description $env:SF_ABOUT -Action $a -Trigger $t -Settings $s -Force | Out-Null', values);
+  // Read it back: security software can drop a new task without an error.
+  const next = powershell("$n = (Get-ScheduledTask -TaskName $env:SF_TASK | Get-ScheduledTaskInfo).NextRunTime; if ($n) { $n.ToString('yyyy-MM-dd HH:mm') }", values);
+  say('已开启每日补查：每天中午 12:10 自动运行；那时没开机，就在下次开机后补上。' + (next ? '下一次：' + next + '。' : ''));
   console.log('\n第 3 步：现在先核对一次，大约 20 秒……');
   await check(repo, 1);
   console.log('\n全部完成，可以关掉这个窗口。以后每次的结果都记在“补查记录.txt”。');
 }
 function remove() {
-  powershell('$t = Get-ScheduledTask -TaskName ' + quote(TASK) + ' -ErrorAction SilentlyContinue; if ($t) { Unregister-ScheduledTask -TaskName ' + quote(TASK) + ' -Confirm:$false }');
+  powershell('$t = Get-ScheduledTask -TaskName $env:SF_TASK -ErrorAction SilentlyContinue; if ($t) { Unregister-ScheduledTask -TaskName $env:SF_TASK -Confirm:$false }', { SF_TASK: TASK });
   say('已关闭每日补查。GitHub 上的每天自动核查不受影响，仍会照常运行。');
 }
-module.exports = { toUpload, pushProblem, taskScript, powershell };
+module.exports = { toUpload, pushProblem, taskValues, TASK_SCRIPT, powershell };
 if (require.main === module) (async () => {
   if (has('--remove')) return remove();
   const repo = Git.open(path.resolve(arg('--clone') || Git.CLONE));
