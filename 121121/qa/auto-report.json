@@ -1,152 +1,141 @@
 {
  "today": "2026-12-24",
  "publish": true,
- "total": 89,
- "confirmed": 89,
- "changes": [
-  {
-   "id": "foodbank",
-   "name": "Food Bank 领取点列表",
-   "field": "list",
-   "from": "导出于 2026-11-06",
-   "to": "导出于 2026-12-17：新增 2 个（La Tiendita、OMI Senior Center），名额状态变化 9 个，领取日期更新 73 个",
-   "url": "https://foodlocator.sfmfoodbank.org/"
-  },
-  {
-   "id": "weather-next-door",
-   "name": "Next Door · Weather shelter",
-   "field": "added",
-   "from": "（无）",
-   "to": "市政府因低温雨天加开的收容点，开放至 2026 年 12 月 28 日。可直接前往，先到先得，无需排候补。每天两餐。最多带两个包。可带服务性动物。所列为接待时间。",
-   "url": "https://www.sf.gov/inclement-weather-protocol-for-dec-20-and-dec-23-2026/"
-  },
-  {
-   "id": "weather-sanctuary",
-   "name": "Sanctuary · Weather shelter",
-   "field": "added",
-   "from": "（无）",
-   "to": "市政府因低温雨天加开的收容点，开放至 2026 年 12 月 28 日。可直接前往，先到先得，无需排候补。每天两餐。最多带两个包。可带服务性动物。所列为接待时间。",
-   "url": "https://www.sf.gov/inclement-weather-protocol-for-dec-20-and-dec-23-2026/"
-  },
-  {
-   "id": "weather-st-mary-s-cathedral",
-   "name": "St. Mary’s Cathedral · Weather shelter",
-   "field": "added",
-   "from": "（无）",
-   "to": "市政府因低温雨天加开的收容点，开放至 2026 年 12 月 28 日。可直接前往，先到先得，无需排候补。每天两餐。最多带两个包。可带服务性动物。所列为接待时间。",
-   "url": "https://www.sf.gov/inclement-weather-protocol-for-dec-20-and-dec-23-2026/"
-  },
-  {
-   "id": "weather-canon-kip",
-   "name": "Canon Kip · Weather shelter",
-   "field": "added",
-   "from": "（无）",
-   "to": "市政府因低温雨天加开的收容点，开放至 2026 年 12 月 28 日。可直接前往，先到先得，无需排候补。每天两餐。最多带两个包。可带服务性动物。所列为接待时间。",
-   "url": "https://www.sf.gov/inclement-weather-protocol-for-dec-20-and-dec-23-2026/"
-  },
-  {
-   "id": "weather-mission-neighborhood-resource-center",
-   "name": "Mission Neighborhood Resource Center · Daytime respite",
-   "field": "added",
-   "from": "（无）",
-   "to": "市政府因低温雨天加开的收容点，开放至 2026 年 12 月 28 日。可直接前往，先到先得，无需排候补。日间休息中心，提供热午餐。所列为接待时间。",
-   "url": "https://www.sf.gov/inclement-weather-protocol-for-dec-20-and-dec-23-2026/"
-  },
-  {
-   "id": "pit-judah",
-   "name": "Pit Stop · Judah & La Playa",
-   "field": "hours",
-   "from": "每天：8:00–20:00",
-   "to": "每天：8:00–17:30",
-   "url": "https://sfpublicworks.org/pitstop"
-  },
-  {
-   "id": "pit-turk-hyde",
-   "name": "Pit Stop · Turk & Hyde",
-   "field": "hours",
-   "from": "每天：8:00–20:00",
-   "to": "每天：24 小时开放",
-   "url": "https://sfpublicworks.org/pitstop"
-  },
-  {
-   "id": "pit-eddy-larkin",
-   "name": "Pit Stop · Eddy & Larkin",
-   "field": "hours",
-   "from": "每天：18:00–6:00",
-   "to": "每天：24 小时开放",
-   "url": "https://sfpublicworks.org/pitstop"
-  },
-  {
-   "id": "martin-meals",
-   "name": "Martin de Porres House of Hospitality",
-   "field": "notice",
-   "from": "（无）",
-   "to": "Martin's will be closed December 25 through January 11.",
-   "url": "https://www.martindeporres.org/"
-  },
-  {
-   "id": "martin-showers",
-   "name": "Martin de Porres · Showers",
-   "field": "notice",
-   "from": "（无）",
-   "to": "Martin's will be closed December 25 through January 11.",
-   "url": "https://www.martindeporres.org/"
-  },
-  {
-   "id": "st-anthony-clothing",
-   "name": "St. Anthony’s Free Clothing",
-   "field": "notice",
-   "from": "（无）",
-   "to": "Friday, December 25 th Christmas",
-   "url": "https://www.stanthonysf.org/services/clothing/"
-  },
-  {
-   "id": "ap-lgbt-center",
-   "name": "SF LGBT Center Access Point",
-   "field": "notice",
-   "from": "（无）",
-   "to": "This Access Point will be closed 12/24/26 through 1/1/2027.",
-   "url": "https://www.sf.gov/location/sf-lgbt-center"
-  },
-  {
-   "id": "ap-3rd-street",
-   "name": "3rd Street Youth Center and Clinic",
-   "field": "notice",
-   "from": "（无）",
-   "to": "This Access Point will be closed 12/23/26 through 12/28/26, 12/31/26, and 1/1/2027.",
-   "url": "https://www.sf.gov/location/3rd-street-youth-center-and-clinic"
-  },
-  {
-   "id": "ap-riley",
-   "name": "Riley Center Access Point (survivors)",
-   "field": "notice",
-   "from": "（无）",
-   "to": "This Access Point will be closed 12/24/26, 12/25/26, 12/31/26 and 1/01/2027.",
-   "url": "https://www.sf.gov/location/st-vincent-de-paul-riley-center-access-point"
-  },
-  {
-   "id": "city-san-francisco-housing-development-corporation-sf",
-   "name": "San Francisco Housing Development Corporation (SFHDC)",
-   "field": "added",
-   "from": "（无）",
-   "to": "4439 3rd Street, San Francisco, CA 94124，周一至周四：11:00–13:00",
-   "url": "https://www.sfhsa.org/services/food/free-food-locations"
-  }
- ],
+ "total": 95,
+ "confirmed": 59,
+ "changes": [],
  "held": [],
  "review": [
   {
-   "id": "city-san-francisco-housing-development-corporation-sf",
-   "name": "San Francisco Housing Development Corporation (SFHDC)",
-   "kind": "translate",
-   "what": "新地点的资格要求需要翻译：“Eligibility: Western Addition and Fillmore residents referred by partner organizations”",
-   "url": "https://www.sfhsa.org/services/food/free-food-locations"
+   "id": "line-hsh",
+   "name": "Homelessness & Supportive Housing",
+   "kind": "fact",
+   "what": "联系方式栏",
+   "url": "https://www.sf.gov/departments--homelessness-and-supportive-housing"
+  },
+  {
+   "id": "msc-south",
+   "name": "MSC-South Shelter",
+   "kind": "fact",
+   "what": "官网上找不到地址 525 5th St",
+   "url": "https://www.sf.gov/join-adult-shelter-waitlist-san-francisco"
+  },
+  {
+   "id": "sanctuary",
+   "name": "The Sanctuary",
+   "kind": "fact",
+   "what": "官网上找不到地址 201 8th St",
+   "url": "https://www.sf.gov/join-adult-shelter-waitlist-san-francisco"
   }
  ],
  "unread": [
   {
+   "url": "https://www.sf.gov/interfaith-winter-shelter",
+   "why": "页面几乎是空的"
+  },
+  {
+   "url": "https://www.sf.gov/departments--homelessness-and-supportive-housing",
+   "why": "页面几乎是空的"
+  },
+  {
+   "url": "https://www.sf.gov/join-adult-shelter-waitlist-san-francisco",
+   "why": "页面几乎是空的"
+  },
+  {
+   "url": "https://www.sf.gov/information--temporary-shelter-families-and-pregnant-people",
+   "why": "页面几乎是空的"
+  },
+  {
+   "url": "https://sf.gov/location/behavioral-health-access-center-bhac",
+   "why": "页面几乎是空的"
+  },
+  {
    "url": "https://svdp-sf.org/contact-us/",
    "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.sf.gov/information/shelter-women-and-children-experiencing-domestic-violence",
+   "why": "页面几乎是空的"
+  },
+  {
+   "url": "https://www.sf.gov/resource/2024/local-drop-centers-people-experiencing-homelessness-san-francisco",
+   "why": "页面几乎是空的"
+  },
+  {
+   "url": "https://www.sf.gov/location/maria-x-martinez-health-resource-center",
+   "why": "页面几乎是空的"
+  },
+  {
+   "url": "https://www.sf.gov/location/tom-waddell-urban-health-clinic",
+   "why": "页面几乎是空的"
+  },
+  {
+   "url": "https://www.sf.gov/location/episcopal-community-services-ecs",
+   "why": "页面几乎是空的"
+  },
+  {
+   "url": "https://www.sf.gov/location/dolores-street-community-services",
+   "why": "页面几乎是空的"
+  },
+  {
+   "url": "https://www.sf.gov/location/swords-plowshares-swords",
+   "why": "页面几乎是空的"
+  },
+  {
+   "url": "https://www.sf.gov/location/central-city-access-point",
+   "why": "页面几乎是空的"
+  },
+  {
+   "url": "https://www.sf.gov/location/bayview-access-point",
+   "why": "页面几乎是空的"
+  },
+  {
+   "url": "https://www.sf.gov/location/mission-access-point",
+   "why": "页面几乎是空的"
+  },
+  {
+   "url": "https://www.sf.gov/location/larkin-street-youth-services",
+   "why": "页面几乎是空的"
+  },
+  {
+   "url": "https://www.sf.gov/location/lyric-center-lgbtqq-youth",
+   "why": "页面几乎是空的"
+  },
+  {
+   "url": "https://www.sf.gov/location/sf-lgbt-center",
+   "why": "页面几乎是空的"
+  },
+  {
+   "url": "https://www.sf.gov/location/3rd-street-youth-center-and-clinic",
+   "why": "页面几乎是空的"
+  },
+  {
+   "url": "https://www.sf.gov/location/safehouse-access-point",
+   "why": "页面几乎是空的"
+  },
+  {
+   "url": "https://www.sf.gov/location/st-vincent-de-paul-riley-center-access-point",
+   "why": "页面几乎是空的"
+  },
+  {
+   "url": "https://www.sf.gov/information/asian-womens-shelter-access-point",
+   "why": "页面几乎是空的"
+  },
+  {
+   "url": "https://www.sf.gov/make-right-call-right-help",
+   "why": "页面几乎是空的"
+  },
+  {
+   "url": "https://www.sf.gov/san-francisco-street-team",
+   "why": "页面几乎是空的"
+  },
+  {
+   "url": "https://www.sf.gov/resource/2024/get-person-homelessness-help-san-francisco",
+   "why": "页面几乎是空的"
+  },
+  {
+   "url": "https://www.sf.gov/information/drop-centers-people-experiencing-homelessness",
+   "why": "页面几乎是空的"
   }
  ]
 }
