@@ -87,9 +87,39 @@ test('A bot check page is not mistaken for new content', async () => {
   const reader = S.makeReader({ pause: 0, fetch: async () => ({ status: 200, ok: true, text: async () => '<title>Just a moment...</title>' + '<p>wait</p>'.repeat(20) }) });
   assert.equal((await reader.page('https://example.org/')).ok, false);
 });
-test('Being unreadable for weeks asks a person', async () => {
-  const r = await check({ today: '2027-02-20', status: { [url('martin-meals')]: 403 }, edit: p => { p[U.hsh].page.alert = []; } });
-  assert(r.about('martin-meals').some(x => x.kind === 'unread'));
+const CITY = Object.keys(PAGES).filter(u => new URL(u).host.endsWith('sf.gov')), cityWall = Object.fromEntries(CITY.map(u => [u, 202]));
+test('A page shared by several places counts as unreadable for all of them', async () => {
+  const shared = url('msc-south'), users = DIR.data.resources.filter(x => x.sources[0].url === shared).map(x => x.id); assert(users.length > 2);
+  for (const raw of ['<html><title>SF.gov</title></html>', '<script id="__NEXT_DATA__" type="application/json">{"props":</script>']) {
+    const r = await check({ today: '2026-12-25', edit: p => { p[shared] = { raw }; p[U.hsh] = { raw }; } });
+    assert.deepEqual(r.review, []); assert.deepEqual(r.flags, []); assert.deepEqual(r.changes, []);
+    users.concat('line-hsh').forEach(id => { assert(!r.place(id).unconfirmed, id); assert.equal(r.place(id).checked, DIR.today, id); });
+  }
+});
+test('A site that asks for a human is left alone, and nothing about its places changes', async () => {
+  const r = await check({ today: '2026-12-25', status: cityWall });
+  assert.deepEqual(r.changes, []); assert.deepEqual(r.review, []); assert.deepEqual(r.flags, []); assert.equal(r.publish, false);
+  for (const host of new Set(CITY.map(u => new URL(u).host))) assert.equal(r.hits.filter(h => new URL(h).host === host).length, 1, 'one request, then none: ' + host);
+  assert(r.unread.some(u => /人工验证/.test(u.why))); assert.equal(r.place('ap-swords').checked, DIR.today); assert.equal(r.place('martin-meals').checked, '2026-12-25'); assert.equal(r.data.checked, '2026-12-25');
+});
+test('While a site stays closed to us, the daily job stays alive and ended weather shelters still leave', async () => {
+  const r = await check({ today: '2026-12-29', status: cityWall });
+  assert.equal(r.data.resources.filter(x => x.id.startsWith('weather-')).length, 0); assert(r.changes.filter(c => c.field === 'removed').length === 5 && r.publish);
+  const week = await check({ today: '2027-01-04', status: cityWall, edit: (p, d) => { d.data = structuredClone(r.data); d.state = structuredClone(r.state); } });
+  assert.equal(week.publish, true); assert.equal(week.state.published, '2027-01-04');
+  const next = await check({ today: '2027-01-05', status: cityWall, edit: (p, d) => { d.data = structuredClone(week.data); d.state = structuredClone(week.state); } });
+  assert.equal(next.publish, false, 'once a week is enough');
+});
+test('Being unreadable for weeks asks a person once, in the same words every day', async () => {
+  const quiet = p => { p[U.hsh].page.alert = []; }, one = await check({ today: '2027-02-20', status: { [url('martin-meals')]: 403 }, edit: quiet }), item = one.review.filter(x => x.kind === 'unread');
+  assert.equal(item.length, 1); assert.match(item[0].what, /2026-12-24.*Martin de Porres/); assert.equal((await check({ today: '2027-01-14', status: { [url('martin-meals')]: 403 }, edit: quiet })).review.filter(x => x.kind === 'unread').length, 0);
+  const a = await check({ today: '2027-02-20', status: cityWall }), b = await check({ today: '2027-02-21', status: cityWall }), said = r => r.review.filter(x => x.kind === 'unread').map(x => x.what).join();
+  assert.equal(a.review.filter(x => x.kind === 'unread').length, 1, 'one item for the whole site'); assert.equal(said(a), said(b));
+});
+test('Text-only pages are rebuilt on the day a seasonal shelter starts or ends', async () => {
+  const at = (from, to) => check({ today: to, edit: (p, d) => { p[U.hsh].page.alert = []; d.data.resources = d.data.resources.filter(x => !x.id.startsWith('weather-') && !x.notice); d.data.checked = from; Object.keys(p).forEach(u => { if (p[u].lines) p[u].lines = p[u].lines.filter(l => !T.closures([l], from)); if (p[u].page && p[u].page.alert) p[u].page.alert = []; }); } });
+  const same = await at('2027-01-19', '2027-01-20'), turn = await at('2027-01-21', '2027-01-22');
+  assert.deepEqual(same.changes, []); assert.equal(same.publish, false); assert.deepEqual(turn.changes, []); assert.equal(turn.publish, true);
 });
 test('Rules our notes rely on: missing wording warns, returning wording clears it', async () => {
   const gone = p => swap(p, 'hygiene-hub', 'Sign ups begin at 6:00am', 'Sign ups begin at 7:00am'), r = await check({ edit: gone });

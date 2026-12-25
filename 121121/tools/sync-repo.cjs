@@ -5,12 +5,12 @@
 //
 // GitHub updates the data every day by itself, so the copy on this computer is usually older. This script first
 // brings those updates here, and stops if both sides changed the same file, so neither side is lost.
-const fs = require('node:fs'), path = require('node:path'), dns = require('node:dns/promises'), { execFileSync } = require('node:child_process');
+const fs = require('node:fs'), path = require('node:path'), dns = require('node:dns/promises'), crypto = require('node:crypto'), { execFileSync } = require('node:child_process');
 const { copySite, SOURCE_DIR } = require('./lib/publish.cjs');
 const root = path.resolve(__dirname, '..'), given = process.argv.slice(2).filter(a => !a.startsWith('--'))[0];
 const repo = path.resolve(given || path.join(process.env.USERPROFILE || '', 'Documents/GitHub/sf-vulnerable-hub'));
 const SHARED = ['data/resources.json', 'data/foodbank.json', 'data/auto-state.json', 'UPDATES.md', 'qa/auto-report.json'];
-const BOT = 'github-actions[bot]';
+const BOT = 'github-actions[bot]', MARK = 'sfneighbor.synced';
 
 function findGit() {
   const base = path.join(process.env.LOCALAPPDATA || '', 'GitHubDesktop'), apps = fs.existsSync(base) ? fs.readdirSync(base).filter(n => n.startsWith('app-')).sort().reverse() : [];
@@ -35,20 +35,24 @@ async function fetchLatest() {
     if (git('status', '--porcelain')) throw new Error('GitHub 上有新的自动更新，但本机仓库还有没提交的改动。请先在 GitHub Desktop 提交或放弃这些改动，再重新运行。');
     git('merge', '--ff-only', 'origin/main'); console.log('已取回 GitHub 上的最新版本。');
   }
-  // 2. Bring data that GitHub updated back into this project.
-  const clash = [];
-  for (const name of SHARED) {
-    const inRepo = SOURCE_DIR + '/' + name, mine = path.join(root, name), latest = tryGit('rev-parse', '--verify', '--quiet', 'HEAD:' + inRepo);
-    if (!latest) continue; // Not in the repository yet.
-    const here = fs.existsSync(mine) ? git('hash-object', '--path=' + inRepo, mine) : null;
-    if (here === latest) continue;
-    const versions = git('log', '--format=%H', '--', inRepo).split('\n').map(c => tryGit('rev-parse', '--verify', '--quiet', c + ':' + inRepo));
-    if (here === null || versions.includes(here)) { // Not edited here since an earlier version: take the newer one.
-      fs.mkdirSync(path.dirname(mine), { recursive: true });
-      fs.writeFileSync(mine, execFileSync(gitPath, ['-C', repo, 'cat-file', 'blob', latest], limit)); console.log('已取回较新的 ' + name);
-    } else if (git('log', '-1', '--format=%an', '--', inRepo) === BOT && !process.argv.includes('--mine')) clash.push(name);
-  }
+  // 2. Bring data that GitHub updated back into this project. The commit of the last sync tells which side changed.
+  const noted = tryGit('config', '--local', '--get', MARK), base = noted && tryGit('merge-base', '--is-ancestor', noted, 'HEAD') !== null ? noted : null;
+  const paths = SHARED.map(n => SOURCE_DIR + '/' + n), latest = new Map(), seen = new Map(), clash = [], take = [];
+  git('ls-tree', 'HEAD', '--', ...paths).split('\n').forEach(l => { const m = l.match(/ blob (\w+)\t(.+)$/); if (m) latest.set(m[2], m[1]); });
+  // Versions GitHub has had since then. Older ones do not count: going back to an old value is an edit too.
+  git('log', '--format=', '--raw', '--no-abbrev', '--no-renames', ...(base ? [base + '..HEAD'] : []), '--', ...paths).split('\n').forEach(l => { const m = l.match(/^:\d+ \d+ (\w+) (\w+) \w\t(.+)$/); if (m) seen.set(m[3], (seen.get(m[3]) || []).concat(m[1], m[2])); });
+  const idOf = f => { const b = Buffer.from(fs.readFileSync(f, 'utf8').replace(/\r\n/g, '\n')); return crypto.createHash('sha1').update('blob ' + b.length + '\0').update(b).digest('hex'); };
+  SHARED.forEach((name, i) => {
+    const mine = path.join(root, name), id = latest.get(paths[i]), here = fs.existsSync(mine) ? idOf(mine) : null, past = seen.get(paths[i]) || [];
+    if (!id || here === id) return; // Not in the repository yet, or the same on both sides.
+    if (here === null || past.includes(here)) take.push({ name, mine, id });
+    else if ((base ? past.length > 0 : git('log', '-1', '--format=%an', '--', paths[i]) === BOT) && !process.argv.includes('--mine')) clash.push(name);
+  });
   if (clash.length) throw new Error('这些文件在本机和 GitHub 上都改过，需要先合并：' + clash.join('、') + '。确定以本机为准时加上 --mine。');
+  for (const { name, mine, id } of take) { // Only once every file is settled, so a stop leaves nothing half done.
+    fs.mkdirSync(path.dirname(mine), { recursive: true });
+    fs.writeFileSync(mine, execFileSync(gitPath, ['-C', repo, 'cat-file', 'blob', id], limit)); console.log('已取回较新的 ' + name);
+  }
   // 3. Build, then place the site, the source and the daily job.
   require('./package.cjs');
   copySite(path.join(root, 'dist'), repo);
@@ -61,5 +65,6 @@ async function fetchLatest() {
   fs.writeFileSync(path.join(repo, '.gitattributes'), '* text=auto eol=lf\n*.cmd -text\n');
   fs.mkdirSync(path.join(repo, '.github/workflows'), { recursive: true });
   fs.copyFileSync(path.join(root, 'automation/auto-update.yml'), path.join(repo, '.github/workflows/auto-update.yml'));
+  git('config', '--local', MARK, git('rev-parse', 'HEAD'));
   console.log('Repository updated at ' + repo + '. Review, commit and push it in GitHub Desktop.');
 })().catch(e => { console.error('没有同步：' + e.message); process.exitCode = 1; });

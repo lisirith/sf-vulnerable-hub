@@ -14,6 +14,7 @@ const has = name => process.argv.includes(name), arg = name => { const i = proce
 const read = (p, fallback) => { try { return JSON.parse(fs.readFileSync(file(p), 'utf8')); } catch (e) { if (fallback !== undefined && e.code === 'ENOENT') return fallback; throw e; } };
 const save = (p, value, indent) => fs.writeFileSync(file(p), JSON.stringify(value, null, indent) + '\n');
 const FIELD = { phone: '电话', hours: '时间', address: '地址', note: '资格说明', notice: '临时通知', added: '新增', removed: '移除', shelter: '收容信息', list: '列表' };
+const perSite = unread => { const by = new Map(); unread.forEach(u => { const k = new URL(u.url).host.replace(/^www\./, '') + '（' + u.why + '）'; by.set(k, (by.get(k) || 0) + 1); }); return [...by].map(([k, n]) => k + (n > 1 ? ' ' + n + ' 页' : '')).join('、'); };
 const oneLine = s => String(s).replace(/\s+/g, ' ').replace(/[<>[\]|`*_]/g, ' ').replace(/@/g, '(at)').slice(0, 260);
 
 function logChanges(changes, today) { // Newest first; keeps about two years of ordinary updates.
@@ -26,7 +27,7 @@ function logChanges(changes, today) { // Newest first; keeps about two years of 
 }
 function commitMessage(result, today) {
   const n = result.changes.length;
-  const head = n ? 'Auto update ' + today + ': ' + n + (n === 1 ? ' change' : ' changes') : result.flags.length ? 'Auto update ' + today + ': review flags' : 'Auto check ' + today + ': all sources re-checked';
+  const head = n ? 'Auto update ' + today + ': ' + n + (n === 1 ? ' change' : ' changes') : result.flags.length ? 'Auto update ' + today + ': review flags' : 'Auto check ' + today + ': ' + result.confirmed + ' of ' + result.total + ' places confirmed';
   return head + '\n\n' + result.changes.slice(0, 30).map(c => '- ' + oneLine(c.name) + ' / ' + c.field + ': ' + oneLine(c.to)).join('\n') + '\n';
 }
 
@@ -44,6 +45,8 @@ function commitMessage(result, today) {
   result.unread.forEach(u => console.log('读不到  ' + u.url + '（' + u.why + '）'));
   result.notes.forEach(n => console.log('注意  ' + n));
   if (!result.changes.length) console.log('没有需要更新的内容。');
+  // Shown on the run's page on GitHub.
+  if (process.env.GITHUB_ACTIONS) console.log('::notice title=自动核查 ' + today + '::' + oneLine(result.total + ' 条资料，' + result.confirmed + ' 条确认无误，更新 ' + result.changes.length + ' 处，待确认 ' + result.review.length + ' 项。' + (result.unread.length ? '读不到：' + perSite(result.unread) : '')));
   const report = { today, publish: result.publish, total: result.total, confirmed: result.confirmed, changes: result.changes, held: result.held, review: result.review, unread: result.unread };
   const temp = process.env.RUNNER_TEMP || os.tmpdir();
   fs.writeFileSync(path.join(temp, 'sf-neighbor-report.json'), JSON.stringify(report, null, 1));

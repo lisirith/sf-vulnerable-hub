@@ -53,7 +53,7 @@
       n_lineWoman: '24/7 support line for domestic violence survivors.',
       n_lineTrafficking: 'Help for people experiencing human trafficking.',
       goTitle: 'How do you want to get there?', goInApp: 'Walk with this site’s map', goInAppHint: 'Free and simple, walking only', goGoogle: 'Open Google Maps', goGoogleHint: 'Turn-by-turn, if you have the app', goTransit: 'Bus or Muni route in Google Maps', cancel: 'Cancel',
-      b_weather: 'Weather shelter · walk in', closedSpan: 'Closed {span}', closedWord: 'closed', closedToday: 'Closed today', closedThrough: 'Closed through', holiday: 'Holiday today. Hours may differ, call first.', officialNotice: 'Official notice', unconfirmed: 'The official page has changed and we could not confirm every detail. Call before you go.', officialList: 'See the official list', weatherOpen: 'Extra walk-in shelter is open because of the weather', tip_weather: 'Because of the weather the city has opened extra shelter. It is listed first: walk in, no waitlist.',
+      b_weather: 'Weather shelter · walk in', closedSpan: 'Closed {span}', closedWord: 'closed', closedToday: 'Closed today', closedThrough: 'Closed through', holiday: 'Holiday today. Hours may differ, call first.', officialNotice: 'Official notice', unconfirmed: 'The official page has changed and we could not confirm every detail. Call before you go.', lastSeen: 'Last confirmed {date}. Call before you go.', officialList: 'See the official list', weatherOpen: 'Extra walk-in shelter is open because of the weather', tip_weather: 'Because of the weather the city has opened extra shelter. It is listed first: walk in, no waitlist.',
       goPrivacy: 'Walking directions here send your location and destination to the free OpenStreetMap routing service. Nothing is saved by this site. Google Maps has its own privacy policy.',
       navLocating: 'Finding your location…', navRouting: 'Finding a walking route…', navNoGps: 'We could not get your location. Tap the map where you are, or use Google Maps.', navTapStart: 'Tap the map where you are now.', navFailed: 'The free route service is not responding.', navOffRoute: 'You left the route. Finding a new one…', navLong: 'This is a long walk. Google Maps can show bus and Muni options.', navArrived: 'You have arrived', end: 'End', steps: 'Steps', remaining: 'left', minutes: 'min', walk: 'walk', retry: 'Try again', recenter: 'Center on me', navOffline: 'No connection. The steps below still work.', stepsTitle: 'Walking steps',
       d_north: 'north', d_northeast: 'northeast', d_east: 'east', d_southeast: 'southeast', d_south: 'south', d_southwest: 'southwest', d_west: 'west', d_northwest: 'northwest',
@@ -110,7 +110,7 @@
       n_lineWoman: 'Línea de apoyo 24/7 para sobrevivientes de violencia doméstica.',
       n_lineTrafficking: 'Ayuda para personas víctimas de trata.',
       goTitle: '¿Cómo quiere llegar?', goInApp: 'Caminar con el mapa de este sitio', goInAppHint: 'Gratis y sencillo, solo a pie', goGoogle: 'Abrir Google Maps', goGoogleHint: 'Paso a paso, si tiene la app', goTransit: 'Ruta en autobús o Muni en Google Maps', cancel: 'Cancelar',
-      b_weather: 'Refugio por clima · sin cita', closedSpan: 'Cerrado: {span}', closedWord: 'cerrado', closedToday: 'Cerrado hoy', closedThrough: 'Cerrado hasta el', holiday: 'Hoy es festivo. El horario puede cambiar, llame antes.', officialNotice: 'Aviso oficial (en inglés)', unconfirmed: 'La página oficial cambió y no pudimos confirmar todos los datos. Llame antes de ir.', officialList: 'Ver la lista oficial', weatherOpen: 'Hay refugio adicional sin cita por el clima', tip_weather: 'Por el clima, la ciudad abrió refugios adicionales. Aparecen primero: sin cita ni lista de espera.',
+      b_weather: 'Refugio por clima · sin cita', closedSpan: 'Cerrado: {span}', closedWord: 'cerrado', closedToday: 'Cerrado hoy', closedThrough: 'Cerrado hasta el', holiday: 'Hoy es festivo. El horario puede cambiar, llame antes.', officialNotice: 'Aviso oficial (en inglés)', unconfirmed: 'La página oficial cambió y no pudimos confirmar todos los datos. Llame antes de ir.', lastSeen: 'Última confirmación: {date}. Llame antes de ir.', officialList: 'Ver la lista oficial', weatherOpen: 'Hay refugio adicional sin cita por el clima', tip_weather: 'Por el clima, la ciudad abrió refugios adicionales. Aparecen primero: sin cita ni lista de espera.',
       goPrivacy: 'La ruta a pie envía su ubicación y destino al servicio gratuito de rutas de OpenStreetMap. Este sitio no guarda nada. Google Maps tiene su propia política de privacidad.',
       navLocating: 'Buscando su ubicación…', navRouting: 'Buscando una ruta a pie…', navNoGps: 'No se pudo obtener su ubicación. Toque el mapa donde está o use Google Maps.', navTapStart: 'Toque el mapa donde está ahora.', navFailed: 'El servicio gratuito de rutas no responde.', navOffRoute: 'Salió de la ruta. Buscando otra…', navLong: 'Es una caminata larga. Google Maps puede mostrar autobús y Muni.', navArrived: 'Ha llegado', end: 'Terminar', steps: 'Pasos', remaining: 'restante', minutes: 'min', walk: 'a pie', retry: 'Reintentar', recenter: 'Centrar en mí', navOffline: 'Sin conexión. Los pasos siguen disponibles.', stepsTitle: 'Pasos a pie',
       d_north: 'norte', d_northeast: 'noreste', d_east: 'este', d_southeast: 'sureste', d_south: 'sur', d_southwest: 'suroeste', d_west: 'oeste', d_northwest: 'noroeste',
@@ -167,7 +167,7 @@
       n_lineWoman: '家庭暴力幸存者 24 小时支持热线。',
       n_lineTrafficking: '为人口贩运受害者提供帮助。',
       goTitle: '你想怎么去？', goInApp: '用本站地图步行导航', goInAppHint: '免费、简单，仅限步行', goGoogle: '打开 Google 地图', goGoogleHint: '逐步导航，需安装应用效果最好', goTransit: '在 Google 地图查看公交/Muni 路线', cancel: '取消',
-      b_weather: '天气收容·可直接去', closedSpan: '{span}关闭', closedWord: '关闭', closedToday: '今天关闭', closedThrough: '关闭至', holiday: '今天是节假日，时间可能不同，请先致电。', officialNotice: '官方通知（英文）', unconfirmed: '官网内容有变动，部分信息暂时无法核实，出发前请先致电。', officialList: '查看官方列表', weatherOpen: '因天气原因，临时收容点已开放，可直接前往', tip_weather: '因天气原因，市政府加开了收容点，排在最前面：可直接前往，不用排候补。',
+      b_weather: '天气收容·可直接去', closedSpan: '{span}关闭', closedWord: '关闭', closedToday: '今天关闭', closedThrough: '关闭至', holiday: '今天是节假日，时间可能不同，请先致电。', officialNotice: '官方通知（英文）', unconfirmed: '官网内容有变动，部分信息暂时无法核实，出发前请先致电。', lastSeen: '上次核实是 {date}，出发前请先致电。', officialList: '查看官方列表', weatherOpen: '因天气原因，临时收容点已开放，可直接前往', tip_weather: '因天气原因，市政府加开了收容点，排在最前面：可直接前往，不用排候补。',
       goPrivacy: '站内步行导航会把你的位置和目的地发送给免费的 OpenStreetMap 路线服务，本站不保存。Google 地图有自己的隐私政策。',
       navLocating: '正在获取位置…', navRouting: '正在规划步行路线…', navNoGps: '无法获取位置。请在地图上点选你现在的位置，或使用 Google 地图。', navTapStart: '请在地图上点选你现在的位置。', navFailed: '免费路线服务暂时没有响应。', navOffRoute: '你已偏离路线，正在重新规划…', navLong: '这段路走路较远。Google 地图可以查看公交和 Muni。', navArrived: '你已到达', end: '结束', steps: '步骤', remaining: '剩余', minutes: '分钟', walk: '步行', retry: '重试', recenter: '回到我的位置', navOffline: '没有网络，下面的步骤仍可查看。', stepsTitle: '步行步骤',
       d_north: '北', d_northeast: '东北', d_east: '东', d_southeast: '东南', d_south: '南', d_southwest: '西南', d_west: '西', d_northwest: '西北',
@@ -324,6 +324,12 @@
     if (!left.length || (now && left.length === 1 && left[0][0] <= now.date)) return '';
     return t.closedSpan.replace('{span}', left.map(s => spanLabel(s, lang)).join(lang === 'zh' ? '、' : ', '));
   }
+  /* Asks visitors to call when this place could not be confirmed, or not for over a month. Help lines are the call. */
+  function doubtText(r, lang, today) {
+    const t = labels[lang] || labels.en;
+    if (r.unconfirmed) return t.unconfirmed;
+    return today && r.checked && r.type !== 'phone' && addDays(r.checked, 30) < today ? t.lastSeen.replace('{date}', dateLabel(r.checked, lang)) : '';
+  }
   function hoursText(r, lang, now) {
     const t = labels[lang] || labels.en;
     if (r.dated) return datedText(r, lang, now);
@@ -404,7 +410,7 @@
     return '<a class="button button-call" href="' + telHref(r.phone, r.ext) + '" aria-label="' + escape(t.call + ' ' + formatPhone(r.phone) + (r.ext ? ' ext ' + r.ext : '')) + '">' + icon('phone') + '<span>' + escape(formatPhone(r.phone)) + (r.ext ? ' ×' + escape(r.ext) : '') + '</span></a>';
   }
   function card(r, lang, ctx) {
-    const c = ctx || {}, t = labels[lang] || labels.en, now = c.now, status = statusLine(r, lang, now), note = placeNote(r, lang), hours = hoursText(r, lang, now), notice = noticeText(r, lang, now);
+    const c = ctx || {}, t = labels[lang] || labels.en, now = c.now, status = statusLine(r, lang, now), note = placeNote(r, lang), hours = hoursText(r, lang, now), notice = noticeText(r, lang, now), doubt = doubtText(r, lang, now && now.date);
     const dist = c.here && hasPoint(r) ? '<span class="distance">' + escape(miles(distance(c.here, r), lang)) + '</span>' : '';
     const canGo = hasPoint(r) && !r.confidential;
     const phone = r.phone === null || r.phone === undefined ? '<a class="button button-call" href="tel:211" aria-label="' + escape(t.noPhone) + '">' + icon('phone') + '<span>211</span></a>' : phoneBlock(r, t);
@@ -432,7 +438,7 @@
       '<h3>' + escape(r.name) + '</h3><p class="address">' + escape(addressLine(r, lang)) + '</p>' +
       (status ? '<p class="status status-' + status.cls + '">' + escape(status.text) + '</p>' : (!hours && r.type !== 'phone' && r.type !== 'restroom' ? '<p class="status status-closed">' + escape(t.hoursVary) + '</p>' : '')) +
       (hours && !r.pantry ? '<p class="hours">' + escape(hours) + '</p>' : '') +
-      (notice ? '<p class="warn">' + escape(notice) + '</p>' : '') + (r.unconfirmed ? '<p class="warn">' + escape(t.unconfirmed) + '</p>' : '') +
+      (notice ? '<p class="warn">' + escape(notice) + '</p>' : '') + (doubt ? '<p class="warn">' + escape(doubt) + '</p>' : '') +
       (note ? '<p class="note">' + escape(note) + '</p>' : '') +
       '<div class="actions' + (canGo ? '' : ' actions-phone') + '">' + (canGo ? '<button type="button" class="button button-primary" data-go="' + escape(r.id) + '">' + icon('walk') + '<span>' + escape(t.go) + '</span></button>' : r.urlKey ? link : '') + phone + (canGo ? '<button type="button" class="button button-secondary" data-map="' + escape(r.id) + '" aria-label="' + escape(t.onMap + ' · ' + r.name) + '">' + icon('map') + '<span>' + escape(t.onMap) + '</span></button>' : '') + '</div>' +
       '<details><summary>' + escape(t.details) + '</summary><div class="more">' + facts.join('') + (src ? '<p class="fact">' + escape(t.sources) + (checked ? ' (' + escape(t.checked + ' ' + dateLabel(checked, lang)) + ')' : '') + ':</p>' + src : '') + '</div></details></li>';
@@ -506,8 +512,8 @@
     const t = labels[lang], now = null;
     const groups = CATEGORIES.map(cat => {
       const rows = places.filter(r => r.type === cat).sort((a, b) => a.name.localeCompare(b.name)).map(r => {
-        const hours = hoursText(r, lang, { date: checked }), note = placeNote(r, lang), phone = r.phone === null || r.phone === undefined ? null : r.phone, warn = [noticeText(r, lang), r.unconfirmed ? t.unconfirmed : ''].filter(Boolean).join(' ');
-        return '<li><b>' + escape(r.name) + '</b><br>' + escape(addressLine(r, lang)) + (warn ? '<br><strong>' + escape(warn) + '</strong>' : '') + (hours ? '<br>' + escape(hours) : '') + (note ? '<br>' + escape(note) : '') + '<br>' + (phone ? '<a href="' + telHref(phone, r.ext) + '">' + escape(formatPhone(phone)) + (r.ext ? ' ext ' + escape(r.ext) : '') + '</a>' : '<a href="tel:211">211</a>') + (hasPoint(r) && !r.confidential ? ' · <a href="' + escape(directions(r)) + '">' + escape(t.goGoogle) + '</a>' : '') + (r.urlKey ? ' · <a href="' + escape(r.url) + '">' + escape(t[r.urlKey]) + '</a>' : '') + (r.active ? ' · ' + escape(t['b_' + r.access]) : '') + '</li>';
+        const hours = hoursText(r, lang, { date: checked }), note = placeNote(r, lang), phone = r.phone === null || r.phone === undefined ? null : r.phone, warn = [noticeText(r, lang), doubtText(r, lang, checked)].filter(Boolean).join(' ');
+        return '<li><b>' + escape(r.name) + '</b><br>' + escape(addressLine(r, lang)) + (warn ? '<br><strong>' + escape(warn) + '</strong>' : '') + (hours ? '<br>' + escape(hours) : '') + (note ? '<br>' + escape(note) : '') + '<br>' + (phone ? '<a href="' + telHref(phone, r.ext) + '">' + escape(formatPhone(phone)) + (r.ext ? ' ext ' + escape(r.ext) : '') + '</a>' : '<a href="tel:211">211</a>') + (hasPoint(r) && !r.confidential ? ' · <a href="' + escape(directions(r)) + '">' + escape(t.goGoogle) + '</a>' : '') + (r.urlKey ? ' · <a href="' + escape(r.url) + '">' + escape(t[r.urlKey]) + '</a>' : '') + (r.active ? ' · ' + escape(t['b_' + r.access]) : '') + (r.checked && r.checked < checked ? ' · ' + escape(t.checked + ' ' + dateLabel(r.checked, lang)) : '') + '</li>';
       }).join('');
       return '<h2 id="' + cat + '">' + escape(t[cat]) + '</h2><ul>' + rows + '</ul>';
     }).join('');

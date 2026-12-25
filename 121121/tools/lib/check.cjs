@@ -14,6 +14,7 @@ const { daysBetween, streetKey, zipOf } = T;
 const AREA_CODES = new Set(['415', '628', '510', '341', '650', '925', '707', '408', '669', '800', '833', '844', '855', '866', '877', '888']);
 const validPhone = n => /^[2-9]\d{2}[2-9]\d{6}$/.test(n) && AREA_CODES.has(n.slice(0, 3));
 const inCity = p => p && p.lat > 37.70 && p.lat < 37.85 && p.lng > -122.53 && p.lng < -122.35;
+const ASK_AFTER = 21, KEEP_ALIVE = 6; // Days without a reading before a person is asked; days between commits at most.
 const mins = t => +t.slice(0, 2) * 60 + +t.slice(3);
 const often = w => JSON.stringify(w[4] || null);
 const cells = hours => (hours || []).flatMap(w => [...w[0]].map(d => d + '|' + w[1] + '|' + w[2] + '|' + often(w))).sort().join(' ');
@@ -239,13 +240,16 @@ async function run(input) {
     if (f.hours) await guard(r, async () => checkHours(r, f.hours()));
     if (f.phone && f.phone[0].lines.length) checkPhone(r, f.phone[0], () => f.phone[0].phone(f.phone[1], f.phone[2]));
     if (f.phones && f.phones.lines.length) (r.phones || []).forEach(x => { if (!f.phones.hasPhone(x[0])) problem(r, '官网上找不到电话 ' + C.formatPhone(x[0])); });
-    if (f.address && r.address && !f.address.hasAddress(r.address)) problem(r, '官网上找不到地址 ' + r.address.split(',')[0]);
+    if (f.address && f.address.lines.length && r.address && !f.address.hasAddress(r.address)) problem(r, '官网上找不到地址 ' + r.address.split(',')[0]);
     (f.says || []).forEach(([p, re]) => { if (p.lines.length && !p.has(re)) problem(r, '说明文字可能过时，官网上找不到：' + re.source.replace(/\\/g, ''), 'note'); });
-    if (f.closures) checkNotice(r, f.closures.closures(today)); else if (r.notice && r.notice.until < today) checkNotice(r, null);
+    if (f.closures && f.closures.lines.length) checkNotice(r, f.closures.closures(today)); else if (r.notice && r.notice.until < today) checkNotice(r, null);
   })));
   await addCityFood(); await addPits();
   // A closing notice that has run out goes away even when its page cannot be read.
   all.forEach(r => { if (r.notice && r.notice.until < today && !updates.some(u => u.id === r.id && u.field === 'notice')) checkNotice(r, null); });
+
+  // So does a weather shelter whose last day has passed.
+  all.filter(r => r.id.startsWith('weather-') && r.active[1] < today && !updates.some(u => u.id === r.id)).forEach(r => update(r, 'removed', r.zh.note, '天气临时收容已结束，已撤下', x => { x.gone = true; }));
 
   /* 6. Brakes --------------------------------------------------------------- */
   const curated = all.length, big = updates.filter(u => u.big), limit = Math.max(10, Math.ceil(curated * 0.1));
@@ -259,18 +263,24 @@ async function run(input) {
   changes.forEach(u => u.apply(by(u.id) || {}));
   all.forEach(r => {
     if (trouble.has(r.id) && !broken) { if (!r.unconfirmed) { r.unconfirmed = today; flags.push(r.id); } } else if (read.has(r.id) && !trouble.has(r.id)) { r.checked = today; if (r.unconfirmed) { delete r.unconfirmed; flags.push(r.id); } }
-    if (!read.has(r.id) && r.checked && daysBetween(r.checked, today) > 45) review.push({ id: r.id, name: r.name, kind: 'unread', what: '官网已经 ' + daysBetween(r.checked, today) + ' 天读不到', url: mainUrl(r) });
   });
+  // One item per website, worded without a day count, so a long outage is one message and not one every day.
+  const silent = new Map(); all.filter(r => !r.gone && !read.has(r.id) && r.checked && daysBetween(r.checked, today) > ASK_AFTER).forEach(r => { const h = new URL(mainUrl(r)).host.replace(/^www\./, ''); silent.set(h, (silent.get(h) || []).concat(r)); });
+  silent.forEach((list, host) => review.push({ id: 'unread-' + host.replace(/[^a-z0-9]+/g, '-'), name: host, kind: 'unread', what: list.length + ' 个地点超过 ' + ASK_AFTER + ' 天没有核对成功，最后一次是 ' + list.map(r => r.checked).sort()[0] + '：' + list.map(r => r.name).slice(0, 8).join('、') + (list.length > 8 ? ' 等' : ''), url: mainUrl(list[0]) }));
   data.resources = all.filter(r => !r.gone);
   Object.keys(state.todo).forEach(id => { const r = data.resources.find(x => x.id === id); if (r) review.push({ id, name: r.name, kind: 'translate', what: state.todo[id], url: mainUrl(r) }); else delete state.todo[id]; });
   [state.prints, state.titles].forEach(list => Object.keys(list).forEach(id => { if (!data.resources.some(r => r.id === id)) delete list[id]; }));
-  const last = input.data.checked, enough = read.size >= curated * 0.6;
+  const last = state.published || input.data.checked, enough = read.size >= curated * 0.5;
   if (enough) data.checked = today;
   if (changes.some(u => u.field !== 'notice') || !data.updated) data.updated = today;
+  // The text-only pages list what is running on the day they are built, so they are rebuilt when that list turns over.
+  const listed = date => data.resources.filter(r => C.isActive(r, date)).map(r => r.id).join(), turned = enough && listed(today) !== listed(input.data.checked);
+  // GitHub switches a daily job off after 60 days without a commit, so a quiet week still gets one.
+  const publish = changes.length > 0 || flags.length > 0 || turned || daysBetween(last, today) >= KEEP_ALIVE;
+  if (publish) state.published = today;
   return {
     data, foodbank, state, changes: changes.map(({ apply, big: _, ...u }) => u), held: held.map(u => u.id), flags, review, notes,
-    unread: [...unread].map(([url, why]) => ({ url, why })), confirmed: read.size - trouble.size, total: curated,
-    publish: changes.length > 0 || flags.length > 0 || (enough && daysBetween(last, today) >= 6)
+    unread: [...unread].map(([url, why]) => ({ url, why })), confirmed: read.size - trouble.size, total: curated, publish
   };
 }
 module.exports = { run, sameHours, tidyHours, validHours, validPhone };

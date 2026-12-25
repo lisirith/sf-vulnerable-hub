@@ -92,6 +92,13 @@ test('Places we could not confirm say so', () => {
   for (const lang of ['en', 'es', 'zh']) assert(C.card(r, lang, { checked: '2026-12-24' }).includes(C.escape(C.labels[lang].unconfirmed)));
   assert(C.card(r, 'en', { checked: '2026-12-24' }).includes('Dec 1, 2026'), 'shows when it was last confirmed');
 });
+test('A place nobody could confirm for over a month asks visitors to call first', () => {
+  const r = Object.assign({}, by('ap-swords'), { checked: '2026-12-01' }), show = (x, date, lang) => C.card(x, lang || 'en', { now: at(date, '10:00'), checked: date });
+  assert(!show(r, '2026-12-31').includes('Last confirmed')); assert(show(r, '2027-01-01').includes('Last confirmed Dec 1, 2026. Call before you go.')); assert(show(r, '2027-01-01', 'zh').includes('上次核实是 2026年12月1日'));
+  assert(!show(Object.assign({}, by('line-hsh'), { checked: '2026-12-01' }), '2027-02-01').includes('Last confirmed'), 'a help line is the call itself');
+  const doubt = show(Object.assign({}, r, { unconfirmed: '2027-01-01' }), '2027-02-01'); assert(doubt.includes(C.escape(C.labels.en.unconfirmed)) && !doubt.includes('Last confirmed'), 'one warning is enough');
+  assert(C.plainPage([r], 'en', '2027-02-01').includes('Last confirmed Dec 1, 2026')); assert(C.plainPage([r], 'en', '2026-12-20').includes('Checked Dec 1, 2026')); assert(!C.plainPage([r], 'en', '2026-12-01').includes('Checked Dec 1'));
+});
 test('Shared notes and place notes can be combined', () => {
   assert.match(C.placeNote(by('ap-larkin'), 'en'), /^Drop in 10 am–noon; by appointment 1–4 pm\. For ages 18–24/); assert.match(C.placeNote(by('pit-un-plaza'), 'zh'), /公共厕所/);
 });

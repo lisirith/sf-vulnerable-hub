@@ -2,140 +2,14 @@
  "today": "2026-12-24",
  "publish": true,
  "total": 95,
- "confirmed": 59,
+ "confirmed": 95,
  "changes": [],
  "held": [],
- "review": [
-  {
-   "id": "line-hsh",
-   "name": "Homelessness & Supportive Housing",
-   "kind": "fact",
-   "what": "联系方式栏",
-   "url": "https://www.sf.gov/departments--homelessness-and-supportive-housing"
-  },
-  {
-   "id": "msc-south",
-   "name": "MSC-South Shelter",
-   "kind": "fact",
-   "what": "官网上找不到地址 525 5th St",
-   "url": "https://www.sf.gov/join-adult-shelter-waitlist-san-francisco"
-  },
-  {
-   "id": "sanctuary",
-   "name": "The Sanctuary",
-   "kind": "fact",
-   "what": "官网上找不到地址 201 8th St",
-   "url": "https://www.sf.gov/join-adult-shelter-waitlist-san-francisco"
-  }
- ],
+ "review": [],
  "unread": [
-  {
-   "url": "https://www.sf.gov/interfaith-winter-shelter",
-   "why": "页面几乎是空的"
-  },
-  {
-   "url": "https://www.sf.gov/departments--homelessness-and-supportive-housing",
-   "why": "页面几乎是空的"
-  },
-  {
-   "url": "https://www.sf.gov/join-adult-shelter-waitlist-san-francisco",
-   "why": "页面几乎是空的"
-  },
-  {
-   "url": "https://www.sf.gov/information--temporary-shelter-families-and-pregnant-people",
-   "why": "页面几乎是空的"
-  },
-  {
-   "url": "https://sf.gov/location/behavioral-health-access-center-bhac",
-   "why": "页面几乎是空的"
-  },
   {
    "url": "https://svdp-sf.org/contact-us/",
    "why": "HTTP 403"
-  },
-  {
-   "url": "https://www.sf.gov/information/shelter-women-and-children-experiencing-domestic-violence",
-   "why": "页面几乎是空的"
-  },
-  {
-   "url": "https://www.sf.gov/resource/2024/local-drop-centers-people-experiencing-homelessness-san-francisco",
-   "why": "页面几乎是空的"
-  },
-  {
-   "url": "https://www.sf.gov/location/maria-x-martinez-health-resource-center",
-   "why": "页面几乎是空的"
-  },
-  {
-   "url": "https://www.sf.gov/location/tom-waddell-urban-health-clinic",
-   "why": "页面几乎是空的"
-  },
-  {
-   "url": "https://www.sf.gov/location/episcopal-community-services-ecs",
-   "why": "页面几乎是空的"
-  },
-  {
-   "url": "https://www.sf.gov/location/dolores-street-community-services",
-   "why": "页面几乎是空的"
-  },
-  {
-   "url": "https://www.sf.gov/location/swords-plowshares-swords",
-   "why": "页面几乎是空的"
-  },
-  {
-   "url": "https://www.sf.gov/location/central-city-access-point",
-   "why": "页面几乎是空的"
-  },
-  {
-   "url": "https://www.sf.gov/location/bayview-access-point",
-   "why": "页面几乎是空的"
-  },
-  {
-   "url": "https://www.sf.gov/location/mission-access-point",
-   "why": "页面几乎是空的"
-  },
-  {
-   "url": "https://www.sf.gov/location/larkin-street-youth-services",
-   "why": "页面几乎是空的"
-  },
-  {
-   "url": "https://www.sf.gov/location/lyric-center-lgbtqq-youth",
-   "why": "页面几乎是空的"
-  },
-  {
-   "url": "https://www.sf.gov/location/sf-lgbt-center",
-   "why": "页面几乎是空的"
-  },
-  {
-   "url": "https://www.sf.gov/location/3rd-street-youth-center-and-clinic",
-   "why": "页面几乎是空的"
-  },
-  {
-   "url": "https://www.sf.gov/location/safehouse-access-point",
-   "why": "页面几乎是空的"
-  },
-  {
-   "url": "https://www.sf.gov/location/st-vincent-de-paul-riley-center-access-point",
-   "why": "页面几乎是空的"
-  },
-  {
-   "url": "https://www.sf.gov/information/asian-womens-shelter-access-point",
-   "why": "页面几乎是空的"
-  },
-  {
-   "url": "https://www.sf.gov/make-right-call-right-help",
-   "why": "页面几乎是空的"
-  },
-  {
-   "url": "https://www.sf.gov/san-francisco-street-team",
-   "why": "页面几乎是空的"
-  },
-  {
-   "url": "https://www.sf.gov/resource/2024/get-person-homelessness-help-san-francisco",
-   "why": "页面几乎是空的"
-  },
-  {
-   "url": "https://www.sf.gov/information/drop-centers-people-experiencing-homelessness",
-   "why": "页面几乎是空的"
   }
  ]
 }

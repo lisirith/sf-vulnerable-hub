@@ -16,25 +16,29 @@ const URLS = {
 };
 
 /* Reading pages ----------------------------------------------------------
-   One request at a time per site with a pause between, different sites in parallel. */
+   One request at a time per site with a pause between, different sites in parallel. A site that answers with a
+   bot check does not want to be read from here: it is left alone for the rest of the run, never worked around. */
 function makeReader(options) {
   const o = Object.assign({ fetch: globalThis.fetch, pause: 300, timeout: 20000, retryWait: 3000 }, options);
-  const cache = new Map(), lanes = new Map(), wait = ms => new Promise(r => setTimeout(r, ms));
+  const cache = new Map(), lanes = new Map(), walls = new Map(), wait = ms => new Promise(r => setTimeout(r, ms));
   async function once(url) {
     const res = await o.fetch(url, { headers: { 'User-Agent': AGENT, Accept: 'text/html,application/json;q=0.9,*/*;q=0.8', 'Accept-Language': 'en-US,en' }, redirect: 'follow', signal: AbortSignal.timeout(o.timeout) });
-    const body = await res.text();
+    const body = await res.text(), title = (body.match(/<title[^>]*>([^<]*)/i) || [])[1] || '';
     if (res.status === 404 || res.status === 410) return { ok: false, gone: true, why: 'HTTP ' + res.status };
+    // Amazon's bot check answers 202 with a script instead of the page; others show a page with a telling title.
+    if (res.status === 202 || (res.headers && res.headers.get('x-amzn-waf-action')) || /just a moment|attention required|verify you are human|access denied|request blocked/i.test(title)) return { ok: false, wall: true, why: '网站要求人工验证（HTTP ' + res.status + '）' };
     if (!res.ok) return { ok: false, why: 'HTTP ' + res.status, again: res.status >= 500 };
-    if (/just a moment|attention required|verify you are human|access denied|request blocked/i.test((body.match(/<title[^>]*>([^<]*)/i) || [])[1] || '')) return { ok: false, why: '网站要求人工验证' };
     return { ok: true, body };
   }
   function read(url) {
     if (!cache.has(url)) {
       const host = new URL(url).host, before = lanes.get(host) || Promise.resolve();
       const job = before.then(async () => {
+        if (walls.has(host)) return walls.get(host);
         let r;
         for (let i = 0; i < 2; i++) {
           try { r = await once(url); } catch (e) { r = { ok: false, why: e.name === 'TimeoutError' ? '超时' : '连接失败', again: true }; }
+          if (r.wall) { walls.set(host, r); return r; }
           if (!r.again) break;
           if (i === 0 && o.retryWait) await wait(o.retryWait);
         }
@@ -49,8 +53,9 @@ function makeReader(options) {
   async function page(url) {
     const r = await read(url);
     if (!r.ok) return Object.assign({ url }, r);
-    if (!r.page) { r.page = toPage(url, r.body); if (r.page.lines.length < 8) return { url, ok: false, why: '页面几乎是空的' }; }
-    return { url, ok: true, page: r.page };
+    if (!r.page) { try { r.page = toPage(url, r.body); } catch (_) { r.page = new Page(url, []); } }
+    // Asked every time: several places may share this page, and none of them may take an empty page for news.
+    return r.page.lines.length < 8 ? { url, ok: false, why: '页面几乎是空的' } : { url, ok: true, page: r.page };
   }
   return { read, page };
 }
