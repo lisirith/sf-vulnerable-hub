@@ -1,0 +1,1846 @@
+{
+ "https://sfpublicworks.org/pitstop": {
+  "lines": [
+   "MAP",
+   "Castro",
+   "Market and Castro streets (JCDecaux) - Daily - 8am to 8pm",
+   "Civic Center",
+   "Grove and Larkin streets (JCDecaux) - Daily - 7am to 7pm",
+   "The Embarcadero",
+   "Embarcadero Plaza (JCDecaux) - Daily - 9am to 5pm",
+   "Mid-Market",
+   "Hallidie Plaza (JCDecaux) - Daily - 7am to 7pm",
+   "U.N. Plaza (JCDecaux) - Open 24 hours",
+   "Mission",
+   "16th and Mission streets (JCDecaux) - Open 24 hours",
+   "24th and Mission streets (JCDecaux) - 9am to 5pm",
+   "Franklin Square Park in the parking lot adjacent to 300 Hampshire St. - Daily - 7am to 7pm",
+   "344 14th St. - Daily - 7am to 3pm",
+   "Ocean Beach",
+   "Great Highway near Beach Chalet",
+   "Outer Sunset",
+   "Judah and La Playa streets (Rec Park) - Daily - 8am to 5:30pm",
+   "SoMa",
+   "Victoria Manalo Draves Park (Rec Park) - Daily - 9am to 5pm",
+   "Tenderloin",
+   "Turk and Hyde streets - Open 24 hours",
+   "Eddy and Larkin streets - Open 24 hours",
+   "Myrtle and Larkin streets - Daily - 7am to 7pm",
+   "Eddy and Jones streets - Open 24 hours",
+   "THE PIT STOP STORY"
+  ]
+ },
+ "https://www.sf.gov/interfaith-winter-shelter": {
+  "page": {
+   "title": "Interfaith Winter Shelter",
+   "lines": [
+    "The 2026-2027 Interfaith Winter Shelter Program will operate from November 23, 2026, through March 28, 2027, providing overnight shelter, dinner, and breakfast for adults experiencing homelessness. The program welcomes all genders ages 18 and older and accepts self-referrals.",
+    "Self-referrals are accepted.",
+    "Shelter space is limited and available on a first-come, first-served basis, with returning guests given priority.",
+    "Doors open: 6 pm",
+    "Dinner served: 7 pm",
+    "Shelter closes: 7 am the following morning",
+    "Meals: Dinner and breakfast are provided at every location"
+   ],
+   "content": [
+    {
+     "type": "body",
+     "value": "<p data-block-key=\"r3txv\">San Francisco's Interfaith Winter Shelter Program returns for the 2026–2027 season, providing overnight shelter, dinner, and breakfast for adults experiencing homelessness.</p><p data-block-key=\"bng0l\">The program is a partnership between the San Francisco Department of Homelessness and Supportive Housing (HSH), the San Francisco Interfaith Council, Episcopal Community Services, and local faith-based and community organizations.</p><h2 data-block-key=\"7u6ec\">Who can access the shelter?</h2><ul><li data-block-key=\"2fbp1\">Open to adults ages 18 and older of all genders.</li><li data-block-key=\"dou8c\">Self-referrals are accepted.</li><li data-block-key=\"dmsd2\">Guests must be able to perform daily living activities and self-care independently.</li><li data-block-key=\"8bdl9\">Shelter space is limited and available on a first-come, first-served basis, with returning guests given priority.</li></ul><h2 data-block-key=\"46f9r\">Shelter hours</h2><p data-block-key=\"5oku5\">All shelter locations follow the same overnight schedule:</p><ul><li data-block-key=\"7v2r7\"><b>Doors open:</b> 6 pm</li><li data-block-key=\"6vd76\"><b>Dinner served:</b> 7 pm</li><li data-block-key=\"a53q7\"><b>Shelter closes:</b> 7 am the following morning</li><li data-block-key=\"ejgi\"><b>Meals:</b> Dinner and breakfast are provided at every location</li></ul><h2 data-block-key=\"emd4v\">Shelter locations and dates</h2>"
+    },
+    {
+     "type": "table",
+     "value": {
+      "table_header_options": "row",
+      "table": {
+       "columns": [
+        {
+         "type": "rich_text",
+         "heading": "Dates"
+        },
+        {
+         "type": "rich_text",
+         "heading": "Location"
+        },
+        {
+         "type": "rich_text",
+         "heading": "Available Beds"
+        }
+       ],
+       "rows": [
+        {
+         "values": [
+          "<p data-block-key=\"eh55u\">November 23, 2026 – December 13, 2026</p>",
+          "<p data-block-key=\"eh55u\"><b>Canon Kip Senior Center</b></p><p data-block-key=\"c5a6k\">705 Natoma St. @ 8th St.</p><p data-block-key=\"5qdd8\"></p>",
+          "<p data-block-key=\"eh55u\">30</p>"
+         ]
+        },
+        {
+         "values": [
+          "<p data-block-key=\"eh55u\">December 14, 2026 – January 21, 2027</p>",
+          "<p data-block-key=\"eh55u\"><b>Saint Mary’s Cathedral</b></p><p data-block-key=\"ajntb\">1111 Gough St. @ Geary</p>",
+          "<p data-block-key=\"eh55u\">80</p>"
+         ]
+        },
+        {
+         "values": [
+          "<p data-block-key=\"1eswp\">January 22, 2027 – February 15, 2027</p><p data-block-key=\"e76av\"></p>",
+          "<p data-block-key=\"1eswp\"><b>St. Mark’s Lutheran</b></p><p data-block-key=\"dvrh5\">1111 O’Farrell St.</p><p data-block-key=\"e2dtt\"></p>",
+          "<p data-block-key=\"1eswp\">50</p>"
+         ]
+        },
+        {
+         "values": [
+          "<p data-block-key=\"1eswp\">February 16, 2027 – March 7, 2027</p>",
+          "<p data-block-key=\"1eswp\"><b>First Unitarian Church</b></p><p data-block-key=\"fo4un\">1187 Franklin St. @ Geary</p>",
+          "<p data-block-key=\"1eswp\">60</p>"
+         ]
+        },
+        {
+         "values": [
+          "<p data-block-key=\"1eswp\">March 8, 2027 – March 28, 2027</p><p data-block-key=\"9mob3\"></p>",
+          "<p data-block-key=\"1eswp\"><b>Quaker Meeting House</b></p><p data-block-key=\"68mir\">65 9th St.</p>",
+          "<p data-block-key=\"1eswp\">32</p>"
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "type": "body",
+     "value": "<h2 data-block-key=\"l3lnd\">Download the flyer</h2><p data-block-key=\"dsd19\">Distribute and post the 2026-2027 Interfaith Winter Shelter flyer:</p><ul><li data-block-key=\"93hgl\"><a data-id=\"65107\" data-linktype=\"document\" href=\"/documents/65107/2026-2027_Interfaith_Winter_Shelter_Program_Flyer.pdf\">English</a></li><li data-block-key=\"22scg\"><a data-id=\"65940\" data-linktype=\"document\" href=\"/documents/65940/2026-2027_Interfaith_Winter_Shelter_Program_-_Spanish.pdf\">Spanish</a></li><li data-block-key=\"4gd5p\"><a data-id=\"65943\" data-linktype=\"document\" href=\"/documents/65943/2026-2027_Interfaith_Winter_Shelter_Program_-_Chinese.pdf\">Chinese</a></li><li data-block-key=\"fhi4k\"><a data-id=\"65941\" data-linktype=\"document\" href=\"/documents/65941/2026-2027_Interfaith_Winter_Shelter_Program_-_Filipino.pdf\">Filipino</a></li><li data-block-key=\"c9ecf\"><a data-id=\"65942\" data-linktype=\"document\" href=\"/documents/65942/2026-2027_Interfaith_Winter_Shelter_Program_-_Vietnamese.pdf\">Vietnamese</a></li></ul>"
+    }
+   ]
+  }
+ },
+ "https://www.sf.gov/inclement-weather-protocol-for-dec-20-and-dec-23-2026/": {
+  "page": {
+   "title": "Inclement Cold and Wet Weather Activation for December 20–28, 2026",
+   "lines": [
+    "Cold & Wet Weather Protocol Extended",
+    "Due to continued weather forecasts, HSH has extended Phase 2 of the Cold & Wet Weather Protocol through December 28, 2026.",
+    "Temporary Shelter and Respite Services Available",
+    "The following temporary shelter and respite programs remain available for individuals seeking refuge from the weather during the extended activation period. Self-referrals are accepted on a first-come, first-served basis.",
+    "Guests receive two meals per day.",
+    "Guests may bring up to two bags and must take all belongings when leaving.",
+    "Service animals are welcome.",
+    "Next Door:",
+    "Address: 1001 Polk St.",
+    "Intake Hours: 12/20/2026 - 5:00 PM to 12:00 AM",
+    "12/21/2026 - 24/7 Mats",
+    "12/22/2026 - 24/7 Mats",
+    "12/23/2026 - 24/7 Mats",
+    "12/24/2026 - 24/7 Mats",
+    "12/25/2026 - 24/7 Mats",
+    "12/26/2026 - 24/7 Mats",
+    "12/27/2026 - 24/7 Mats",
+    "12/28/2026 - 24/7 Mats",
+    "Sanctuary:",
+    "Address: 201 8th St.",
+    "Intake Hours: 12/20/2026 - 5:00 PM to 12:00 AM",
+    "12/21/2026 - 5:00 PM to 12:00 AM",
+    "12/22/2026 - 5:00 PM to 12:00 AM",
+    "12/23/2026 - 5:00 PM to 12:00 AM",
+    "12/24/2026 - 5:00 PM to 12:00 AM",
+    "12/25/2026 - 5:00 PM to 12:00 AM",
+    "12/26/2026 - 5:00 PM to 12:00 AM",
+    "12/27/2026 - 5:00 PM to 12:00 AM",
+    "12/28/2026 - 5:00 PM to 12:00 AM",
+    "St. Mary's Cathedral:",
+    "Address: 1111 Gough St. @ Geary Blvd.",
+    "Intake Hours: 12/20/2026 - 6:00 PM to 7:00 AM",
+    "12/21/2026 - 6:00 PM to 7:00 AM",
+    "12/22/2026 - 6:00 PM to 7:00 AM",
+    "12/23/2026 - 6:00 PM to 7:00 AM",
+    "12/24/2026 - 6:00 PM to 7:00 AM",
+    "12/25/2026 - 6:00 PM to 7:00 AM",
+    "12/26/2026 - 6:00 PM to 7:00 AM",
+    "12/27/2026 - 6:00 PM to 7:00 AM",
+    "12/28/2026 - 6:00 PM to 7:00 AM",
+    "Canon Kip:",
+    "Address: 705 Natoma St. @ 8th St.",
+    "Intake Hours: 12/21/2026 - 6:00 PM to 7:00 AM",
+    "12/22/2026 - 6:00 PM to 7:00 AM",
+    "12/23/2026 - 6:00 PM to 7:00 AM",
+    "12/24/2026 - 6:00 PM to 7:00 AM",
+    "12/25/2026 - 6:00 PM to 7:00 AM",
+    "12/26/2026 - 6:00 PM to 7:00 AM",
+    "12/27/2026 - 6:00 PM to 7:00 AM",
+    "12/28/2026 - 6:00 PM to 7:00 AM",
+    "Mission Neighborhood Resource Center:",
+    "(Drop-in Center for respite and warm lunch daily during activation period.)",
+    "Address: 165 Capp St.",
+    "Intake Hours: 12/21/2026 - 7:00 AM to 5:30 PM",
+    "12/22/2026 - 7:00 AM to 5:30 PM",
+    "12/23/2026 - 7:00 AM to 5:30 PM",
+    "12/24/2026 - 6:00 AM to 12:00 PM",
+    "12/25/2026 - Closed",
+    "12/26/2026 - 6:00 AM to 2:00 PM",
+    "12/27/2026 - Closed",
+    "12/28/2026 - 7:00 AM to 5:30 PM",
+    "Phase II activation overview flyer."
+   ]
+  }
+ },
+ "https://foodlocator.sfmfoodbank.org/data/content.json": {
+  "lines": [
+   "You must bring a valid picture ID. If your ID has an old address, please bring 1 piece of mail dated within 3 months.",
+   "No income verification is required.",
+   "All are welcome at our pantries regardless of immigration status.",
+   "Call (415) 824-3663",
+   "Pantry",
+   "Questions",
+   "Answers",
+   "Contact"
+  ]
+ },
+ "https://felton.org/social-services/adult/mother-browns-kitchen/": {
+  "lines": [
+   "Serving as a lifeline for San Francisco's unhoused, formerly unhoused, and food-insecure residents, Mother Brown's Kitchen at 2111 Jennings Street in the Bayview is operated by Felton Institute, providing warm meals and a safe community hub.",
+   "We serve individual clients who are 18 years old or older and are currently experiencing homelessness or are at risk of becoming homeless in the Bayview and throughout the city and county of San Francisco.",
+   "We currently operate as a dine-to-go establishment where clients take their meals with them. The dining room also functions as a community hub, bringing together clients and staff for special events like food box giveaways and holiday donation distributions.",
+   "Breakfast: 7:00 AM - 9:00 AM (Daily)",
+   "Dinner: 5:00 PM - 7:00 PM (Monday - Friday)",
+   "Dinner on Weekends: 4:00 PM - 6:00 PM (Saturday & Sunday)",
+   "Our services are available to anyone at risk of or currently experiencing homelessness, with no program eligibility requirements or need for external paperwork or proof of income. We are committed to reducing barriers to access; only a general program intake application is required to access our services.",
+   "Office Phone: (415) 671-1100",
+   "Address: Bayview Drop-In Center, 2111 Jennings Street, San Francisco, CA 94124"
+  ]
+ },
+ "https://www.martindeporres.org/": {
+  "lines": [
+   "Martin de Porres House of Hospitality | Free meals in San Francisco Skip to content All are welcome Home Mission About Get involved News ••• Home Mission About Get involved News",
+   "Martin's will be closed December 25 through January 11.",
+   "Free Lunch Service",
+   "Monday-Saturday · 12-2 PM",
+   "Join us for a free lunch in our dining room. Meals are often vegetarian and frequently vegan. Bring a container for takeaway at the end of the meal; we will wash and fill it for you.",
+   "Showers",
+   "Monday-Friday · 10 AM-1 PM",
+   "Showers are available on a first-come, first-served basis, with care for your privacy and dignity.",
+   "225 Potrero Avenue",
+   "We welcome groups of one-time volunteers and can usually accommodate 8-10 people at once on weekdays. On weekends, we can accommodate groups of up to 4 people. We ask larger groups to split up across multiple shifts. Please email us or call 415-552-0240 before bringing a group.",
+   "Martin de Porres House of Hospitality 225 Potrero Avenue, San Francisco, CA 94103 (415) 552-0240 info@martindeporres.org"
+  ]
+ },
+ "https://www.sfbec.org/": {
+  "lines": [
+   "Our team is available to assist you during regular business hours, Monday through Friday, from 9:00 am-5:00 pm. Call us at (415) 255-2347 for an appointment.",
+   "Bayanihan Equity Center 616 Minna Street San Francisco, CA 94103 Phone: (415) 255-2347 Fax: (415) 255-2358 HOURS: Monday-Friday, 9:00 am-5:00 pm"
+  ]
+ },
+ "https://www.missionaction.org/our-work/housing-shelter/": {
+  "lines": [
+   "Today, the Dolores Shelter Program (DSP), located at 1050 South Van Ness Avenue, provides emergency overnight shelter, hot meals, and supportive services to adults experiencing homelessness. Onsite case management helps guests connect to housing opportunities, benefits, healthcare, and mental health resources. Since 1982, the program has proudly served Latinx and immigrant communities through bilingual, culturally responsive care.",
+   "DSP is also home to Jazzie's Place, a unique shelter model dedicated to serving the LGBTQ+ community. Jazzie's Place recognizes the disproportionate barriers LGBTQ+ people face in accessing safe housing and is committed to creating an affirming environment where all guests are welcomed, respected, and celebrated.",
+   "The overnight shelter operates daily from 6:00 PM to 8:00 AM. Walk-up guests are welcome on a first-come, first-served basis, with line-up beginning no earlier than 5:30 PM. Intake hours are 1:00 PM to 10:00 PM for check-in, case management, and belongings drop-off only; guests may not remain onsite until shelter doors open at 6:00 PM. Drop-in case management services are available daily from 12:00 PM to 6:00 PM. Guests receive a safe place to stay, hot meals, case management, housing support, benefits navigation, and wellness resources. Jazzie's Place, located within DSP, provides affirming shelter services for LGBTQ+ adults and is currently accepting walk-up and email referrals.",
+   "For additional housing navigation support and shelter access services, please visit our Access Point page.",
+   "Main Office: 415-282-6209 • Fax: 415-282-2826"
+  ]
+ },
+ "https://www.sf.gov/join-adult-shelter-waitlist-san-francisco": {
+  "page": {
+   "title": "Sign up for adult shelter in San Francisco",
+   "lines": [
+    "Next Door: 1001 Polk St. (at Geary)",
+    "MSC-South: 525 5th Street (at Bryant)",
+    "Sanctuary: 201 8th Street (at Howard)",
+    "You will need to move into the shelter the same day. Check-in schedule: Sanctuary: 9:00 am to 10:00 pm",
+    "Next Door: 24 hours a day, 7 days a week",
+    "MSC-South: 9:00 am to 10:00 pm",
+    "MSC South and Next Door: Up to 2 medium (approximately 30-gallon) bags",
+    "1 tent (if rolled up)",
+    "Sanctuary: 1 bag the size of a carry-on suitcase",
+    "Next Door: you can bring one fully assembled bike",
+    "Pets are permitted at all shelters",
+    "Call 628-652-8000 to cancel your request or make any changes to your reservation. This includes changing your phone number and updating your shelter selection.",
+    "Hours: 9:00am to 5:00pm, Monday through Friday.",
+    "Glide offers Muni tokens to people who need help getting to the shelters.",
+    "628-652-8000"
+   ]
+  }
+ },
+ "https://www.raphaelhouse.org/help-for-homeless-families-individuals/": {
+  "lines": [
+   "Raphael House does not keep a separate waitlist and only receives referrals through the Family Coordinated Entry process.",
+   "Please note that Raphael House is not an emergency shelter. For more information on accessing emergency shelter, click here. If you are a family with at least one child under the age of 18 and are seeking shelter, please read on to learn how to access services.",
+   "Survivors of domestic violence can use the HSH reservation system or can also visit sf.gov's list of resources or call Women, Inc's 24/7 support line at: (877) 384-3578.",
+   "1065 Sutter Street",
+   "San Francisco, CA 94109 (415) 345-7200 info@raphaelhouse.org"
+  ]
+ },
+ "https://www.sf.gov/information--temporary-shelter-families-and-pregnant-people": {
+  "page": {
+   "title": "Temporary shelter for families and pregnant people",
+   "lines": [
+    "The School Based Family Shelter Stay Over Program is a self-referral program that provides immediate shelter to families experiencing homelessness and have at least one child enrolled in San Francisco Unified School District.",
+    "Call: 415-879-4316",
+    "7 PM to 7 AM (During School Operations)",
+    "24 hours / 7 days a week (During School Closures and Holidays)",
+    "The 14-Day Urgent Accommodation Voucher (UAV) for Families and Pregnant People is a limited self-referral program that provides immediate shelter to families experiencing a brief and quickly resolvable period of homelessness while in the process of transitioning into a housing placement. To access this program, please contact Compass Family Services UAV Program to inquire about room availability.",
+    "Phone: 415-340-0572",
+    "The 14-Day Emergency Placement Urgent Accommodation Voucher (UAV) for Survivors of Violence is a self-referral program that allows families experiencing homelessness and fleeing:",
+    "Phone: 415-940-2864 or 415-940-2866"
+   ]
+  }
+ },
+ "https://www.huckleberryyouth.org/crisis-shelter/": {
+  "lines": [
+   "415.621.2929",
+   "Established in 1967, Huckleberry House provides 24-hour crisis intervention, resolution services, and emergency shelter for high-need youth ages 12 to 17. Huckleberry House may house 18-year-olds who are enrolled in high school or a GED program.",
+   "Call: 415.621.2929",
+   "(415) 621-2929",
+   "415.621.2929",
+   "+1 (415) 621-2929"
+  ]
+ },
+ "https://www.sf.gov/information/shelter-women-and-children-experiencing-domestic-violence": {
+  "page": {
+   "title": "Shelter for women and children experiencing domestic violence",
+   "lines": [
+    "The location of the shelter is not available to the public. You must call the crisis line listed below to receive shelter services.",
+    "Crisis Line: 877-751-0880 or 415-751-0880",
+    "24-Hour Adult Crisis Line: 877-503-1850",
+    "24-Hour Teen Crisis Line: 877-923-0700",
+    "24-Hour Text Crisis Line: 415-200-3575"
+   ]
+  }
+ },
+ "https://www.stanthonysf.org/services/hygiene-hub/": {
+  "lines": [
+   "As with all St. Anthony's services, the Hygiene Hub recognizes the inherent dignity of our guests. This is why our showers are private, single-occupancy rooms, and our laundry machines are available for guests to self-operate.",
+   "Hours & Location",
+   "Monday, Tuesday, Thursday, Friday: 7:30am - 3:30pm",
+   "Wednesday: 7:30am - 12pm",
+   "150 Golden Gate Avenue, 1st Floor",
+   "Sign ups begin at 6:00am at St. Boniface Church, 133 Golden Gate Avenue",
+   "Note: We will be closed on the following holidays in 2024:",
+   "415-241-2600",
+   "150 Golden Gate Avenue",
+   "415-241-2600"
+  ]
+ },
+ "https://www.sf.gov/resource/2024/local-drop-centers-people-experiencing-homelessness-san-francisco": {
+  "page": {
+   "title": "Local drop-in centers for people experiencing homelessness in San Francisco",
+   "lines": [
+    "165 Capp Street, San Francisco, CA 94110",
+    "Hours vary by service. Call to get more info.",
+    "Phone: 415-869-7977"
+   ]
+  }
+ },
+ "https://www.stanthonysf.org/services/resource-center/": {
+  "lines": [
+   "getting a California ID to secure employment",
+   "By appointment:",
+   "Wednesdays: 8:30am - 12:00pm",
+   "Drop ins:",
+   "Monday, Tuesday, Thursday, Friday: 8:30am - 3:30pm",
+   "121 Golden Gate Avenue, 2nd Floor",
+   "415-592-2855"
+  ]
+ },
+ "https://www.stanthonysf.org/services/clothing/": {
+  "lines": [
+   "Individual Service for Guests 18+:",
+   "Monday-Friday: 8:15am-12:00pm",
+   "Family Service:",
+   "All guests need an appointment.",
+   "First time guests (or guests that haven't shopped with us in over a year) will need to register in person with a Guest Services staff member on the first floor of 121 Golden Gate.",
+   "121 Golden Gate Avenue, 2nd Floor",
+   "415-241-2600",
+   "Note: We will be closed on the following holidays in 2026:",
+   "Thursday, January 1 st New Year's Day",
+   "Monday, January 19 th ML King Day",
+   "Monday, February 16 th President's Day",
+   "Friday, April 3 rd Good Friday",
+   "Monday, May 25 th Memorial Day",
+   "Friday, June 19 th Juneteenth",
+   "Friday, July 3 rd Independence Day",
+   "Monday, September 7 th Labor Day",
+   "Thursday & Friday, November 26 th & 27 th Thanksgiving & Day after Thanksgiving",
+   "Friday, December 25 th Christmas",
+   "Our Impact",
+   "0",
+   "415-241-2600"
+  ]
+ },
+ "https://www.stanthonysf.org/services/tech-lab/": {
+  "lines": [
+   "Our services include faxing, copying, scanning, printing, secure charging of devices, and use of over 40 well-maintained computers. We also offer individual tutoring and a wide range of basic and intermediate computer classes and workshops. Our classes are designed specifically for adults struggling with poverty, addiction, mental health challenges, and/or homelessness.",
+   "Hours & Location",
+   "Monday, Tuesday, Thursday, Friday:",
+   "8:30am - 4:00pm",
+   "Wednesday:",
+   "8:30am - 1:00pm",
+   "150 Golden Gate Avenue, 3rd Floor",
+   "415-592-2766",
+   "150 Golden Gate Avenue"
+  ]
+ },
+ "https://www.stanthonysf.org/services/medical-clinic/": {
+  "lines": [
+   "Hours & Location",
+   "Mon, Tue, Thu, Fri: 8:00am - 4:30pm",
+   "Wednesday: 8:00am - 12:00pm",
+   "Closed daily 12:00 - 1:00pm",
+   "Drop ins:",
+   "Mon, Tue, Wed, Fri: 8:00am - 12:00pm Monday & Thursday: 1:00 - 4:00pm",
+   "150 Golden Gate Avenue, 2nd Floor",
+   "(415) 241-8320",
+   "After Hours: (888) 738-8081",
+   "150 Golden Gate Avenue"
+  ]
+ },
+ "https://communityforwardsf.org/getsupport": {
+  "lines": [
+   "1185 Mission St, San Francisco, CA 94103",
+   "415 734 4200",
+   "Beds are first come, first serve",
+   "Do you identify as a woman, and need a safe place to do your laundry, take a shower, or seek respite?",
+   "Please stop by our 24/7 Drop-In",
+   "211 13th St, San Francisco, CA 94103",
+   "415 534 3356",
+   "Chairs are first come, first serve"
+  ]
+ },
+ "https://www.sf.gov/information/asian-womens-shelter-access-point": {
+  "page": {
+   "title": "Asian Women’s Shelter Access Point",
+   "lines": [
+    "Hours: Monday to Friday from 9:30am to 4pm",
+    "Call us: 415-926-3328",
+    "Leave voicemail after hours"
+   ]
+  }
+ },
+ "https://www.sf.gov/make-right-call-right-help": {
+  "page": {
+   "title": "Make the right call for the right help",
+   "lines": [
+    "911 is for police, fire, and medical emergencies, including:"
+   ],
+   "contact": [
+    {
+     "type": "contact",
+     "value": {
+      "address": [
+       {
+        "type": "address",
+        "value": {
+         "line1": "1011 Turk Street",
+         "city": "San Francisco",
+         "state": "CA",
+         "zip": "94102",
+         "location_notes": "<p data-block-key=\"js4p0\"><a href=\"https://sf.gov/information/contact-department-emergency-management\">Contact us</a></p>"
+        }
+       }
+      ],
+      "phone": [],
+      "social_media_other": []
+     }
+    }
+   ]
+  }
+ },
+ "https://988lifeline.org/": {
+  "lines": [
+   "988 Lifeline - If you need emotional support, reach out to the national mental health hotline: 988. Accessibility Controls Skip to content We value your privacy. Close"
+  ]
+ },
+ "https://www.sfmfoodbank.org/find-food/": {
+  "lines": [
+   "Dial 211 for food options from other organizations or follow the link below."
+  ]
+ },
+ "https://www.sfsafehouse.org/": {
+  "lines": [
+   "415-907-9911",
+   "San Francisco Bay Area Human Trafficking Hotline 415.907.9911"
+  ]
+ },
+ "https://www.glide.org/programs/daily-free-meals/": {
+  "lines": [
+   "The Daily Free Meals program has no eligibility requirements. Clients are not required to complete an intake form prior to receiving a meal.",
+   "Breakfast: 7:30 am - 9:00 am (7:30 am for ADA and seniors)",
+   "Lunch: 11:30 am - 1:00 pm (including Sat & Sun)",
+   "Dinner: 3:30 - 5:00 pm (Mon - Sun)",
+   "Meal Times for Seniors, Families and Adults with Disabilities",
+   "Special breakfast service reserved for seniors, families and adults with disabilities each morning from 7:30 - 8:00 am.",
+   "330 Ellis St., San Francisco, CA 94102 | info@glide.org"
+  ]
+ },
+ "https://www.stanthonysf.org/services/dining-room/": {
+  "lines": [
+   "Open 7 Days a Week",
+   "Breakfast service: dine-in or to go, starting at 7am",
+   "Lunch service: dine-in, 10:00am-1:30pm",
+   "Afternoon hot meal service: to go, 2:00pm, Monday - Friday",
+   "121 Golden Gate Avenue, 1st Floor",
+   "415-241-2600",
+   "415-241-2600"
+  ]
+ },
+ "https://www.ecs-sf.org/sanctuary": {
+  "lines": [
+   "To contact Sanctuary directly, call (628) 626-1210."
+  ]
+ },
+ "https://felton.org/social-services/adult/bayview-drop-in-center": {
+  "lines": [
+   "Providing access to showers, laundry, meals, and lockers, Felton Institute operates a drop-in center at 2111 Jennings Street in the Bayview for San Francisco residents who are at risk of or experiencing homelessness.",
+   "Drop-In Center/Client Lounge: 3:30 PM - 7:30 AM (Daily)",
+   "Doors close at midnight for walk-ins; however, referrals are admitted all night based on availability. Please call the front desk at (415) 671-1100 for referral details.",
+   "Mail Service: 9:00 AM - 4:30 PM (Monday - Friday)",
+   "Showers: 8:00 AM - 12:00 AM. Last shower at 11:30 PM (Daily)",
+   "Brief closures throughout the day for cleaning.",
+   "Laundry: 8:00 AM - 12:00 AM. Last wash at 11:00 PM (Daily)",
+   "Our services are available to anyone at risk of or currently experiencing homelessness, with no program eligibility requirements or need for external paperwork or proof of income. We are committed to reducing barriers to access; only a general program intake application is required to access our services.",
+   "Office Phone: (415) 671-1100",
+   "Address: 2111 Jennings Street, San Francisco, CA 94124"
+  ]
+ },
+ "https://www.glide.org/programs/welcome-center/": {
+  "lines": [
+   "Hygiene Kit Distribution | Case Management | Completing SSI applications | Medical/CalFresh | Housing applications | Blanket distribution",
+   "DMV ID Vouchers | Birth certificates | Employment referrals | Workforce development",
+   "Blanket Distribution Mon, Wed, Fri, at 4pm while supplies last.",
+   "General Service Hours",
+   "Monday through Friday: 8:30 am-5:30 pm",
+   "Services now available indoors in Room 101, Monday-Friday, 8:30 am - 2:00 pm.",
+   "For more information about these programs, contact the Walk-In Center. 415-674-6012",
+   "330 Ellis St., San Francisco, CA 94102 | info@glide.org"
+  ]
+ },
+ "https://www.sf.gov/location/tom-waddell-urban-health-clinic": {
+  "page": {
+   "title": "Tom Waddell Urban Health Clinic",
+   "lines": [
+    "415-682-1722"
+   ],
+   "contact": [
+    {
+     "type": "contact",
+     "value": {
+      "address": [
+       {
+        "type": "address",
+        "value": {
+         "address_title": "Tom Waddell Urban Health Clinic",
+         "location_name": "Tom Waddell Urban Health Clinic",
+         "line1": "230 Golden Gate Avenue",
+         "city": "San Francisco",
+         "state": "CA",
+         "zip": "94102",
+         "location_notes": "<p data-block-key=\"g9jfc\">Closed every day from 12:00 pm- 1:00 pm</p><p data-block-key=\"nalpr\">If you need urgent care, please visit the <a href=\"/node/4640\">Maria X Martinez Health Resource Center</a>.</p><p data-block-key=\"shsys\">Closed during <a href=\"https://sfgov.org/city-and-county-san-francisco-holidays\">San Francisco City holidays.</a></p>",
+         "hours": {
+          "days": "custom_hours",
+          "all": {
+           "open": "08:00:00",
+           "closed": "17:00:00",
+           "break_hours": []
+          },
+          "monday": {
+           "open": "08:00:00",
+           "closed": "17:00:00",
+           "break_hours": []
+          },
+          "tuesday": {
+           "open": "08:00:00",
+           "closed": "17:00:00",
+           "break_hours": []
+          },
+          "wednesday": {
+           "open": "08:00:00",
+           "closed": "17:00:00",
+           "break_hours": []
+          },
+          "thursday": {
+           "open": "13:00:00",
+           "closed": "17:00:00",
+           "break_hours": []
+          },
+          "friday": {
+           "open": "08:00:00",
+           "closed": "17:00:00",
+           "break_hours": []
+          },
+          "saturday": {
+           "break_hours": []
+          },
+          "sunday": {
+           "break_hours": []
+          }
+         }
+        }
+       }
+      ],
+      "phone": [
+       {
+        "type": "phone",
+        "value": {
+         "phone_number": "628-754-7800"
+        }
+       },
+       {
+        "type": "phone",
+        "value": {
+         "phone_number": "415-682-1722",
+         "details": "Spanish and Chinese"
+        }
+       }
+      ],
+      "social_media_other": []
+     }
+    }
+   ]
+  }
+ },
+ "https://www.sf.gov/location/episcopal-community-services-ecs": {
+  "page": {
+   "title": "Episcopal Community Services (ECS) Access Point",
+   "lines": [
+    "Navigation direct line: 628-237-6460"
+   ],
+   "contact": [
+    {
+     "type": "contact",
+     "value": {
+      "address": [
+       {
+        "type": "address",
+        "value": {
+         "address_title": "Episcopal Community Services (ECS)  Access Point",
+         "location_name": "Episcopal Community Services (ECS)  Access Point",
+         "line1": "123 10th St.",
+         "city": "San Francisco",
+         "state": "CA",
+         "zip": "94103",
+         "location_notes": "<p data-block-key=\"9bwq5\">Wednesdays:</p><ul><li data-block-key=\"xyupj\">9 am to 12 pm and 2pm to 4pm</li></ul>",
+         "hours": {
+          "days": "set_hours",
+          "all": {
+           "open": "09:00:00",
+           "closed": "12:00:00",
+           "break_hours": []
+          },
+          "monday": {
+           "open": "09:00:00",
+           "closed": "12:00:00",
+           "break_hours": []
+          },
+          "tuesday": {
+           "open": "09:00:00",
+           "closed": "12:00:00",
+           "break_hours": []
+          },
+          "wednesday": {
+           "open": "09:00:00",
+           "closed": "12:00:00",
+           "break_hours": []
+          },
+          "thursday": {
+           "open": "09:00:00",
+           "closed": "12:00:00",
+           "break_hours": []
+          },
+          "friday": {
+           "open": "09:00:00",
+           "closed": "12:00:00",
+           "break_hours": []
+          }
+         }
+        }
+       }
+      ],
+      "phone": [
+       {
+        "type": "phone",
+        "value": {
+         "phone_number": "628-626-1386"
+        }
+       }
+      ],
+      "social_media_other": []
+     }
+    }
+   ]
+  }
+ },
+ "https://www.sfmta.com/discounts-people-experiencing-homelessness": {
+  "lines": [
+   "☎ 311 (Outside SF 415.701.2311; TTY 415.701.2323) Free language assistance / 免費語言協助 / Ayuda gratis con el idioma / Бесплатная помощь переводчиков / Trợ giúp Thông dịch Miễn phí / Assistance linguistique gratuite / 無料の言語支援 / 무료 언어 지원 / Libreng tulong para sa wikang Filipino"
+  ]
+ },
+ "https://www.sf.gov/san-francisco-street-team": {
+  "page": {
+   "title": "San Francisco Street Team",
+   "lines": [
+    "Call 311 or go to sf.gov/311 request Street Team services."
+   ],
+   "contact": [
+    {
+     "type": "contact",
+     "value": {
+      "address": [],
+      "phone": [],
+      "social_media_other": []
+     }
+    }
+   ]
+  }
+ },
+ "https://www.glide.org/contact/": {
+  "lines": [
+   "(415) 674-6000",
+   "(415) 674-6000"
+  ]
+ },
+ "https://www.sf.gov/resource/2024/get-person-homelessness-help-san-francisco": {
+  "page": {
+   "title": "Get in-person homelessness help in San Francisco",
+   "lines": [
+    "Adult Overnight Shelter (City's only Walk-Up / Self-referral Shelter)"
+   ]
+  }
+ },
+ "https://www.sf.gov/departments--homelessness-and-supportive-housing": {
+  "page": {
+   "title": "Homelessness and Supportive Housing",
+   "alert": [
+    {
+     "type": "alert",
+     "value": {
+      "alert_style": "information",
+      "title": "Cold & Wet Weather Activation",
+      "description": "<p data-block-key=\"821gb\">Cold &amp; Wet Weather Protocol extended through Dec. 28, with <a data-id=\"112251\" data-linktype=\"page\" data-parent-id=\"2\" href=\"/inclement-weather-protocol-for-dec-20-and-dec-23-2026/\">temporary shelters &amp; respite services available.</a></p>",
+      "expiration_date": "2026-12-28"
+     }
+    }
+   ],
+   "contact": [
+    {
+     "type": "contact",
+     "value": {
+      "address": [
+       {
+        "type": "address",
+        "value": {
+         "line1": "440 Turk St.",
+         "city": "San Francisco",
+         "state": "CA",
+         "zip": "94102",
+         "location_notes": "<p data-block-key=\"pu6qd\"></p>"
+        }
+       }
+      ],
+      "phone": [
+       {
+        "type": "phone",
+        "value": {
+         "owner": "General information",
+         "phone_number": "628-652-7700",
+         "details": "Monday through Friday, 8 AM to 5 PM"
+        }
+       }
+      ],
+      "social_media_other": [
+       {
+        "type": "title_and_text",
+        "value": {
+         "title": "Stay up to date",
+         "text": "<h4 data-block-key=\"ri8xr\">Blog</h4><ul><li data-block-key=\"doqnc\"><a href=\"https://sfhsh.medium.com/\">Medium</a></li></ul><h4 data-block-key=\"8cjnu\">News</h4><ul><li data-block-key=\"fei0c\"><a href=\"https://www.sf.gov/departments--homelessness-and-supportive-housing/news\">Press Releases</a></li></ul><h4 data-block-key=\"ddv26\">Social Media</h4><ul><li data-block-key=\"kck6\"><a href=\"https://bsky.app/profile/sfhsh.bsky.social\">Bluesky</a></li><li data-block-key=\"5olv5\"><a href=\"https://www.facebook.com/SanFranciscoHSH\">Facebook</a></li><li data-block-key=\"fei65\"><a href=\"https://www.linkedin.com/company/san-francisco-department-of-homelessness-and-supportive-housing\">LinkedIn</a></li><li data-block-key=\"ag2ja\"><a href=\"https://x.com/SF_HSH\">Twitter (X)</a></li><li data-block-key=\"3jhrm\"><a href=\"https://www.youtube.com/@sf_hsh\">YouTube</a></li></ul><p data-block-key=\"ctsbb\"></p>"
+        }
+       }
+      ]
+     }
+    }
+   ],
+   "lines": []
+  }
+ },
+ "https://www.sf.gov/location/maria-x-martinez-health-resource-center": {
+  "page": {
+   "title": "Maria X Martinez Health Resource Center",
+   "lines": [
+    "Maria X Martinez Health Resource Center"
+   ],
+   "contact": [
+    {
+     "type": "contact",
+     "value": {
+      "address": [
+       {
+        "type": "address",
+        "value": {
+         "address_title": "Maria X Martinez Health Resource Center",
+         "location_name": "Maria X Martinez Health Resource Center",
+         "line1": "555 Stevenson Street",
+         "city": "San Francisco",
+         "state": "CA",
+         "zip": "94103",
+         "location_notes": "<p data-block-key=\"h1yp2\">Closed on <a href=\"https://sfgov.org/city-and-county-san-francisco-holidays\">San Francisco city holidays</a>. </p>",
+         "hours": {
+          "days": "custom_hours",
+          "all": {
+           "open": "08:30:00",
+           "closed": "16:30:00",
+           "break_hours": []
+          },
+          "monday": {
+           "open": "08:30:00",
+           "closed": "16:30:00",
+           "break_hours": []
+          },
+          "tuesday": {
+           "open": "08:30:00",
+           "closed": "16:30:00",
+           "break_hours": []
+          },
+          "wednesday": {
+           "open": "10:00:00",
+           "closed": "16:30:00",
+           "break_hours": []
+          },
+          "thursday": {
+           "open": "08:30:00",
+           "closed": "16:30:00",
+           "break_hours": []
+          },
+          "friday": {
+           "open": "08:30:00",
+           "closed": "16:30:00",
+           "break_hours": []
+          },
+          "saturday": {
+           "open": "08:30:00",
+           "closed": "16:30:00",
+           "break_hours": []
+          },
+          "sunday": {
+           "break_hours": []
+          }
+         }
+        }
+       }
+      ],
+      "phone": [
+       {
+        "type": "phone",
+        "value": {
+         "owner": "Main phone number",
+         "phone_number": "628-217-5800"
+        }
+       },
+       {
+        "type": "phone",
+        "value": {
+         "owner": "Fax number",
+         "phone_number": "628-217-5802"
+        }
+       }
+      ],
+      "social_media_other": []
+     }
+    }
+   ]
+  }
+ },
+ "https://sf.gov/location/behavioral-health-access-center-bhac": {
+  "page": {
+   "title": "Behavioral Health Access Center (BHAC)",
+   "lines": [
+    "Behavioral Health Access Center (BHAC)"
+   ],
+   "contact": [
+    {
+     "type": "contact",
+     "value": {
+      "address": [
+       {
+        "type": "address",
+        "value": {
+         "address_title": "Behavioral Health Access Center",
+         "location_name": "Behavioral Health Access Center",
+         "line1": "1380 Howard Street",
+         "line2": "at 10th), 1st Floor",
+         "city": "San Francisco",
+         "state": "CA",
+         "zip": "94103",
+         "location_notes": "<p data-block-key=\"3ll1k\"></p>",
+         "hours": {
+          "days": "custom_hours",
+          "all": {
+           "open": "08:00:00",
+           "closed": "16:00:00",
+           "break_hours": []
+          },
+          "monday": {
+           "open": "08:00:00",
+           "closed": "19:00:00",
+           "break_hours": []
+          },
+          "tuesday": {
+           "open": "08:00:00",
+           "closed": "19:00:00",
+           "break_hours": []
+          },
+          "wednesday": {
+           "open": "08:00:00",
+           "closed": "19:00:00",
+           "break_hours": []
+          },
+          "thursday": {
+           "open": "08:00:00",
+           "closed": "19:00:00",
+           "break_hours": []
+          },
+          "friday": {
+           "open": "08:00:00",
+           "closed": "19:00:00",
+           "break_hours": []
+          },
+          "saturday": {
+           "open": "09:00:00",
+           "closed": "16:00:00",
+           "break_hours": []
+          },
+          "sunday": {
+           "open": "09:00:00",
+           "closed": "16:00:00",
+           "break_hours": []
+          }
+         }
+        }
+       }
+      ],
+      "phone": [
+       {
+        "type": "phone",
+        "value": {
+         "owner": "Call Us",
+         "phone_number": "888-246-3333",
+         "details": "Call our 24/7 access line for information on mental health and substance use services."
+        }
+       }
+      ],
+      "social_media_other": []
+     }
+    }
+   ]
+  }
+ },
+ "https://www.sf.gov/location/dolores-street-community-services": {
+  "page": {
+   "title": "Mission Action Access Point",
+   "lines": [
+    "Mission Action Access Point"
+   ],
+   "contact": [
+    {
+     "type": "contact",
+     "value": {
+      "address": [
+       {
+        "type": "address",
+        "value": {
+         "address_title": "Mission Action Access Point",
+         "location_name": "Mission Action Access Point",
+         "line1": "2645 Mission St",
+         "city": "San Francisco",
+         "state": "CA",
+         "zip": "94110",
+         "location_notes": "<p data-block-key=\"775x6\"></p>",
+         "hours": {
+          "days": "set_hours",
+          "all": {
+           "open": "09:00:00",
+           "closed": "15:30:00",
+           "break_hours": []
+          },
+          "monday": {
+           "open": "09:00:00",
+           "closed": "15:30:00",
+           "break_hours": []
+          },
+          "tuesday": {
+           "open": "09:00:00",
+           "closed": "15:30:00",
+           "break_hours": []
+          },
+          "wednesday": {
+           "open": "09:00:00",
+           "closed": "15:30:00",
+           "break_hours": []
+          },
+          "thursday": {
+           "open": "09:00:00",
+           "closed": "15:30:00",
+           "break_hours": []
+          },
+          "friday": {
+           "open": "09:00:00",
+           "closed": "15:30:00",
+           "break_hours": []
+          }
+         }
+        }
+       }
+      ],
+      "phone": [
+       {
+        "type": "phone",
+        "value": {
+         "phone_number": "415-857-7762"
+        }
+       }
+      ],
+      "social_media_other": []
+     }
+    }
+   ]
+  }
+ },
+ "https://www.sf.gov/location/swords-plowshares-swords": {
+  "page": {
+   "title": "Swords to Plowshares Veterans Access Point",
+   "lines": [
+    "Swords to Plowshares Veterans Access Point"
+   ],
+   "contact": [
+    {
+     "type": "contact",
+     "value": {
+      "address": [
+       {
+        "type": "address",
+        "value": {
+         "address_title": "Swords to Plowshares Veterans Access Point",
+         "location_name": "Swords to Plowshares Veterans Access Point",
+         "line1": "1060 Howard St.",
+         "city": "San Francisco",
+         "state": "CA",
+         "zip": "94103",
+         "location_notes": "<p data-block-key=\"cmw3x\"></p>",
+         "hours": {
+          "days": "custom_hours",
+          "all": {
+           "open": "08:00:00",
+           "closed": "16:00:00",
+           "break_hours": []
+          },
+          "monday": {
+           "open": "09:00:00",
+           "closed": "16:00:00",
+           "break_hours": []
+          },
+          "tuesday": {
+           "open": "08:00:00",
+           "closed": "16:00:00",
+           "break_hours": []
+          },
+          "wednesday": {
+           "open": "08:00:00",
+           "closed": "16:00:00",
+           "break_hours": []
+          },
+          "thursday": {
+           "open": "08:00:00",
+           "closed": "16:00:00",
+           "break_hours": []
+          },
+          "friday": {
+           "open": "08:00:00",
+           "closed": "16:00:00",
+           "break_hours": []
+          },
+          "saturday": {
+           "break_hours": []
+          },
+          "sunday": {
+           "break_hours": []
+          }
+         }
+        }
+       }
+      ],
+      "phone": [
+       {
+        "type": "phone",
+        "value": {
+         "phone_number": "415-727-8387"
+        }
+       }
+      ],
+      "social_media_other": []
+     }
+    }
+   ]
+  }
+ },
+ "https://www.sf.gov/location/central-city-access-point": {
+  "page": {
+   "title": "Central City Family Access Point",
+   "lines": [
+    "Central City Family Access Point"
+   ],
+   "contact": [
+    {
+     "type": "contact",
+     "value": {
+      "address": [
+       {
+        "type": "address",
+        "value": {
+         "address_title": "Central City Access Point Operated by Compass Family Services",
+         "location_name": "Central City Access Point Operated by Compass Family Services",
+         "line1": "37 Grove St.",
+         "city": "San Francisco",
+         "state": "CA",
+         "zip": "94102",
+         "hours": {
+          "days": "custom_hours",
+          "all": {
+           "open": "09:00:00",
+           "closed": "17:00:00",
+           "break_hours": []
+          },
+          "monday": {
+           "open": "09:00:00",
+           "closed": "17:00:00",
+           "break_hours": []
+          },
+          "tuesday": {
+           "open": "09:00:00",
+           "closed": "12:00:00",
+           "break_hours": []
+          },
+          "wednesday": {
+           "open": "09:00:00",
+           "closed": "17:00:00",
+           "break_hours": []
+          },
+          "thursday": {
+           "open": "09:00:00",
+           "closed": "17:00:00",
+           "break_hours": []
+          },
+          "friday": {
+           "open": "09:00:00",
+           "closed": "17:00:00",
+           "break_hours": []
+          },
+          "saturday": {
+           "break_hours": []
+          },
+          "sunday": {
+           "break_hours": []
+          }
+         }
+        }
+       }
+      ],
+      "phone": [
+       {
+        "type": "phone",
+        "value": {
+         "phone_number": "415-644-0151"
+        }
+       }
+      ],
+      "social_media_other": []
+     }
+    }
+   ]
+  }
+ },
+ "https://www.sf.gov/location/bayview-access-point": {
+  "page": {
+   "title": "Bayview Family Access Point",
+   "lines": [
+    "Bayview Family Access Point"
+   ],
+   "contact": [
+    {
+     "type": "contact",
+     "value": {
+      "address": [
+       {
+        "type": "address",
+        "value": {
+         "address_title": "Bayview Access Point",
+         "location_name": "Bayview Access Point",
+         "line1": "1641 La Salle Avenue",
+         "city": "San Francisco",
+         "state": "CA",
+         "zip": "94124",
+         "location_notes": "<p data-block-key=\"r3xsr\">Daily:</p><ul><li data-block-key=\"4yu4e\">Closed: 11:30 am to 12:30 pm for lunch </li></ul><p data-block-key=\"16faq\">1st &amp; 3rd Thursday of the month:</p><ul><li data-block-key=\"9jrec\">Closed: 11:30 am to 3:30 pm for training</li></ul>",
+         "hours": {
+          "days": "set_hours",
+          "all": {
+           "open": "07:00:00",
+           "closed": "17:00:00",
+           "break_hours": []
+          },
+          "monday": {
+           "open": "07:00:00",
+           "closed": "17:00:00",
+           "break_hours": []
+          },
+          "tuesday": {
+           "open": "07:00:00",
+           "closed": "17:00:00",
+           "break_hours": []
+          },
+          "wednesday": {
+           "open": "07:00:00",
+           "closed": "17:00:00",
+           "break_hours": []
+          },
+          "thursday": {
+           "open": "07:00:00",
+           "closed": "17:00:00",
+           "break_hours": []
+          },
+          "friday": {
+           "open": "07:00:00",
+           "closed": "17:00:00",
+           "break_hours": []
+          }
+         }
+        }
+       }
+      ],
+      "phone": [
+       {
+        "type": "phone",
+        "value": {
+         "phone_number": "415-430-6320"
+        }
+       }
+      ],
+      "social_media_other": []
+     }
+    }
+   ]
+  }
+ },
+ "https://www.sf.gov/location/mission-access-point": {
+  "page": {
+   "title": "Mission Family Access Point",
+   "lines": [
+    "Mission Family Access Point"
+   ],
+   "contact": [
+    {
+     "type": "contact",
+     "value": {
+      "address": [
+       {
+        "type": "address",
+        "value": {
+         "address_title": "Mission Access Point",
+         "location_name": "Mission Access Point",
+         "line1": "2871 Mission St.",
+         "city": "San Francisco",
+         "state": "CA",
+         "zip": "94110",
+         "location_notes": "<p data-block-key=\"y1r6r\">Daily:</p><ul><li data-block-key=\"72ql4\">Closed: 11:30 am to 12:30 pm for lunch </li></ul><p data-block-key=\"164l0\">1st &amp; 3rd Thursday of the month:</p><ul><li data-block-key=\"9gj3q\">Closed: 11:30 am to 3:30 pm for training</li></ul>",
+         "hours": {
+          "days": "set_hours",
+          "all": {
+           "open": "07:00:00",
+           "closed": "17:00:00",
+           "break_hours": []
+          },
+          "monday": {
+           "open": "07:00:00",
+           "closed": "17:00:00",
+           "break_hours": []
+          },
+          "tuesday": {
+           "open": "07:00:00",
+           "closed": "17:00:00",
+           "break_hours": []
+          },
+          "wednesday": {
+           "open": "07:00:00",
+           "closed": "17:00:00",
+           "break_hours": []
+          },
+          "thursday": {
+           "open": "07:00:00",
+           "closed": "17:00:00",
+           "break_hours": []
+          },
+          "friday": {
+           "open": "07:00:00",
+           "closed": "17:00:00",
+           "break_hours": []
+          }
+         }
+        }
+       }
+      ],
+      "phone": [
+       {
+        "type": "phone",
+        "value": {
+         "phone_number": "415-972-1281"
+        }
+       }
+      ],
+      "social_media_other": []
+     }
+    }
+   ]
+  }
+ },
+ "https://www.sf.gov/location/larkin-street-youth-services": {
+  "page": {
+   "title": "Larkin Street Youth Services Access Point",
+   "lines": [
+    "Larkin Street Youth Services Access Point"
+   ],
+   "contact": [
+    {
+     "type": "contact",
+     "value": {
+      "address": [
+       {
+        "type": "address",
+        "value": {
+         "address_title": "Larkin Street Youth Services  Access Point",
+         "location_name": "Larkin Street Youth Services  Access Point",
+         "line1": "134 Golden Gate Ave",
+         "city": "San Francisco",
+         "state": "CA",
+         "zip": "94102",
+         "location_notes": "<ul><li data-block-key=\"v3zda\">Drop-in Services: 10 AM - 12 PM</li><li data-block-key=\"76jrv\">By Appointment: 1 PM - 4PM</li></ul>",
+         "hours": {
+          "days": "set_hours",
+          "all": {
+           "open": "09:00:00",
+           "closed": "17:00:00",
+           "break_hours": []
+          },
+          "monday": {
+           "open": "09:00:00",
+           "closed": "17:00:00",
+           "break_hours": []
+          },
+          "tuesday": {
+           "open": "09:00:00",
+           "closed": "17:00:00",
+           "break_hours": []
+          },
+          "wednesday": {
+           "open": "09:00:00",
+           "closed": "17:00:00",
+           "break_hours": []
+          },
+          "thursday": {
+           "open": "09:00:00",
+           "closed": "17:00:00",
+           "break_hours": []
+          },
+          "friday": {
+           "open": "09:00:00",
+           "closed": "17:00:00",
+           "break_hours": []
+          }
+         }
+        }
+       }
+      ],
+      "phone": [
+       {
+        "type": "phone",
+        "value": {
+         "phone_number": "415-673-0911",
+         "details": "Extension: 456"
+        }
+       }
+      ],
+      "social_media_other": []
+     }
+    }
+   ]
+  }
+ },
+ "https://www.sf.gov/location/lyric-center-lgbtqq-youth": {
+  "page": {
+   "title": "LYRIC Center for LGBTQQ+ Youth Access Point",
+   "lines": [
+    "LYRIC Center for LGBTQQ+ Youth Access Point"
+   ],
+   "contact": [
+    {
+     "type": "contact",
+     "value": {
+      "address": [
+       {
+        "type": "address",
+        "value": {
+         "address_title": "LYRIC Center for LGBTQQ+ Youth Access Point",
+         "location_name": "LYRIC Center for LGBTQQ+ Youth Access Point",
+         "line1": "127 Collingwood Street",
+         "city": "San Francisco",
+         "state": "CA",
+         "zip": "94114",
+         "location_notes": "<p data-block-key=\"koz9b\"><b>Drop-in Hours</b><br/>This access point is open Monday through Thursday for drop-in services from 10:00 AM - 4:00 PM.</p><p data-block-key=\"akr1m\"></p><p data-block-key=\"c5toh\"><b>By Appointment</b><br/>This access point is open Friday by appointment-only.</p>",
+         "hours": {
+          "days": "custom_hours",
+          "all": {
+           "break_hours": []
+          },
+          "monday": {
+           "open": "10:00:00",
+           "closed": "16:00:00",
+           "break_hours": []
+          },
+          "tuesday": {
+           "open": "10:00:00",
+           "closed": "16:00:00",
+           "break_hours": []
+          },
+          "wednesday": {
+           "open": "10:00:00",
+           "closed": "16:00:00",
+           "break_hours": []
+          },
+          "thursday": {
+           "open": "10:00:00",
+           "closed": "16:00:00",
+           "break_hours": []
+          },
+          "friday": {
+           "break_hours": []
+          },
+          "saturday": {
+           "break_hours": []
+          },
+          "sunday": {
+           "break_hours": []
+          }
+         }
+        }
+       }
+      ],
+      "phone": [
+       {
+        "type": "phone",
+        "value": {
+         "phone_number": "415-703-6150",
+         "extension": "177"
+        }
+       }
+      ],
+      "social_media_other": []
+     }
+    }
+   ]
+  }
+ },
+ "https://www.sf.gov/location/sf-lgbt-center": {
+  "page": {
+   "title": "The SF LGBT Center Access Point",
+   "lines": [
+    "The SF LGBT Center Access Point"
+   ],
+   "alert": [
+    {
+     "type": "alert",
+     "value": {
+      "alert_style": "information",
+      "description": "<p data-block-key=\"mqc4n\">This Access Point will be closed 12/24/26 through 1/1/2027.</p>",
+      "expiration_date": "2027-01-01"
+     }
+    }
+   ],
+   "contact": [
+    {
+     "type": "contact",
+     "value": {
+      "address": [
+       {
+        "type": "address",
+        "value": {
+         "address_title": "The SF LGBT Center Access Point",
+         "location_name": "The SF LGBT Center Access Point",
+         "line1": "1800 Market St.",
+         "city": "San Francisco",
+         "state": "CA",
+         "zip": "94102",
+         "location_notes": "<p data-block-key=\"zyv4d\"></p>",
+         "hours": {
+          "days": "custom_hours",
+          "all": {
+           "open": "10:00:00",
+           "closed": "18:00:00",
+           "break_hours": []
+          },
+          "monday": {
+           "open": "10:00:00",
+           "closed": "18:00:00",
+           "break_hours": []
+          },
+          "tuesday": {
+           "open": "10:00:00",
+           "closed": "18:00:00",
+           "break_hours": []
+          },
+          "wednesday": {
+           "open": "10:00:00",
+           "closed": "18:00:00",
+           "break_hours": []
+          },
+          "thursday": {
+           "open": "10:00:00",
+           "closed": "18:00:00",
+           "break_hours": []
+          },
+          "friday": {
+           "break_hours": []
+          },
+          "saturday": {
+           "break_hours": []
+          },
+          "sunday": {
+           "break_hours": []
+          }
+         }
+        }
+       }
+      ],
+      "phone": [
+       {
+        "type": "phone",
+        "value": {
+         "phone_number": "415-865-5612"
+        }
+       }
+      ],
+      "social_media_other": []
+     }
+    }
+   ]
+  }
+ },
+ "https://www.sf.gov/location/3rd-street-youth-center-and-clinic": {
+  "page": {
+   "title": "3rd Street Youth Center and Clinic Access Point",
+   "lines": [
+    "3rd Street Youth Center and Clinic Access Point"
+   ],
+   "alert": [
+    {
+     "type": "alert",
+     "value": {
+      "alert_style": "information",
+      "description": "<p data-block-key=\"aaig6\">This Access Point will be closed 12/23/26 through 12/28/26, 12/31/26, and 1/1/2027. </p>",
+      "expiration_date": "2027-01-01"
+     }
+    }
+   ],
+   "contact": [
+    {
+     "type": "contact",
+     "value": {
+      "address": [
+       {
+        "type": "address",
+        "value": {
+         "address_title": "3rd Street Youth Center and Clinic Access Point",
+         "location_name": "3rd Street Youth Center and Clinic Access Point",
+         "line1": "5688 3rd Street",
+         "city": "San Francisco",
+         "state": "CA",
+         "zip": "94124",
+         "location_notes": "<p data-block-key=\"8n0jh\"></p>",
+         "hours": {
+          "days": "set_hours",
+          "all": {
+           "open": "09:30:00",
+           "closed": "17:00:00",
+           "break_hours": []
+          },
+          "monday": {
+           "open": "09:30:00",
+           "closed": "17:00:00",
+           "break_hours": []
+          },
+          "tuesday": {
+           "open": "09:30:00",
+           "closed": "17:00:00",
+           "break_hours": []
+          },
+          "wednesday": {
+           "open": "09:30:00",
+           "closed": "17:00:00",
+           "break_hours": []
+          },
+          "thursday": {
+           "open": "09:30:00",
+           "closed": "17:00:00",
+           "break_hours": []
+          },
+          "friday": {
+           "open": "09:30:00",
+           "closed": "17:00:00",
+           "break_hours": []
+          }
+         }
+        }
+       }
+      ],
+      "phone": [
+       {
+        "type": "phone",
+        "value": {
+         "phone_number": "415-713-5952"
+        }
+       }
+      ],
+      "social_media_other": []
+     }
+    }
+   ]
+  }
+ },
+ "https://www.sf.gov/location/safehouse-access-point": {
+  "page": {
+   "title": "SafeHouse Access Point",
+   "lines": [
+    "SafeHouse Access Point"
+   ],
+   "contact": [
+    {
+     "type": "contact",
+     "value": {
+      "address": [
+       {
+        "type": "address",
+        "value": {
+         "address_title": "Safehouse Access Point",
+         "location_name": "Safehouse Access Point",
+         "line1": "1089 Mission Street",
+         "city": "San Francisco",
+         "state": "CA",
+         "zip": "94103",
+         "hours": {
+          "days": "set_hours",
+          "all": {
+           "open": "13:00:00",
+           "closed": "21:00:00",
+           "break_hours": []
+          },
+          "monday": {
+           "open": "13:00:00",
+           "closed": "21:00:00",
+           "break_hours": []
+          },
+          "tuesday": {
+           "open": "13:00:00",
+           "closed": "21:00:00",
+           "break_hours": []
+          },
+          "wednesday": {
+           "open": "13:00:00",
+           "closed": "21:00:00",
+           "break_hours": []
+          },
+          "thursday": {
+           "open": "13:00:00",
+           "closed": "21:00:00",
+           "break_hours": []
+          },
+          "friday": {
+           "open": "13:00:00",
+           "closed": "21:00:00",
+           "break_hours": []
+          }
+         }
+        }
+       }
+      ],
+      "phone": [
+       {
+        "type": "phone",
+        "value": {}
+       }
+      ],
+      "social_media_other": []
+     }
+    }
+   ]
+  }
+ },
+ "https://www.sf.gov/location/st-vincent-de-paul-riley-center-access-point": {
+  "page": {
+   "title": "St. Vincent De Paul – Riley Center Access Point",
+   "lines": [
+    "St. Vincent De Paul - Riley Center Access Point"
+   ],
+   "alert": [
+    {
+     "type": "alert",
+     "value": {
+      "alert_style": "information",
+      "description": "<p data-block-key=\"qczny\">This Access Point will be closed 12/24/26, 12/25/26, 12/31/26 and 1/01/2027.</p>",
+      "expiration_date": "2027-01-01"
+     }
+    }
+   ],
+   "contact": [
+    {
+     "type": "contact",
+     "value": {
+      "address": [
+       {
+        "type": "address",
+        "value": {
+         "address_title": "Homelessness and Supportive Housing",
+         "organization": "Homelessness and Supportive Housing",
+         "location_name": "St. Vincent De Paul – Riley Center (SVDP) Access Point",
+         "line1": "1175 Howard Street",
+         "city": "San Francisco",
+         "state": "CA",
+         "zip": "94103",
+         "hours": {
+          "days": "set_hours",
+          "all": {
+           "open": "09:00:00",
+           "closed": "16:30:00",
+           "break_hours": [
+            {
+             "type": "break",
+             "value": {
+              "break_from": "12:00:00",
+              "break_to": "13:00:00"
+             }
+            }
+           ]
+          },
+          "monday": {
+           "open": "09:00:00",
+           "closed": "16:30:00",
+           "break_hours": [
+            {
+             "type": "break",
+             "value": {
+              "break_from": "12:00:00",
+              "break_to": "13:00:00"
+             }
+            }
+           ]
+          },
+          "tuesday": {
+           "open": "09:00:00",
+           "closed": "16:30:00",
+           "break_hours": [
+            {
+             "type": "break",
+             "value": {
+              "break_from": "12:00:00",
+              "break_to": "13:00:00"
+             }
+            }
+           ]
+          },
+          "wednesday": {
+           "open": "09:00:00",
+           "closed": "16:30:00",
+           "break_hours": [
+            {
+             "type": "break",
+             "value": {
+              "break_from": "12:00:00",
+              "break_to": "13:00:00"
+             }
+            }
+           ]
+          },
+          "thursday": {
+           "open": "09:00:00",
+           "closed": "16:30:00",
+           "break_hours": [
+            {
+             "type": "break",
+             "value": {
+              "break_from": "12:00:00",
+              "break_to": "13:00:00"
+             }
+            }
+           ]
+          },
+          "friday": {
+           "open": "09:00:00",
+           "closed": "16:30:00",
+           "break_hours": [
+            {
+             "type": "break",
+             "value": {
+              "break_from": "12:00:00",
+              "break_to": "13:00:00"
+             }
+            }
+           ]
+          }
+         }
+        }
+       }
+      ],
+      "phone": [
+       {
+        "type": "phone",
+        "value": {
+         "phone_number": "415-757-6500",
+         "details": "General shelter support contact number"
+        }
+       }
+      ],
+      "social_media_other": []
+     }
+    }
+   ]
+  }
+ },
+ "https://www.sf.gov/information/drop-centers-people-experiencing-homelessness": {
+  "page": {
+   "title": "Drop-In Centers for people experiencing homelessness",
+   "lines": [
+    "Drop-In Centers for people experiencing homelessness"
+   ]
+  }
+ },
+ "https://www.sfhsa.org/services/food/free-food-locations": {
+  "cards": [
+   "<div class=\"grid-row grid-gap\"> <div class=\"grid-col-12 tablet:grid-col-12 desktop:grid-col-12 \"> <div class=\"views-field views-field-title usa-card__header hsa-text-box__title\"> <p class=\"field-content text-box-header-class locations-list-content-title\"> <a href=\"/services/food/free-food-locations/apa-family-support-services-chinatown-groceries\" hreflang=\"en\">APA Family Support Services (Chinatown) - Groceries</a> </p> </div> <div class=\"views-field views-field-nothing-1 usa-card__body\"> <span class=\"field-content\"> 518 Grant Avenue, San Francisco, CA 94108 </span> </div> <div class=\"views-field views-field-field-hours usa-card__body\"> <div class=\"field-content\"> <div class=\"office-hours office-hours office-hours-status--closed office-hours__grid--2-cols\"><div class=\"office-hours__item office-hours__item--unwrapped\"><span class=\"office-hours__item-label\">Monday: </span><span class=\"office-hours__item-slots\"><time datetime=\"12:00\"> 12:00 <span aria-hidden=\"true\">p.m.</span><span class=\"usa-sr-only\">P M</span></time>– <time datetime=\"2:30\"> 2:30 <span aria-hidden=\"true\">p.m.</span><span class=\"usa-sr-only\">P M</span></time></span></div></div> </div> </div> <div class=\"views-field views-field-field-note usa-card__body\"> <div class=\"field-content\"> Eligibility: Residents of 94133 or 94108 with children 0-17 years old </div> </div>",
+   "<div class=\"grid-row grid-gap\"> <div class=\"grid-col-12 tablet:grid-col-12 desktop:grid-col-12 \"> <div class=\"views-field views-field-title usa-card__header hsa-text-box__title\"> <p class=\"field-content text-box-header-class locations-list-content-title\"> <a href=\"/services/food/free-food-locations/apa-family-support-services-visitacion-valley-groceries\" hreflang=\"en\">APA Family Support Services (Visitacion Valley) - Groceries</a> </p> </div> <div class=\"views-field views-field-nothing-1 usa-card__body\"> <span class=\"field-content\"> 50 Raymond Avenue, San Francisco, CA 94134 </span> </div> <div class=\"views-field views-field-field-hours usa-card__body\"> <div class=\"field-content\"> <div class=\"office-hours office-hours office-hours-status--closed office-hours__grid--2-cols\"><div class=\"office-hours__item office-hours__item--unwrapped\"><span class=\"office-hours__item-label\">Thursday: </span><span class=\"office-hours__item-slots\"><time datetime=\"12:00\"> 12:00 <span aria-hidden=\"true\">p.m.</span><span class=\"usa-sr-only\">P M</span></time>– <time datetime=\"2:00\"> 2:00 <span aria-hidden=\"true\">p.m.</span><span class=\"usa-sr-only\">P M</span></time></span></div></div> </div> </div> <div class=\"views-field views-field-field-note usa-card__body\"> <div class=\"field-content\"> Eligibility: Resident of 94134, families with children 0-17 years old </div> </div>",
+   "<div class=\"grid-row grid-gap\"> <div class=\"grid-col-12 tablet:grid-col-12 desktop:grid-col-12 \"> <div class=\"views-field views-field-title usa-card__header hsa-text-box__title\"> <p class=\"field-content text-box-header-class locations-list-content-title\"> <a href=\"/services/food/free-food-locations/apa-family-support-services-visitacion-valley-groceries-0\" hreflang=\"en\">APA Family Support Services (Visitacion Valley) – Groceries </a> </p> </div> <div class=\"views-field views-field-nothing-1 usa-card__body\"> <span class=\"field-content\"> 1099 Sunnydale Avenue, San Francisco, CA 94134 </span> </div> <div class=\"views-field views-field-field-hours usa-card__body\"> <div class=\"field-content\"> <div class=\"office-hours office-hours office-hours-status--closed office-hours__grid--2-cols\"><div class=\"office-hours__item office-hours__item--unwrapped\"><span class=\"office-hours__item-label\">Wednesday: </span><span class=\"office-hours__item-slots\"><time datetime=\"1:00\"> 1:00 <span aria-hidden=\"true\">p.m.</span><span class=\"usa-sr-only\">P M</span></time>– <time datetime=\"3:00\"> 3:00 <span aria-hidden=\"true\">p.m.</span><span class=\"usa-sr-only\">P M</span></time></span></div></div> </div> </div> <div class=\"views-field views-field-field-note usa-card__body\"> <div class=\"field-content\"> Eligibility: Resident of 94134 with children 0-17 years old </div> </div>",
+   "<div class=\"grid-row grid-gap\"> <div class=\"grid-col-12 tablet:grid-col-12 desktop:grid-col-12 \"> <div class=\"views-field views-field-title usa-card__header hsa-text-box__title\"> <p class=\"field-content text-box-header-class locations-list-content-title\"> <a href=\"/services/food/free-food-locations/bayanihan-equity-center-soma-groceries\" hreflang=\"en\">Bayanihan Equity Center (SoMa) - Groceries</a> </p> </div> <div class=\"views-field views-field-nothing-1 usa-card__body\"> <span class=\"field-content\"> 616 Minna Street, San Francisco, CA 94103 </span> </div> <div class=\"views-field views-field-field-hours usa-card__body\"> <div class=\"field-content\"> <div class=\"office-hours office-hours office-hours-status--closed office-hours__grid--2-cols\"><div class=\"office-hours__item office-hours__item--unwrapped\"><span class=\"office-hours__item-label\">Thursday: </span><span class=\"office-hours__item-slots\"><time datetime=\"3:00\"> 3:00 <span aria-hidden=\"true\">p.m.</span><span class=\"usa-sr-only\">P M</span></time>– <time datetime=\"4:30\"> 4:30 <span aria-hidden=\"true\">p.m.</span><span class=\"usa-sr-only\">P M</span></time></span><span class=\"office-hours__item-comments\">1st and 3rd Thursdays monthly</span></div></div> </div> </div> <div class=\"views-field views-field-field-note usa-card__body\"> <div class=\"field-content\"> Eligibility: SF residents, older adults (60+), people with disabilities </div> </div>",
+   "<div class=\"grid-row grid-gap\"> <div class=\"grid-col-12 tablet:grid-col-12 desktop:grid-col-12 \"> <div class=\"views-field views-field-title usa-card__header hsa-text-box__title\"> <p class=\"field-content text-box-header-class locations-list-content-title\"> <a href=\"/services/food/free-food-locations/booker-t-washington-western-addition-groceries\" hreflang=\"en\">Booker T. Washington (Western Addition) - Groceries</a> </p> </div> <div class=\"views-field views-field-nothing-1 usa-card__body\"> <span class=\"field-content\"> 800 Presidio Avenue, San Francisco, CA 94115 </span> </div> <div class=\"views-field views-field-field-hours usa-card__body\"> <div class=\"field-content\"> <div class=\"office-hours office-hours office-hours-status--closed office-hours__grid--2-cols\"><div class=\"office-hours__item office-hours__item--unwrapped\"><span class=\"office-hours__item-label\">Friday: </span><span class=\"office-hours__item-slots\"><time datetime=\"3:30\"> 3:30 <span aria-hidden=\"true\">p.m.</span><span class=\"usa-sr-only\">P M</span></time>– <time datetime=\"6:00\"> 6:00 <span aria-hidden=\"true\">p.m.</span><span class=\"usa-sr-only\">P M</span></time></span></div></div> </div> </div> <div class=\"views-field views-field-field-note usa-card__body\"> <div class=\"field-content\"> Eligibility: Resident of 94115 or 94102 or have child in an afterschool program </div> </div>",
+   "<div class=\"grid-row grid-gap\"> <div class=\"grid-col-12 tablet:grid-col-12 desktop:grid-col-12 \"> <div class=\"views-field views-field-title usa-card__header hsa-text-box__title\"> <p class=\"field-content text-box-header-class locations-list-content-title\"> <a href=\"/services/food/free-food-locations/booker-t-washington-western-addition-meals\" hreflang=\"en\">Booker T. Washington (Western Addition) - Meals</a> </p> </div> <div class=\"views-field views-field-nothing-1 usa-card__body\"> <span class=\"field-content\"> 800 Presidio Avenue, San Francisco, CA 94115 </span> </div> <div class=\"views-field views-field-field-hours usa-card__body\"> <div class=\"field-content\"> <div class=\"office-hours office-hours office-hours-status--closed office-hours__grid--2-cols\"><div class=\"office-hours__item office-hours__item--unwrapped\"><span class=\"office-hours__item-label\">Friday: </span><span class=\"office-hours__item-slots\"><time datetime=\"3:30\"> 3:30 <span aria-hidden=\"true\">p.m.</span><span class=\"usa-sr-only\">P M</span></time>– <time datetime=\"6:00\"> 6:00 <span aria-hidden=\"true\">p.m.</span><span class=\"usa-sr-only\">P M</span></time></span></div></div> </div> </div> <div class=\"views-field views-field-field-note usa-card__body\"> <div class=\"field-content\"> Eligibility: Resident of 94115 or have child in an afterschool program </div> </div>",
+   "<div class=\"grid-row grid-gap\"> <div class=\"grid-col-12 tablet:grid-col-12 desktop:grid-col-12 \"> <div class=\"views-field views-field-title usa-card__header hsa-text-box__title\"> <p class=\"field-content text-box-header-class locations-list-content-title\"> <a href=\"/services/food/free-food-locations/chinatown-ymca-groceries\" hreflang=\"en\">Chinatown YMCA - Groceries</a> </p> </div> <div class=\"views-field views-field-nothing-1 usa-card__body\"> <span class=\"field-content\"> 855 Sacramento Street, San Francisco, CA 94108 </span> </div> <div class=\"views-field views-field-field-hours usa-card__body\"> <div class=\"field-content\"> <div class=\"office-hours office-hours office-hours-status--closed office-hours__grid--2-cols\"><div class=\"office-hours__item office-hours__item--unwrapped\"><span class=\"office-hours__item-label\">Tuesday: </span><span class=\"office-hours__item-slots\"><time datetime=\"11:00\"> 11:00 <span aria-hidden=\"true\">a.m.</span><span class=\"usa-sr-only\">A M</span></time>– <time datetime=\"1:00\"> 1:00 <span aria-hidden=\"true\">p.m.</span><span class=\"usa-sr-only\">P M</span></time></span></div></div> </div> </div> <div class=\"views-field views-field-field-note usa-card__body\"> <div class=\"field-content\"> Eligibility: Resident of 94108 or 94133 </div> </div>",
+   "<div class=\"grid-row grid-gap\"> <div class=\"grid-col-12 tablet:grid-col-12 desktop:grid-col-12 \"> <div class=\"views-field views-field-title usa-card__header hsa-text-box__title\"> <p class=\"field-content text-box-header-class locations-list-content-title\"> <a href=\"/services/food/free-food-locations/chinatown-ymca-meals\" hreflang=\"en\">Chinatown YMCA - Meals</a> </p> </div> <div class=\"views-field views-field-nothing-1 usa-card__body\"> <span class=\"field-content\"> 855 Sacramento Street, San Francisco, CA 94108 </span> </div> <div class=\"views-field views-field-field-hours usa-card__body\"> <div class=\"field-content\"> <div class=\"office-hours office-hours office-hours-status--closed office-hours__grid--2-cols\"><div class=\"office-hours__item office-hours__item--unwrapped\"><span class=\"office-hours__item-label\">Thursday: </span><span class=\"office-hours__item-slots\"><time datetime=\"12:00\"> 12:00 <span aria-hidden=\"true\">p.m.</span><span class=\"usa-sr-only\">P M</span></time>– <time datetime=\"1:00\"> 1:00 <span aria-hidden=\"true\">p.m.</span><span class=\"usa-sr-only\">P M</span></time></span></div></div> </div> </div> <div class=\"views-field views-field-field-note usa-card__body\"> <div class=\"field-content\"> Eligibility: Resident of 94108 or 94133 </div> </div>",
+   "<div class=\"grid-row grid-gap\"> <div class=\"grid-col-12 tablet:grid-col-12 desktop:grid-col-12 \"> <div class=\"views-field views-field-title usa-card__header hsa-text-box__title\"> <p class=\"field-content text-box-header-class locations-list-content-title\"> <a href=\"/services/food/free-food-locations/chinatown-ymca-meals-seniors-people-disabilities\" hreflang=\"en\">Chinatown YMCA - Meals for Seniors &amp; People with Disabilities</a> </p> </div> <div class=\"views-field views-field-nothing-1 usa-card__body\"> <span class=\"field-content\"> 855 Sacramento Street, San Francisco, CA 94108 </span> </div> <div class=\"views-field views-field-field-hours usa-card__body\"> <div class=\"field-content\"> <div class=\"office-hours office-hours office-hours-status--closed office-hours__grid--2-cols\"><div class=\"office-hours__item office-hours__item--unwrapped\"><span class=\"office-hours__item-label\">Friday: </span><span class=\"office-hours__item-slots\"><time datetime=\"10:00\"> 10:00 <span aria-hidden=\"true\">a.m.</span><span class=\"usa-sr-only\">A M</span></time>– <time datetime=\"1:00\"> 1:00 <span aria-hidden=\"true\">p.m.</span><span class=\"usa-sr-only\">P M</span></time></span></div></div> </div> </div> <div class=\"views-field views-field-field-note usa-card__body\"> <div class=\"field-content\"> Eligibility: Ages 60+ or 18-59 living with a disability </div> </div>",
+   "<div class=\"grid-row grid-gap\"> <div class=\"grid-col-12 tablet:grid-col-12 desktop:grid-col-12 \"> <div class=\"views-field views-field-title usa-card__header hsa-text-box__title\"> <p class=\"field-content text-box-header-class locations-list-content-title\"> <a href=\"/services/food/free-food-locations/curry-senior-center-tenderloin-groceries\" hreflang=\"en\">Curry Senior Center (Tenderloin) - Groceries</a> </p> </div> <div class=\"views-field views-field-nothing-1 usa-card__body\"> <span class=\"field-content\"> 520 Turk Street, San Francisco, CA 94102 </span> </div> <div class=\"views-field views-field-field-hours usa-card__body\"> <div class=\"field-content\"> <div class=\"office-hours office-hours office-hours-status--closed office-hours__grid--2-cols\"><div class=\"office-hours__item office-hours__item--unwrapped\"><span class=\"office-hours__item-label\">Thursday: </span><span class=\"office-hours__item-slots\"><time datetime=\"10:00\"> 10:00 <span aria-hidden=\"true\">a.m.</span><span class=\"usa-sr-only\">A M</span></time>– <time datetime=\"1:00\"> 1:00 <span aria-hidden=\"true\">p.m.</span><span class=\"usa-sr-only\">P M</span></time></span></div></div> </div> </div> <div class=\"views-field views-field-field-note usa-card__body\"> <div class=\"field-content\"> Eligibility: Resident of 94102 </div> </div>",
+   "<div class=\"grid-row grid-gap\"> <div class=\"grid-col-12 tablet:grid-col-12 desktop:grid-col-12 \"> <div class=\"views-field views-field-title usa-card__header hsa-text-box__title\"> <p class=\"field-content text-box-header-class locations-list-content-title\"> <a href=\"/services/food/free-food-locations/district-10-community-market-bayview-groceries\" hreflang=\"en\">District 10 Community Market (Bayview) - Groceries</a> </p> </div> <div class=\"views-field views-field-nothing-1 usa-card__body\"> <span class=\"field-content\"> 5030 3rd Street, San Francisco, CA 94124 </span> </div> <div class=\"views-field views-field-field-hours usa-card__body\"> <div class=\"field-content\"> <div class=\"office-hours office-hours office-hours-status--closed office-hours__grid--2-cols\"><div class=\"office-hours__item office-hours__item--unwrapped\"><span class=\"office-hours__item-label\">Monday: </span><span class=\"office-hours__item-slots\"><time datetime=\"1:00\"> 1:00 <span aria-hidden=\"true\">p.m.</span><span class=\"usa-sr-only\">P M</span></time>– <time datetime=\"6:00\"> 6:00 <span aria-hidden=\"true\">p.m.</span><span class=\"usa-sr-only\">P M</span></time></span></div><div class=\"office-hours__item office-hours__item--unwrapped\"><span class=\"office-hours__item-label\">Friday: </span><span class=\"office-hours__item-slots\"><time datetime=\"1:00\"> 1:00 <span aria-hidden=\"true\">p.m.</span><span class=\"usa-sr-only\">P M</span></time>– <time datetime=\"6:00\"> 6:00 <span aria-hidden=\"true\">p.m.</span><span class=\"usa-sr-only\">P M</span></time></span></div></div> </div> </div> <div class=\"views-field views-field-field-note usa-card__body\"> <div class=\"field-content\"> Eligibility: Visit the Market&#039;s eligibility webpage: district10market.com/eligibility </div> </div>",
+   "<div class=\"grid-row grid-gap\"> <div class=\"grid-col-12 tablet:grid-col-12 desktop:grid-col-12 \"> <div class=\"views-field views-field-title usa-card__header hsa-text-box__title\"> <p class=\"field-content text-box-header-class locations-list-content-title\"> <a href=\"/services/food/free-food-locations/farming-hope-refettorio-san-francisco-civic-center-groceries\" hreflang=\"en\">Farming Hope: Refettorio San Francisco (Civic Center) - Groceries</a> </p> </div> <div class=\"views-field views-field-nothing-1 usa-card__body\"> <span class=\"field-content\"> 690 Van Ness Avenue, San Francisco, CA 94102 </span> </div> <div class=\"views-field views-field-field-hours usa-card__body\"> <div class=\"field-content\"> <div class=\"office-hours office-hours office-hours-status--closed office-hours__grid--2-cols\"><div class=\"office-hours__item office-hours__item--unwrapped\"><span class=\"office-hours__item-label\">Friday: </span><span class=\"office-hours__item-slots\"><time datetime=\"2:00\"> 2:00 <span aria-hidden=\"true\">p.m.</span><span class=\"usa-sr-only\">P M</span></time>– <time datetime=\"4:30\"> 4:30 <span aria-hidden=\"true\">p.m.</span><span class=\"usa-sr-only\">P M</span></time></span></div></div> </div> </div> <div class=\"views-field views-field-field-note usa-card__body\"> <div class=\"field-content\"> Eligibility: Referred by partner organizations </div> </div>",
+   "<div class=\"grid-row grid-gap\"> <div class=\"grid-col-12 tablet:grid-col-12 desktop:grid-col-12 \"> <div class=\"views-field views-field-title usa-card__header hsa-text-box__title\"> <p class=\"field-content text-box-header-class locations-list-content-title\"> <a href=\"/services/food/free-food-locations/farming-hope-refettorio-san-francisco-civic-center-meals\" hreflang=\"en\">Farming Hope: Refettorio San Francisco (Civic Center) - Meals</a> </p> </div> <div class=\"views-field views-field-nothing-1 usa-card__body\"> <span class=\"field-content\"> 690 Van Ness Avenue, San Francisco, CA 94102 </span> </div> <div class=\"views-field views-field-field-hours usa-card__body\"> <div class=\"field-content\"> <div class=\"office-hours office-hours office-hours-status--closed office-hours__grid--2-cols\"><div class=\"office-hours__item office-hours__item--unwrapped\"><span class=\"office-hours__item-label\">Tuesday: </span><span class=\"office-hours__item-slots\"><time datetime=\"5:00\"> 5:00 <span aria-hidden=\"true\">p.m.</span><span class=\"usa-sr-only\">P M</span></time>– <time datetime=\"7:00\"> 7:00 <span aria-hidden=\"true\">p.m.</span><span class=\"usa-sr-only\">P M</span></time></span></div></div> </div> </div> <div class=\"views-field views-field-field-note usa-card__body\"> <div class=\"field-content\"> Eligibility: Referred by partner organizations </div> </div>",
+   "<div class=\"grid-row grid-gap\"> <div class=\"grid-col-12 tablet:grid-col-12 desktop:grid-col-12 \"> <div class=\"views-field views-field-title usa-card__header hsa-text-box__title\"> <p class=\"field-content text-box-header-class locations-list-content-title\"> <a href=\"/services/food/free-food-locations/glide-foundation-tenderloin-meals\" hreflang=\"en\">Glide Foundation (Tenderloin) - Meals</a> </p> </div> <div class=\"views-field views-field-nothing-1 usa-card__body\"> <span class=\"field-content\"> 330 Ellis Street, San Francisco, CA 94102 </span> </div> <div class=\"views-field views-field-field-hours usa-card__body\"> <div class=\"field-content\"> <div class=\"office-hours office-hours office-hours-status--closed office-hours__grid--2-cols\"><div class=\"office-hours__item office-hours__item--unwrapped\"><span class=\"office-hours__item-label\">Monday–Sunday: </span><span class=\"office-hours__item-slots\"><time datetime=\"8:00\"> 8:00 <span aria-hidden=\"true\">a.m.</span><span class=\"usa-sr-only\">A M</span></time>– <time datetime=\"9:00\"> 9:00 <span aria-hidden=\"true\">a.m.</span><span class=\"usa-sr-only\">A M</span></time><br /><time datetime=\"11:30\"> 11:30 <span aria-hidden=\"true\">a.m.</span><span class=\"usa-sr-only\">A M</span></time>– <time datetime=\"1:00\"> 1:00 <span aria-hidden=\"true\">p.m.</span><span class=\"usa-sr-only\">P M</span></time><br /><time datetime=\"4:00\"> 4:00 <span aria-hidden=\"true\">p.m.</span><span class=\"usa-sr-only\">P M</span></time>– <time datetime=\"5:00\"> 5:00 <span aria-hidden=\"true\">p.m.</span><span class=\"usa-sr-only\">P M</span></time></span></div></div> </div> </div> <div class=\"views-field views-field-field-note usa-card__body\"> <div class=\"field-content\"> Eligibility: All are welcome </div> </div>",
+   "<div class=\"grid-row grid-gap\"> <div class=\"grid-col-12 tablet:grid-col-12 desktop:grid-col-12 \"> <div class=\"views-field views-field-title usa-card__header hsa-text-box__title\"> <p class=\"field-content text-box-header-class locations-list-content-title\"> <a href=\"/services/food/free-food-locations/mission-action-casa-colibri-excelsior-groceries\" hreflang=\"en\">Mission Action: Casa Colibri (Excelsior) – Groceries</a> </p> </div> <div class=\"views-field views-field-nothing-1 usa-card__body\"> <span class=\"field-content\"> 5630 Mission Street, San Francisco, CA 94112 </span> </div> <div class=\"views-field views-field-field-hours usa-card__body\"> <div class=\"field-content\"> <div class=\"office-hours office-hours office-hours-status--closed office-hours__grid--2-cols\"><div class=\"office-hours__item office-hours__item--unwrapped\"><span class=\"office-hours__item-label\">Wednesday: </span><span class=\"office-hours__item-slots\"><time datetime=\"9:00\"> 9:00 <span aria-hidden=\"true\">a.m.</span><span class=\"usa-sr-only\">A M</span></time>– <time datetime=\"12:00\"> 12:00 <span aria-hidden=\"true\">p.m.</span><span class=\"usa-sr-only\">P M</span></time></span><span class=\"office-hours__item-comments\">1st and 3rd Wednesdays monthly</span></div></div> </div> </div>",
+   "<div class=\"grid-row grid-gap\"> <div class=\"grid-col-12 tablet:grid-col-12 desktop:grid-col-12 \"> <div class=\"views-field views-field-title usa-card__header hsa-text-box__title\"> <p class=\"field-content text-box-header-class locations-list-content-title\"> <a href=\"/services/food/free-food-locations/mission-action-little-market-mission-groceries\" hreflang=\"en\">Mission Action: The Little Market (Mission) - Groceries</a> </p> </div> <div class=\"views-field views-field-nothing-1 usa-card__body\"> <span class=\"field-content\"> 1050 South Van Ness Avenue, San Francisco, CA 94110 </span> </div> <div class=\"views-field views-field-field-hours usa-card__body\"> <div class=\"field-content\"> <div class=\"office-hours office-hours office-hours-status--closed office-hours__grid--2-cols\"><div class=\"office-hours__item office-hours__item--unwrapped\"><span class=\"office-hours__item-label\">Saturday: </span><span class=\"office-hours__item-slots\"><time datetime=\"12:00\"> 12:00 <span aria-hidden=\"true\">p.m.</span><span class=\"usa-sr-only\">P M</span></time>– <time datetime=\"4:00\"> 4:00 <span aria-hidden=\"true\">p.m.</span><span class=\"usa-sr-only\">P M</span></time></span></div></div> </div> </div> <div class=\"views-field views-field-field-note usa-card__body\"> <div class=\"field-content\"> Eligibility: Resident of 94110 </div> </div>",
+   "<div class=\"grid-row grid-gap\"> <div class=\"grid-col-12 tablet:grid-col-12 desktop:grid-col-12 \"> <div class=\"views-field views-field-title usa-card__header hsa-text-box__title\"> <p class=\"field-content text-box-header-class locations-list-content-title\"> <a href=\"/services/food/free-food-locations/mother-browns-dining-room-bayview-meals\" hreflang=\"en\">Mother Brown&#039;s Dining Room (Bayview) - Meals</a> </p> </div> <div class=\"views-field views-field-nothing-1 usa-card__body\"> <span class=\"field-content\"> 2111 Jennings Street, San Francisco, CA 94124 </span> </div> <div class=\"views-field views-field-field-hours usa-card__body\"> <div class=\"field-content\"> <div class=\"office-hours office-hours office-hours-status--open office-hours__grid--2-cols\"><div class=\"office-hours__item office-hours__item--unwrapped\"><span class=\"office-hours__item-label\">Monday–Friday: </span><span class=\"office-hours__item-slots\"><time datetime=\"7:00\"> 7:00 <span aria-hidden=\"true\">a.m.</span><span class=\"usa-sr-only\">A M</span></time>– <time datetime=\"9:00\"> 9:00 <span aria-hidden=\"true\">a.m.</span><span class=\"usa-sr-only\">A M</span></time><br /><time datetime=\"5:00\"> 5:00 <span aria-hidden=\"true\">p.m.</span><span class=\"usa-sr-only\">P M</span></time>– <time datetime=\"7:00\"> 7:00 <span aria-hidden=\"true\">p.m.</span><span class=\"usa-sr-only\">P M</span></time></span></div><div class=\"office-hours__item office-hours__item--unwrapped\"><span class=\"office-hours__item-label\">Saturday–Sunday: </span><span class=\"office-hours__item-slots\"><time datetime=\"7:00\"> 7:00 <span aria-hidden=\"true\">a.m.</span><span class=\"usa-sr-only\">A M</span></time>– <time datetime=\"9:00\"> 9:00 <span aria-hidden=\"true\">a.m.</span><span class=\"usa-sr-only\">A M</span></time><br /><time datetime=\"4:00\"> 4:00 <span aria-hidden=\"true\">p.m.</span><span class=\"usa-sr-only\">P M</span></time>– <time datetime=\"6:00\"> 6:00 <span aria-hidden=\"true\">p.m.</span><span class=\"usa-sr-only\">P M</span></time></span></div></div> </div> </div> <div class=\"views-field views-field-field-note usa-card__body\"> <div class=\"field-content\"> Eligibility: All are welcome </div> </div>",
+   "<div class=\"grid-row grid-gap\"> <div class=\"grid-col-12 tablet:grid-col-12 desktop:grid-col-12 \"> <div class=\"views-field views-field-title usa-card__header hsa-text-box__title\"> <p class=\"field-content text-box-header-class locations-list-content-title\"> <a href=\"/services/food/free-food-locations/san-francisco-housing-development-corporation-sfhdc\" hreflang=\"en\">San Francisco Housing Development Corporation (SFHDC)</a> </p> </div> <div class=\"views-field views-field-nothing-1 usa-card__body\"> <span class=\"field-content\"> 4439 3rd Street, San Francisco, CA 94124 </span> </div> <div class=\"views-field views-field-field-hours usa-card__body\"> <div class=\"field-content\"> <div class=\"office-hours office-hours office-hours-status--closed office-hours__grid--2-cols\"><div class=\"office-hours__item office-hours__item--unwrapped\"><span class=\"office-hours__item-label\">Monday–Thursday: </span><span class=\"office-hours__item-slots\"><time datetime=\"11:00\"> 11:00 <span aria-hidden=\"true\">a.m.</span><span class=\"usa-sr-only\">A M</span></time>– <time datetime=\"1:00\"> 1:00 <span aria-hidden=\"true\">p.m.</span><span class=\"usa-sr-only\">P M</span></time></span></div></div> </div> </div> <div class=\"views-field views-field-field-note usa-card__body\"> <div class=\"field-content\"> Eligibility: Western Addition and Fillmore residents referred by partner organizations </div> </div>",
+   "<div class=\"grid-row grid-gap\"> <div class=\"grid-col-12 tablet:grid-col-12 desktop:grid-col-12 \"> <div class=\"views-field views-field-title usa-card__header hsa-text-box__title\"> <p class=\"field-content text-box-header-class locations-list-content-title\"> <a href=\"/services/food/free-food-locations/self-help-elderly-excelsior-groceries\" hreflang=\"en\">Self-Help for the Elderly (Excelsior) - Groceries</a> </p> </div> <div class=\"views-field views-field-nothing-1 usa-card__body\"> <span class=\"field-content\"> 5050 Mission Street, San Francisco, CA 94112 </span> </div> <div class=\"views-field views-field-field-hours usa-card__body\"> <div class=\"field-content\"> <div class=\"office-hours office-hours office-hours-status--closed office-hours__grid--2-cols\"><div class=\"office-hours__item office-hours__item--unwrapped\"><span class=\"office-hours__item-label\">Wednesday: </span><span class=\"office-hours__item-slots\"><time datetime=\"1:30\"> 1:30 <span aria-hidden=\"true\">p.m.</span><span class=\"usa-sr-only\">P M</span></time>– <time datetime=\"4:30\"> 4:30 <span aria-hidden=\"true\">p.m.</span><span class=\"usa-sr-only\">P M</span></time></span><span class=\"office-hours__item-comments\">Every other week</span></div></div> </div> </div> <div class=\"views-field views-field-field-note usa-card__body\"> <div class=\"field-content\"> Eligibility: Proof of address in 94112 </div> </div>",
+   "<div class=\"grid-row grid-gap\"> <div class=\"grid-col-12 tablet:grid-col-12 desktop:grid-col-12 \"> <div class=\"views-field views-field-title usa-card__header hsa-text-box__title\"> <p class=\"field-content text-box-header-class locations-list-content-title\"> <a href=\"/services/food/free-food-locations/self-help-elderly-sunset-groceries\" hreflang=\"en\">Self-Help for the Elderly (Sunset) - Groceries</a> </p> </div> <div class=\"views-field views-field-nothing-1 usa-card__body\"> <span class=\"field-content\"> 3133 Taraval Street, San Francisco, CA 94116 </span> </div> <div class=\"views-field views-field-field-hours usa-card__body\"> <div class=\"field-content\"> <div class=\"office-hours office-hours office-hours-status--closed office-hours__grid--2-cols\"><div class=\"office-hours__item office-hours__item--unwrapped\"><span class=\"office-hours__item-label\">Wednesday: </span><span class=\"office-hours__item-slots\"><time datetime=\"1:30\"> 1:30 <span aria-hidden=\"true\">p.m.</span><span class=\"usa-sr-only\">P M</span></time>– <time datetime=\"4:30\"> 4:30 <span aria-hidden=\"true\">p.m.</span><span class=\"usa-sr-only\">P M</span></time></span><span class=\"office-hours__item-comments\">Every other week</span></div></div> </div> </div> <div class=\"views-field views-field-field-note usa-card__body\"> <div class=\"field-content\"> Eligibility: Proof of address 94116 </div> </div>",
+   "<div class=\"grid-row grid-gap\"> <div class=\"grid-col-12 tablet:grid-col-12 desktop:grid-col-12 \"> <div class=\"views-field views-field-title usa-card__header hsa-text-box__title\"> <p class=\"field-content text-box-header-class locations-list-content-title\"> <a href=\"/services/food/free-food-locations/st-anthonys-dining-room-tenderloin-meals\" hreflang=\"en\">St. Anthony&#039;s Dining Room (Tenderloin) - Meals</a> </p> </div> <div class=\"views-field views-field-nothing-1 usa-card__body\"> <span class=\"field-content\"> 121 Golden Gate Avenue, San Francisco, CA 94102 </span> </div> <div class=\"views-field views-field-field-hours usa-card__body\"> <div class=\"field-content\"> <div class=\"office-hours office-hours office-hours-status--closed office-hours__grid--2-cols\"><div class=\"office-hours__item office-hours__item--unwrapped\"><span class=\"office-hours__item-label\">Monday–Sunday: </span><span class=\"office-hours__item-slots\"><time datetime=\"7:00\"> 7:00 <span aria-hidden=\"true\">a.m.</span><span class=\"usa-sr-only\">A M</span></time>– <time datetime=\"8:00\"> 8:00 <span aria-hidden=\"true\">a.m.</span><span class=\"usa-sr-only\">A M</span></time><br /><time datetime=\"10:00\"> 10:00 <span aria-hidden=\"true\">a.m.</span><span class=\"usa-sr-only\">A M</span></time>– <time datetime=\"1:30\"> 1:30 <span aria-hidden=\"true\">p.m.</span><span class=\"usa-sr-only\">P M</span></time><br /><time datetime=\"2:00\"> 2:00 <span aria-hidden=\"true\">p.m.</span><span class=\"usa-sr-only\">P M</span></time>– <time datetime=\"3:00\"> 3:00 <span aria-hidden=\"true\">p.m.</span><span class=\"usa-sr-only\">P M</span></time></span></div></div> </div> </div> <div class=\"views-field views-field-field-note usa-card__body\"> <div class=\"field-content\"> Eligibility: All are welcome </div> </div>",
+   "<div class=\"grid-row grid-gap\"> <div class=\"grid-col-12 tablet:grid-col-12 desktop:grid-col-12 \"> <div class=\"views-field views-field-title usa-card__header hsa-text-box__title\"> <p class=\"field-content text-box-header-class locations-list-content-title\"> <a href=\"/services/food/free-food-locations/richmond-neighborhood-center-groceries\" hreflang=\"en\">The Richmond Neighborhood Center - Groceries</a> </p> </div> <div class=\"views-field views-field-nothing-1 usa-card__body\"> <span class=\"field-content\"> 741 30th Avenue, San Francisco, CA 94121 </span> </div> <div class=\"views-field views-field-field-hours usa-card__body\"> <div class=\"field-content\"> <div class=\"office-hours office-hours office-hours-status--closed office-hours__grid--2-cols\"><div class=\"office-hours__item office-hours__item--unwrapped\"><span class=\"office-hours__item-label\">Friday: </span><span class=\"office-hours__item-slots\"><time datetime=\"1:00\"> 1:00 <span aria-hidden=\"true\">p.m.</span><span class=\"usa-sr-only\">P M</span></time>– <time datetime=\"3:30\"> 3:30 <span aria-hidden=\"true\">p.m.</span><span class=\"usa-sr-only\">P M</span></time></span></div></div> </div> </div> <div class=\"views-field views-field-field-note usa-card__body\"> <div class=\"field-content\"> Eligibility: Resident of 94121 </div> </div>"
+  ]
+ },
+ "https://foodlocator.sfmfoodbank.org/js/config.js": {
+  "raw": "export default {\n  sitesUrl: 'data/sites.sample.json',\n};\n"
+ }
+}

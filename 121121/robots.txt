@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /121121/
+
+Sitemap: https://sf-vulnerable-hub.vercel.app/sitemap.xml

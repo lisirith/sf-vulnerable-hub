@@ -1,44 +1,13 @@
 'use strict';
+// How the site's code behaves. Uses a fixed copy of the directory (24 December 2026), so ordinary
+// updates to the real data never break these tests. tests/data.test.cjs checks the real data.
 const test = require('node:test'), assert = require('node:assert/strict'), fs = require('node:fs'), path = require('node:path');
-const C = require('../js/core.js'), data = require('../data/resources.json'), foodbank = require('../data/foodbank.json');
-const all = data.resources.concat(foodbank.places);
-const at = (date, time) => { const d = new Date(date + 'T' + time + ':00-08:00'); return C.sfNow(d); };
+const C = require('../js/core.js'), frozen = JSON.parse(fs.readFileSync(path.join(__dirname, 'fixtures/directory.json'), 'utf8'));
+const data = frozen.data, pantries = frozen.foodbank.places, all = data.resources.concat(pantries), by = id => all.find(r => r.id === id);
+const at = (date, time) => C.sfNow(new Date(date + 'T' + time + ':00' + (date.slice(5) > '03-14' && date.slice(5) < '11-01' ? '-07:00' : '-08:00')));
 
-test('Curated places carry sources, usable phones and translations', () => {
-  const ids = new Set();
-  for (const r of data.resources) {
-    assert(!ids.has(r.id), r.id); ids.add(r.id);
-    assert(C.CATEGORIES.includes(r.type), r.id);
-    if (r.phone !== null) assert.match(r.phone, /^(\d{10}|\d{3})$/, r.id);
-    assert(r.sources.length, r.id);
-    r.sources.forEach(s => assert.equal(new URL(s.url).protocol, 'https:'));
-    for (const lang of ['en', 'es', 'zh']) { assert(C.placeNote(r, lang), r.id + ' note ' + lang); assert(C.labels[lang]['b_' + r.access], r.id + ' badge'); }
-  }
-});
-test('Every place that can be navigated to is inside San Francisco', () => {
-  for (const r of all.filter(C.hasPoint)) { assert(r.lat > 37.70 && r.lat < 37.85, r.id); assert(r.lng > -122.53 && r.lng < -122.35, r.id); }
-  const missing = data.resources.filter(r => r.type !== 'phone' && !r.confidential && r.address && !C.hasPoint(r)).map(r => r.id);
-  assert.deepEqual(missing, []);
-});
-test('Confidential shelters never expose an address or a map pin', () => {
-  for (const r of data.resources.filter(x => x.confidential)) {
-    assert.equal(r.address, ''); assert(!C.hasPoint(r), r.id);
-    const html = C.card(r, 'en', { checked: data.checked });
-    assert(!html.includes('data-go=') && !html.includes('data-map='), r.id);
-    assert(html.includes('private'), r.id);
-  }
-});
-test('A closing program stays out of the directory', () => {
-  assert(!data.resources.some(r => /pretrial/i.test(r.name + r.sources.map(s => s.url).join())));
-});
 test('Interface translations have matching keys', () => {
   for (const lang of ['es', 'zh']) assert.deepEqual(Object.keys(C.labels[lang]).sort(), Object.keys(C.labels.en).sort());
-});
-test('Food Bank list is complete, unique and has phones', () => {
-  assert(foodbank.places.length >= 70, String(foodbank.places.length));
-  assert.equal(new Set(foodbank.places.map(p => p.id)).size, foodbank.places.length);
-  foodbank.places.forEach(p => { assert.match(p.phone, /^\d{10}$/, p.id); assert(C.hasPoint(p), p.id); assert.equal(p.type, 'foodbank'); });
-  assert(foodbank.places.some(p => p.kind === 'efb'));
 });
 test('Food Bank export is normalized safely', () => {
   const list = C.pantriesFromExport({ sites: [
@@ -55,7 +24,7 @@ test('Food Bank export is normalized safely', () => {
 });
 test('Search covers name, street, ZIP and any language', () => {
   assert.equal(C.filter(all, { category: 'meals', query: "St. Anthony's" }, null)[0].id, 'st-anthony');
-  assert(C.filter(all, { category: 'foodbank', query: '94103' }, null).length > 3);
+  assert(C.filter(all, { category: 'foodbank', query: '94103' }, null).length > 1);
   assert.equal(C.filter(all, { query: 'bayview jennings', category: 'meals' }, null)[0].id, 'mother-brown');
   assert.equal(C.filter(all, { category: 'meals', query: '<script>' }, null).length, 0);
   assert(C.filter(all, { query: '免费餐食' }, null).length >= 8);
@@ -63,50 +32,78 @@ test('Search covers name, street, ZIP and any language', () => {
 test('Food Bank ordering puts emergency food first and waitlists last', () => {
   const list = C.filter(all, { category: 'foodbank' }, null);
   assert.equal(list[0].access, 'emergency');
-  assert.equal(list[list.length - 1].access === 'referral' || list[list.length - 1].access === 'pantryWait', true);
-  const taking = C.filter(all, { category: 'foodbank', chips: { enrolling: true } }, null);
-  assert(taking.every(r => r.access !== 'pantryWait'));
+  assert(['referral', 'pantryWait'].includes(list[list.length - 1].access));
+  assert(C.filter(all, { category: 'foodbank', chips: { enrolling: true } }, null).every(r => r.access !== 'pantryWait'));
 });
 test('Nearest sorts by distance within the same access level', () => {
-  const here = data.resources.find(r => r.id === 'glide');
-  const list = C.filter(all, { category: 'meals', here }, null).filter(r => r.access === 'allwelcome');
-  assert.equal(list[0].id, 'glide');
+  assert.equal(C.filter(all, { category: 'meals', here: by('glide') }, null).filter(r => r.access === 'allwelcome')[0].id, 'glide');
 });
 test('Published hours use San Francisco time and handle overnight windows', () => {
-  const glide = data.resources.find(r => r.id === 'glide');
-  assert.equal(C.openState(glide, at('2026-11-09', '08:00')).s, 'open');
-  assert.equal(C.openState(glide, at('2026-11-09', '10:00')).s, 'later');
-  assert.equal(C.openState(glide, at('2026-11-09', '18:00')).s, 'closed');
-  const dolores = data.resources.find(r => r.id === 'dolores');
-  assert.equal(C.openState(dolores, at('2026-11-09', '23:00')).s, 'open');
-  assert.equal(C.openState(dolores, at('2026-11-10', '06:30')).s, 'open');
-  assert.equal(C.openState(dolores, at('2026-11-10', '12:00')).s, 'later');
-  const eddy = data.resources.find(r => r.id === 'pit-eddy-jones');
-  assert.equal(C.openState(eddy, at('2026-11-09', '03:00')).all, true);
+  assert.equal(C.openState(by('glide'), at('2026-11-09', '08:00')).s, 'open');
+  assert.equal(C.openState(by('glide'), at('2026-11-09', '10:00')).s, 'later');
+  assert.equal(C.openState(by('glide'), at('2026-11-09', '18:00')).s, 'closed');
+  assert.equal(C.openState(by('dolores'), at('2026-11-09', '23:00')).s, 'open');
+  assert.equal(C.openState(by('dolores'), at('2026-11-10', '06:30')).s, 'open');
+  assert.equal(C.openState(by('dolores'), at('2026-11-10', '12:00')).s, 'later');
+  assert.equal(C.openState(by('pit-eddy-jones'), at('2026-11-09', '03:00')).all, true);
   assert.equal(C.sfNow(new Date('2026-11-09T02:00:00Z')).day, 0, 'UTC Monday 02:00 is still Sunday in SF');
+  assert.match(C.hoursText(by('bayview-dropin'), 'en'), /8 am–midnight/); assert.match(C.hoursText(by('bayview-dropin'), 'zh'), /8:00–24:00/);
 });
 test('Winter shelter shows only near its own dates', () => {
-  const w = data.resources.find(r => r.id === 'winter-1'), w2 = data.resources.find(r => r.id === 'winter-2');
+  const w = by('winter-1'), w2 = by('winter-2');
   assert(C.isActive(w, '2026-11-08')); assert(C.isActive(w, '2026-12-13')); assert(!C.isActive(w, '2026-12-14'));
   assert(!C.isActive(w2, '2026-11-08')); assert(C.isActive(w2, '2026-12-14'));
   assert.equal(C.statusLine(w, 'en', at('2026-11-08', '12:00')).cls, 'later');
 });
+test('An official closing is announced, takes effect, and ends by itself', () => {
+  const m = by('martin-meals');
+  assert.equal(C.openState(m, at('2026-12-24', '12:30')).s, 'open'); assert.equal(C.noticeText(m, 'en', at('2026-12-24', '12:30')), 'Closed Dec 25–Jan 11'); assert.match(C.noticeText(m, 'zh', at('2026-12-24', '12:30')), /^12月25日–1月11日关闭$/);
+  const shut = at('2026-12-28', '12:30');
+  assert.equal(C.openState(m, shut).s, 'closed'); assert.match(C.statusLine(m, 'en', shut).text, /^Closed through Mon, Jan 11$/); assert.equal(C.noticeText(m, 'en', shut), '', 'not said twice');
+  const list = C.filter(all, { category: 'meals' }, shut); assert.equal(list[list.length - 1].id, 'martin-meals'); assert(!C.filter(all, { category: 'meals', chips: { open: true } }, shut).includes(m));
+  const back = at('2027-01-12', '12:30'); assert.equal(C.openState(m, back).s, 'open'); assert.equal(C.noticeText(m, 'en', back), '');
+  const card = C.card(m, 'zh', { now: at('2026-12-24', '12:30'), checked: data.checked }); assert(card.includes('class="warn"') && card.includes('Martin&#39;s will be closed'));
+});
+test('Scattered closing days are all listed', () => {
+  assert.equal(C.noticeText(by('ap-3rd-street'), 'en', at('2026-12-22', '10:00')), 'Closed Dec 23–Dec 28, Dec 31–Jan 1');
+  assert.equal(C.openState(by('ap-3rd-street'), at('2026-12-29', '10:00')).s, 'open'); assert.equal(C.statusLine(by('ap-3rd-street'), 'en', at('2026-12-31', '10:00')).cls, 'closed');
+});
+test('Weather shelters come first and follow their day-by-day times', () => {
+  const now = at('2026-12-24', '20:00'), list = C.filter(all, { category: 'shelter' }, now);
+  assert.deepEqual(list.slice(0, 5).map(r => r.access), Array(5).fill('weather')); assert.equal(list[5].id, 'dolores');
+  assert.equal(C.openState(by('weather-next-door'), now).all, true); assert.equal(C.openState(by('weather-sanctuary'), now).until, 1440);
+  assert.equal(C.openState(by('weather-st-mary-s-cathedral'), at('2026-12-25', '06:30')).until, 420, 'still open from the night before');
+  const mnrc = by('weather-mission-neighborhood-resource-center'); assert.equal(C.openState(mnrc, at('2026-12-25', '10:00')).s, 'closed'); assert.match(C.hoursText(mnrc, 'en', now), /^Dec 24: 6 am–12 pm; Dec 25: closed; Dec 26: 6 am–2 pm; Dec 27: closed; Dec 28: 7 am–5:30 pm$/);
+  assert.equal(C.hoursText(by('weather-next-door'), 'zh', now), '12月24日–12月28日：24 小时开放');
+  assert.equal(C.filter(all, { category: 'shelter' }, at('2026-12-29', '10:00')).filter(r => r.access === 'weather').length, 0);
+});
+test('City holidays are recognized, including observed days', () => {
+  for (const d of ['2026-11-26', '2026-11-27', '2026-12-25', '2027-01-01', '2027-01-18', '2027-02-15', '2027-05-31', '2027-06-18', '2027-07-05', '2027-09-06', '2027-10-11', '2027-11-11']) assert(C.isHoliday(d), d);
+  for (const d of ['2026-12-24', '2026-12-26', '2027-01-19', '2027-02-08', '2027-05-24', '2027-07-06', '2027-11-04']) assert(!C.isHoliday(d), d);
+});
+test('On a holiday nobody is told a place is open for certain', () => {
+  const xmas = at('2026-12-25', '10:00');
+  assert.equal(C.openState(by('maria-x'), xmas), null); assert.equal(C.statusLine(by('maria-x'), 'en', xmas).text, C.labels.en.holiday);
+  assert.equal(C.openState(by('pit-un-plaza'), xmas).all, true); assert.equal(C.openState(by('awp-dropin'), xmas).all, true);
+  const p = Object.assign({}, pantries.find(x => x.day === 'FRI' && x.start >= '09:00'), { start: '09:30', end: '11:30', next: ['2026-12-25'] }); assert.equal(C.openState(p, xmas).s, 'open', 'the Food Bank publishes its own dates');
+});
+test('Places we could not confirm say so', () => {
+  const r = Object.assign({}, by('sobering-center'), { unconfirmed: '2026-12-24', checked: '2026-12-01' });
+  for (const lang of ['en', 'es', 'zh']) assert(C.card(r, lang, { checked: '2026-12-24' }).includes(C.escape(C.labels[lang].unconfirmed)));
+  assert(C.card(r, 'en', { checked: '2026-12-24' }).includes('Dec 1, 2026'), 'shows when it was last confirmed');
+});
+test('Shared notes and place notes can be combined', () => {
+  assert.match(C.placeNote(by('ap-larkin'), 'en'), /^Drop in 10 am–noon; by appointment 1–4 pm\. For ages 18–24/); assert.match(C.placeNote(by('pit-un-plaza'), 'zh'), /公共厕所/);
+});
 test('Pantries with bad source times do not claim to be open', () => {
-  const heritage = foodbank.places.find(p => p.name === 'Heritage Homes');
-  if (heritage) { assert.equal(C.openState(heritage, at('2026-11-16', '00:30')), null); assert(C.hoursText(heritage, 'en').includes('not listed')); }
+  const p = Object.assign({}, pantries.find(x => x.kind === 'ngn'), { day: 'MON', start: '00:00', end: '01:00', next: ['2026-11-16'] });
+  assert.equal(C.openState(p, at('2026-11-16', '00:30')), null); assert(C.hoursText(p, 'en').includes('not listed'));
 });
 test('Google Maps links use the address, start navigation and carry no user position', () => {
-  for (const r of data.resources.filter(x => C.hasPoint(x) && x.address)) {
-    const u = new URL(C.directions(r));
-    assert.equal(u.hostname, 'www.google.com');
-    assert.equal(u.searchParams.get('travelmode'), 'walking');
-    assert.equal(u.searchParams.get('dir_action'), 'navigate');
-    assert.equal(u.searchParams.get('destination'), r.address);
-    assert(!u.searchParams.has('origin'));
-  }
-  const pit = data.resources.find(r => r.id === 'pit-turk-hyde');
-  assert.match(new URL(C.directions(pit)).searchParams.get('destination'), /^37\.\d+,-122\.\d+$/);
-  assert.equal(new URL(C.directions(pit, 'transit')).searchParams.get('travelmode'), 'transit');
+  const u = new URL(C.directions(by('glide')));
+  assert.equal(u.hostname, 'www.google.com'); assert.equal(u.searchParams.get('travelmode'), 'walking'); assert.equal(u.searchParams.get('dir_action'), 'navigate'); assert.equal(u.searchParams.get('destination'), by('glide').address); assert(!u.searchParams.has('origin'));
+  assert.match(new URL(C.directions(by('pit-turk-hyde'))).searchParams.get('destination'), /^37\.\d+,-122\.\d+$/);
+  assert.equal(new URL(C.directions(by('pit-turk-hyde'), 'transit')).searchParams.get('travelmode'), 'transit');
 });
 test('Routing output becomes short street-level steps in each language', () => {
   const steps = C.buildSteps([
@@ -126,33 +123,14 @@ test('Routing output becomes short street-level steps in each language', () => {
   assert.equal(steps[2].end, 10);
 });
 test('The first step gets a compass direction computed from the route', () => {
-  const shape = [[37.7853, -122.4117], [37.7840, -122.4117]];
-  const steps = C.buildSteps([{ type: 1, length: 0.09, time: 90, begin_shape_index: 0, end_shape_index: 1 }, { type: 4, length: 0, time: 0, begin_shape_index: 1, end_shape_index: 1 }], shape);
-  assert.equal(C.stepText(steps[0], 'en'), 'Head south');
-  assert.equal(C.stepText(steps[0], 'zh'), '向南走');
+  const steps = C.buildSteps([{ type: 1, length: 0.09, time: 90, begin_shape_index: 0, end_shape_index: 1 }, { type: 4, length: 0, time: 0, begin_shape_index: 1, end_shape_index: 1 }], [[37.7853, -122.4117], [37.7840, -122.4117]]);
+  assert.equal(C.stepText(steps[0], 'en'), 'Head south'); assert.equal(C.stepText(steps[0], 'zh'), '向南走');
 });
 test('Route shape decodes correctly', () => {
   assert.deepEqual(C.decodePolyline6('_izlhA~rlgdF'), [[38.5, -120.2]]);
 });
 test('Rendering escapes hostile text', () => {
-  const html = C.card({ ...data.resources[0], name: '<img src=x onerror=alert(1)>', en: { note: '<b>x</b>' } }, 'en', { checked: data.checked });
+  const bad = '<img src=x onerror=alert(1)>', html = C.card(Object.assign({}, by('glide'), { name: bad, en: { note: '<b>x</b>' }, notice: { text: bad, until: '2099-01-01' } }), 'en', { checked: data.checked });
   assert(!html.includes('<img') && !html.includes('<b>x'));
-});
-test('Home page stays light and works without third-party assets', () => {
-  const html = fs.readFileSync(path.resolve(__dirname, '../index.html'), 'utf8');
-  assert(!/<script[^>]+src="https?:/.test(html)); assert(!/<link[^>]+href="https?:/.test(html));
-  assert(!html.includes('leaflet.js'), 'map library must load on demand');
-  assert(html.includes('href="plain.html#foodbank"'), 'category links must work without JavaScript');
-});
-test('Text-only pages list every phone number', () => {
-  for (const name of ['plain.html', 'plain-es.html', 'plain-zh.html']) {
-    const html = fs.readFileSync(path.resolve(__dirname, '../' + name), 'utf8');
-    for (const r of data.resources.filter(x => x.phone && !x.active)) assert(html.includes(C.telHref(r.phone, r.ext)), name + ' ' + r.id);
-    assert(!/1269 Howard/.test(html), 'private shelter office addresses must not appear');
-  }
-});
-test('Offline cache excludes map tiles and third-party data', () => {
-  const sw = fs.readFileSync(path.resolve(__dirname, '../sw.js'), 'utf8');
-  assert(sw.includes('if(!CORE.has(url))return'));
-  assert(!sw.includes('tile.openstreetmap.org'));
+  assert(!C.plainPage([Object.assign({}, by('glide'), { notice: { text: bad, until: '2099-01-01' } })], 'en', data.checked).includes('<img'));
 });

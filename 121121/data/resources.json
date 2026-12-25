@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-08",
+ "checked": "2026-12-24",
  "timezone": "America/Los_Angeles",
  "contactEmail": "lisirith1@gmail.com",
  "resources": [
@@ -51,7 +51,8 @@
    },
    "lat": 37.785291,
    "lng": -122.411697,
-   "area": "Tenderloin"
+   "area": "Tenderloin",
+   "checked": "2026-12-24"
   },
   {
    "id": "st-anthony",
@@ -102,7 +103,8 @@
    },
    "lat": 37.781787,
    "lng": -122.412543,
-   "area": "Tenderloin"
+   "area": "Tenderloin",
+   "checked": "2026-12-24"
   },
   {
    "id": "mother-brown",
@@ -148,7 +150,8 @@
    },
    "lat": 37.726728,
    "lng": -122.388658,
-   "area": "Bayview Hunters Point"
+   "area": "Bayview Hunters Point",
+   "checked": "2026-12-24"
   },
   {
    "id": "martin-meals",
@@ -182,7 +185,18 @@
    },
    "lat": 37.766611,
    "lng": -122.407282,
-   "area": "Mission"
+   "area": "Mission",
+   "notice": {
+    "text": "Martin's will be closed December 25 through January 11.",
+    "until": "2027-01-11",
+    "closed": [
+     [
+      "2026-12-25",
+      "2027-01-11"
+     ]
+    ]
+   },
+   "checked": "2026-12-24"
   },
   {
    "id": "ymca-meals",
@@ -216,7 +230,8 @@
    },
    "lat": 37.793189,
    "lng": -122.406886,
-   "area": "Chinatown"
+   "area": "Chinatown",
+   "checked": "2026-12-24"
   },
   {
    "id": "ymca-senior-meals",
@@ -249,7 +264,8 @@
    },
    "lat": 37.793189,
    "lng": -122.406886,
-   "area": "Chinatown"
+   "area": "Chinatown",
+   "checked": "2026-12-24"
   },
   {
    "id": "btw-meals",
@@ -282,7 +298,8 @@
    },
    "lat": 37.784336,
    "lng": -122.446059,
-   "area": "Presidio Heights"
+   "area": "Presidio Heights",
+   "checked": "2026-12-24"
   },
   {
    "id": "refettorio-meals",
@@ -316,7 +333,8 @@
    },
    "lat": 37.781836,
    "lng": -122.420354,
-   "area": "Tenderloin"
+   "area": "Tenderloin",
+   "checked": "2026-12-24"
   },
   {
    "id": "city-apa-grant",
@@ -350,7 +368,8 @@
    },
    "lat": 37.791767,
    "lng": -122.405632,
-   "area": "Financial District/South Beach"
+   "area": "Financial District/South Beach",
+   "checked": "2026-12-24"
   },
   {
    "id": "city-apa-raymond",
@@ -384,7 +403,8 @@
    },
    "lat": 37.712343,
    "lng": -122.403988,
-   "area": "Visitacion Valley"
+   "area": "Visitacion Valley",
+   "checked": "2026-12-24"
   },
   {
    "id": "city-apa-sunnydale",
@@ -418,7 +438,8 @@
    },
    "lat": 37.710676,
    "lng": -122.412206,
-   "area": "Visitacion Valley"
+   "area": "Visitacion Valley",
+   "checked": "2026-12-24"
   },
   {
    "id": "city-bayanihan",
@@ -446,8 +467,8 @@
      "url": "https://www.sfhsa.org/services/food/free-food-locations"
     },
     {
-     "name": "SF Board of Supervisors notice",
-     "url": "https://www.sfbos.org/sites/default/files/25.05.28%20Bayanihan%20Equity%20Center.pdf"
+     "name": "Bayanihan Equity Center",
+     "url": "https://www.sfbec.org/"
     }
    ],
    "en": {
@@ -461,7 +482,8 @@
    },
    "lat": 37.778522,
    "lng": -122.411003,
-   "area": "South of Market"
+   "area": "South of Market",
+   "checked": "2026-12-24"
   },
   {
    "id": "city-btw",
@@ -495,7 +517,8 @@
    },
    "lat": 37.784336,
    "lng": -122.446059,
-   "area": "Presidio Heights"
+   "area": "Presidio Heights",
+   "checked": "2026-12-24"
   },
   {
    "id": "city-ymca",
@@ -529,7 +552,8 @@
    },
    "lat": 37.793189,
    "lng": -122.406886,
-   "area": "Chinatown"
+   "area": "Chinatown",
+   "checked": "2026-12-24"
   },
   {
    "id": "city-curry",
@@ -563,7 +587,8 @@
    },
    "lat": 37.782466,
    "lng": -122.417747,
-   "area": "Tenderloin"
+   "area": "Tenderloin",
+   "checked": "2026-12-24"
   },
   {
    "id": "city-district10",
@@ -601,7 +626,8 @@
    },
    "lat": 37.732935,
    "lng": -122.391769,
-   "area": "Bayview Hunters Point"
+   "area": "Bayview Hunters Point",
+   "checked": "2026-12-24"
   },
   {
    "id": "city-refettorio",
@@ -635,7 +661,8 @@
    },
    "lat": 37.781836,
    "lng": -122.420354,
-   "area": "Tenderloin"
+   "area": "Tenderloin",
+   "checked": "2026-12-24"
   },
   {
    "id": "city-colibri",
@@ -678,7 +705,8 @@
    },
    "lat": 37.711174,
    "lng": -122.447208,
-   "area": "Outer Mission"
+   "area": "Outer Mission",
+   "checked": "2026-12-24"
   },
   {
    "id": "city-little-market",
@@ -716,7 +744,8 @@
    },
    "lat": 37.75646,
    "lng": -122.41703,
-   "area": "Mission"
+   "area": "Mission",
+   "checked": "2026-12-24"
   },
   {
    "id": "city-selfhelp-excelsior",
@@ -752,7 +781,8 @@
    },
    "lat": 37.71767,
    "lng": -122.4403,
-   "area": "Outer Mission"
+   "area": "Outer Mission",
+   "checked": "2026-12-24"
   },
   {
    "id": "city-selfhelp-sunset",
@@ -788,7 +818,8 @@
    },
    "lat": 37.741738,
    "lng": -122.499867,
-   "area": "Sunset/Parkside"
+   "area": "Sunset/Parkside",
+   "checked": "2026-12-24"
   },
   {
    "id": "city-richmond",
@@ -826,7 +857,8 @@
    },
    "lat": 37.775118,
    "lng": -122.489886,
-   "area": "Outer Richmond"
+   "area": "Outer Richmond",
+   "checked": "2026-12-24"
   },
   {
    "id": "dolores",
@@ -865,7 +897,8 @@
    },
    "lat": 37.75646,
    "lng": -122.41703,
-   "area": "Mission"
+   "area": "Mission",
+   "checked": "2026-12-24"
   },
   {
    "id": "winter-1",
@@ -903,7 +936,9 @@
    },
    "lat": 37.776325,
    "lng": -122.412309,
-   "area": "South of Market"
+   "area": "South of Market",
+   "auto": "winter",
+   "checked": "2026-12-24"
   },
   {
    "id": "winter-2",
@@ -941,7 +976,9 @@
    },
    "lat": 37.784457,
    "lng": -122.425412,
-   "area": "Western Addition"
+   "area": "Western Addition",
+   "auto": "winter",
+   "checked": "2026-12-24"
   },
   {
    "id": "winter-3",
@@ -979,7 +1016,9 @@
    },
    "lat": 37.784249,
    "lng": -122.423287,
-   "area": "Western Addition"
+   "area": "Western Addition",
+   "auto": "winter",
+   "checked": "2026-12-24"
   },
   {
    "id": "winter-4",
@@ -1017,7 +1056,9 @@
    },
    "lat": 37.785047,
    "lng": -122.423414,
-   "area": "Western Addition"
+   "area": "Western Addition",
+   "auto": "winter",
+   "checked": "2026-12-24"
   },
   {
    "id": "winter-5",
@@ -1055,7 +1096,9 @@
    },
    "lat": 37.77677,
    "lng": -122.414948,
-   "area": "South of Market"
+   "area": "South of Market",
+   "auto": "winter",
+   "checked": "2026-12-24"
   },
   {
    "id": "next-door",
@@ -1083,7 +1126,8 @@
    },
    "lat": 37.78616,
    "lng": -122.419941,
-   "area": "Tenderloin"
+   "area": "Tenderloin",
+   "checked": "2026-12-24"
   },
   {
    "id": "msc-south",
@@ -1115,7 +1159,8 @@
    },
    "lat": 37.777612,
    "lng": -122.399845,
-   "area": "South of Market"
+   "area": "South of Market",
+   "checked": "2026-12-24"
   },
   {
    "id": "sanctuary",
@@ -1147,7 +1192,8 @@
    },
    "lat": 37.776117,
    "lng": -122.41125,
-   "area": "South of Market"
+   "area": "South of Market",
+   "checked": "2026-12-24"
   },
   {
    "id": "raphael-house",
@@ -1173,7 +1219,8 @@
    },
    "lat": 37.787763,
    "lng": -122.417695,
-   "area": "Nob Hill"
+   "area": "Nob Hill",
+   "checked": "2026-12-24"
   },
   {
    "id": "family-stayover",
@@ -1196,7 +1243,8 @@
    },
    "zh": {
     "note": "面向有子女在 SFUSD 就读的家庭，可自行申请。上学日 19:00 至次日 7:00；学校停课或放假时全天开放。"
-   }
+   },
+   "checked": "2026-12-24"
   },
   {
    "id": "compass-uav",
@@ -1219,7 +1267,8 @@
    },
    "zh": {
     "note": "为过渡到住房期间的家庭和孕妇提供 14 天住宿券。可自行申请，请致电询问名额。"
-   }
+   },
+   "checked": "2026-12-24"
   },
   {
    "id": "svdp-uav",
@@ -1247,7 +1296,8 @@
    },
    "zh": {
     "note": "为逃离亲密伴侣暴力、性侵或人口贩运的家庭提供 14 天紧急住宿券。可自行申请。"
-   }
+   },
+   "checked": "2026-12-24"
   },
   {
    "id": "huckleberry",
@@ -1272,7 +1322,8 @@
    },
    "zh": {
     "note": "面向 12–17 岁青少年的危机收容所。青少年和家庭可拨打 24 小时热线。"
-   }
+   },
+   "checked": "2026-12-24"
   },
   {
    "id": "la-casa",
@@ -1304,7 +1355,8 @@
    },
    "zh": {
     "note": "面向妇女、青少年及其子女的收容所。地址保密，请拨打或发短信至危机热线。"
-   }
+   },
+   "checked": "2026-12-24"
   },
   {
    "id": "asian-womens-shelter",
@@ -1335,7 +1387,8 @@
    },
    "zh": {
     "note": "收容所地址保密，请拨打危机热线。"
-   }
+   },
+   "checked": "2026-12-24"
   },
   {
    "id": "hygiene-hub",
@@ -1374,7 +1427,8 @@
    },
    "lat": 37.782234,
    "lng": -122.413219,
-   "area": "Tenderloin"
+   "area": "Tenderloin",
+   "checked": "2026-12-24"
   },
   {
    "id": "bayview-dropin",
@@ -1412,7 +1466,8 @@
    },
    "lat": 37.726728,
    "lng": -122.388658,
-   "area": "Bayview Hunters Point"
+   "area": "Bayview Hunters Point",
+   "checked": "2026-12-24"
   },
   {
    "id": "mnrc",
@@ -1438,7 +1493,8 @@
    },
    "lat": 37.764049,
    "lng": -122.418478,
-   "area": "Mission"
+   "area": "Mission",
+   "checked": "2026-12-24"
   },
   {
    "id": "awp-dropin",
@@ -1475,12 +1531,13 @@
    },
    "lat": 37.769847,
    "lng": -122.41939,
-   "area": "Mission"
+   "area": "Mission",
+   "checked": "2026-12-24"
   },
   {
    "id": "glide-walkin",
    "type": "hygiene",
-   "name": "GLIDE Walk-In Center",
+   "name": "GLIDE Welcome Center (walk-in)",
    "address": "330 Ellis St, San Francisco, CA 94102",
    "unit": "Room 101",
    "phone": "4156746012",
@@ -1494,8 +1551,12 @@
    ],
    "sources": [
     {
-     "name": "GLIDE · Walk-In Center",
-     "url": "https://www.glide.org/programs/walk-in-center/"
+     "name": "GLIDE · Welcome Center",
+     "url": "https://www.glide.org/programs/welcome-center/"
+    },
+    {
+     "name": "SF · Adult shelter sign-up",
+     "url": "https://www.sf.gov/join-adult-shelter-waitlist-san-francisco"
     }
    ],
    "en": {
@@ -1509,7 +1570,8 @@
    },
    "lat": 37.785291,
    "lng": -122.411697,
-   "area": "Tenderloin"
+   "area": "Tenderloin",
+   "checked": "2026-12-24"
   },
   {
    "id": "st-anthony-resource",
@@ -1543,7 +1605,8 @@
    },
    "lat": 37.781787,
    "lng": -122.412543,
-   "area": "Tenderloin"
+   "area": "Tenderloin",
+   "checked": "2026-12-24"
   },
   {
    "id": "st-anthony-clothing",
@@ -1577,7 +1640,18 @@
    },
    "lat": 37.781787,
    "lng": -122.412543,
-   "area": "Tenderloin"
+   "area": "Tenderloin",
+   "notice": {
+    "text": "Closed: Friday, December 25th Christmas.",
+    "until": "2026-12-25",
+    "closed": [
+     [
+      "2026-12-25",
+      "2026-12-25"
+     ]
+    ]
+   },
+   "checked": "2026-12-24"
   },
   {
    "id": "st-anthony-tech",
@@ -1616,7 +1690,8 @@
    },
    "lat": 37.782234,
    "lng": -122.413219,
-   "area": "Tenderloin"
+   "area": "Tenderloin",
+   "checked": "2026-12-24"
   },
   {
    "id": "martin-showers",
@@ -1650,7 +1725,18 @@
    },
    "lat": 37.766611,
    "lng": -122.407282,
-   "area": "Mission"
+   "area": "Mission",
+   "notice": {
+    "text": "Martin's will be closed December 25 through January 11.",
+    "until": "2027-01-11",
+    "closed": [
+     [
+      "2026-12-25",
+      "2027-01-11"
+     ]
+    ]
+   },
+   "checked": "2026-12-24"
   },
   {
    "id": "pit-market-castro",
@@ -1679,7 +1765,8 @@
     }
    ],
    "lat": 37.762671,
-   "lng": -122.435199
+   "lng": -122.435199,
+   "checked": "2026-12-24"
   },
   {
    "id": "pit-grove-larkin",
@@ -1708,7 +1795,8 @@
     }
    ],
    "lat": 37.778685,
-   "lng": -122.416621
+   "lng": -122.416621,
+   "checked": "2026-12-24"
   },
   {
    "id": "pit-embarcadero",
@@ -1734,7 +1822,8 @@
     }
    ],
    "lat": 37.794897,
-   "lng": -122.394947
+   "lng": -122.394947,
+   "checked": "2026-12-24"
   },
   {
    "id": "pit-hallidie",
@@ -1760,7 +1849,8 @@
     }
    ],
    "lat": 37.78423,
-   "lng": -122.408399
+   "lng": -122.408399,
+   "checked": "2026-12-24"
   },
   {
    "id": "pit-un-plaza",
@@ -1786,7 +1876,8 @@
     }
    ],
    "lat": 37.780141,
-   "lng": -122.413685
+   "lng": -122.413685,
+   "checked": "2026-12-24"
   },
   {
    "id": "pit-16-mission",
@@ -1815,7 +1906,8 @@
     }
    ],
    "lat": 37.765061,
-   "lng": -122.419696
+   "lng": -122.419696,
+   "checked": "2026-12-24"
   },
   {
    "id": "pit-24-mission",
@@ -1844,7 +1936,8 @@
     }
    ],
    "lat": 37.752243,
-   "lng": -122.418463
+   "lng": -122.418463,
+   "checked": "2026-12-24"
   },
   {
    "id": "pit-franklin-sq",
@@ -1869,7 +1962,8 @@
     }
    ],
    "lat": 37.765247,
-   "lng": -122.408603
+   "lng": -122.408603,
+   "checked": "2026-12-24"
   },
   {
    "id": "pit-14th",
@@ -1894,7 +1988,8 @@
     }
    ],
    "lat": 37.768459,
-   "lng": -122.421094
+   "lng": -122.421094,
+   "checked": "2026-12-24"
   },
   {
    "id": "pit-judah",
@@ -1912,7 +2007,7 @@
     [
      "0123456",
      "08:00",
-     "20:00"
+     "17:30"
     ]
    ],
    "noteKey": "pitStop",
@@ -1923,7 +2018,8 @@
     }
    ],
    "lat": 37.760302,
-   "lng": -122.508895
+   "lng": -122.508895,
+   "checked": "2026-12-24"
   },
   {
    "id": "pit-draves",
@@ -1949,7 +2045,8 @@
     }
    ],
    "lat": 37.776892,
-   "lng": -122.405825
+   "lng": -122.405825,
+   "checked": "2026-12-24"
   },
   {
    "id": "pit-turk-hyde",
@@ -1966,8 +2063,8 @@
    "hours": [
     [
      "0123456",
-     "08:00",
-     "20:00"
+     "00:00",
+     "24:00"
     ]
    ],
    "noteKey": "pitStop",
@@ -1978,12 +2075,13 @@
     }
    ],
    "lat": 37.782593,
-   "lng": -122.415716
+   "lng": -122.415716,
+   "checked": "2026-12-24"
   },
   {
    "id": "pit-eddy-larkin",
    "type": "restroom",
-   "name": "Pit Stop · Eddy & Larkin (overnight)",
+   "name": "Pit Stop · Eddy & Larkin",
    "area": "Tenderloin",
    "address": "",
    "cross": [
@@ -1995,8 +2093,8 @@
    "hours": [
     [
      "0123456",
-     "18:00",
-     "06:00"
+     "00:00",
+     "24:00"
     ]
    ],
    "noteKey": "pitStop",
@@ -2007,7 +2105,8 @@
     }
    ],
    "lat": 37.783315,
-   "lng": -122.417548
+   "lng": -122.417548,
+   "checked": "2026-12-24"
   },
   {
    "id": "pit-myrtle-larkin",
@@ -2036,7 +2135,8 @@
     }
    ],
    "lat": 37.785647,
-   "lng": -122.418018
+   "lng": -122.418018,
+   "checked": "2026-12-24"
   },
   {
    "id": "pit-eddy-jones",
@@ -2065,7 +2165,8 @@
     }
    ],
    "lat": 37.783943,
-   "lng": -122.412615
+   "lng": -122.412615,
+   "checked": "2026-12-24"
   },
   {
    "id": "maria-x",
@@ -2103,7 +2204,8 @@
    },
    "lat": 37.780816,
    "lng": -122.41078,
-   "area": "South of Market"
+   "area": "South of Market",
+   "checked": "2026-12-24"
   },
   {
    "id": "tom-waddell",
@@ -2151,7 +2253,8 @@
    },
    "lat": 37.781916,
    "lng": -122.414332,
-   "area": "Tenderloin"
+   "area": "Tenderloin",
+   "checked": "2026-12-24"
   },
   {
    "id": "st-anthony-clinic",
@@ -2201,7 +2304,8 @@
    },
    "lat": 37.782234,
    "lng": -122.413219,
-   "area": "Tenderloin"
+   "area": "Tenderloin",
+   "checked": "2026-12-24"
   },
   {
    "id": "bhac",
@@ -2241,7 +2345,8 @@
    },
    "lat": 37.774356,
    "lng": -122.414241,
-   "area": "South of Market"
+   "area": "South of Market",
+   "checked": "2026-12-24"
   },
   {
    "id": "sobering-center",
@@ -2267,7 +2372,8 @@
    },
    "lat": 37.777576,
    "lng": -122.412603,
-   "area": "South of Market"
+   "area": "South of Market",
+   "checked": "2026-12-24"
   },
   {
    "id": "ap-ecs",
@@ -2303,7 +2409,8 @@
    ],
    "lat": 37.774985,
    "lng": -122.415328,
-   "area": "South of Market"
+   "area": "South of Market",
+   "checked": "2026-12-24"
   },
   {
    "id": "ap-mission-action",
@@ -2328,7 +2435,8 @@
    ],
    "lat": 37.754801,
    "lng": -122.41833,
-   "area": "Mission"
+   "area": "Mission",
+   "checked": "2026-12-24"
   },
   {
    "id": "ap-swords",
@@ -2358,7 +2466,8 @@
    ],
    "lat": 37.778818,
    "lng": -122.408746,
-   "area": "South of Market"
+   "area": "South of Market",
+   "checked": "2026-12-24"
   },
   {
    "id": "ap-central-city",
@@ -2388,7 +2497,8 @@
    ],
    "lat": 37.778609,
    "lng": -122.415956,
-   "area": "Tenderloin"
+   "area": "Tenderloin",
+   "checked": "2026-12-24"
   },
   {
    "id": "ap-bayview",
@@ -2418,7 +2528,8 @@
    ],
    "lat": 37.736897,
    "lng": -122.389661,
-   "area": "Bayview Hunters Point"
+   "area": "Bayview Hunters Point",
+   "checked": "2026-12-24"
   },
   {
    "id": "ap-mission-family",
@@ -2448,7 +2559,8 @@
    ],
    "lat": 37.751111,
    "lng": -122.41799,
-   "area": "Mission"
+   "area": "Mission",
+   "checked": "2026-12-24"
   },
   {
    "id": "ap-larkin",
@@ -2474,7 +2586,17 @@
    ],
    "lat": 37.782263,
    "lng": -122.412985,
-   "area": "Tenderloin"
+   "area": "Tenderloin",
+   "checked": "2026-12-24",
+   "en": {
+    "note": "Drop in 10 am–noon; by appointment 1–4 pm."
+   },
+   "es": {
+    "note": "Sin cita de 10 am a mediodía; con cita de 1 a 4 pm."
+   },
+   "zh": {
+    "note": "免预约时段 10:00–12:00；13:00–16:00 需预约。"
+   }
   },
   {
    "id": "ap-lyric",
@@ -2500,7 +2622,17 @@
    ],
    "lat": 37.760375,
    "lng": -122.435752,
-   "area": "Castro/Upper Market"
+   "area": "Castro/Upper Market",
+   "checked": "2026-12-24",
+   "en": {
+    "note": "Fridays by appointment only."
+   },
+   "es": {
+    "note": "Viernes solo con cita."
+   },
+   "zh": {
+    "note": "周五仅限预约。"
+   }
   },
   {
    "id": "ap-lgbt-center",
@@ -2525,7 +2657,18 @@
    ],
    "lat": 37.771741,
    "lng": -122.423908,
-   "area": "Hayes Valley"
+   "area": "Hayes Valley",
+   "notice": {
+    "text": "This Access Point will be closed 12/24/26 through 1/1/2027.",
+    "until": "2027-01-01",
+    "closed": [
+     [
+      "2026-12-24",
+      "2027-01-01"
+     ]
+    ]
+   },
+   "checked": "2026-12-24"
   },
   {
    "id": "ap-3rd-street",
@@ -2550,7 +2693,22 @@
    ],
    "lat": 37.72659,
    "lng": -122.394008,
-   "area": "Bayview Hunters Point"
+   "area": "Bayview Hunters Point",
+   "notice": {
+    "text": "This Access Point will be closed 12/23/26 through 12/28/26, 12/31/26, and 1/1/2027.",
+    "until": "2027-01-01",
+    "closed": [
+     [
+      "2026-12-23",
+      "2026-12-28"
+     ],
+     [
+      "2026-12-31",
+      "2027-01-01"
+     ]
+    ]
+   },
+   "checked": "2026-12-24"
   },
   {
    "id": "ap-safehouse",
@@ -2575,7 +2733,8 @@
    ],
    "lat": 37.779308,
    "lng": -122.410404,
-   "area": "South of Market"
+   "area": "South of Market",
+   "checked": "2026-12-24"
   },
   {
    "id": "ap-riley",
@@ -2605,7 +2764,22 @@
    ],
    "lat": 37.77659,
    "lng": -122.410693,
-   "area": "South of Market"
+   "area": "South of Market",
+   "notice": {
+    "text": "This Access Point will be closed 12/24/26, 12/25/26, 12/31/26 and 1/01/2027.",
+    "until": "2027-01-01",
+    "closed": [
+     [
+      "2026-12-24",
+      "2026-12-25"
+     ],
+     [
+      "2026-12-31",
+      "2027-01-01"
+     ]
+    ]
+   },
+   "checked": "2026-12-24"
   },
   {
    "id": "ap-aws",
@@ -2628,7 +2802,8 @@
      "name": "SF · Asian Women’s Shelter Access Point",
      "url": "https://www.sf.gov/information/asian-womens-shelter-access-point"
     }
-   ]
+   ],
+   "checked": "2026-12-24"
   },
   {
    "id": "line-911",
@@ -2643,7 +2818,8 @@
      "name": "SF · Make the right call",
      "url": "https://www.sf.gov/make-right-call-right-help"
     }
-   ]
+   ],
+   "checked": "2026-12-24"
   },
   {
    "id": "line-988",
@@ -2659,7 +2835,8 @@
      "name": "988 Lifeline",
      "url": "https://988lifeline.org/"
     }
-   ]
+   ],
+   "checked": "2026-12-24"
   },
   {
    "id": "line-311",
@@ -2684,7 +2861,8 @@
      "name": "SFMTA · Discounts",
      "url": "https://www.sfmta.com/discounts-people-experiencing-homelessness"
     }
-   ]
+   ],
+   "checked": "2026-12-24"
   },
   {
    "id": "line-211",
@@ -2699,7 +2877,8 @@
      "name": "SF-Marin Food Bank · Find Food",
      "url": "https://www.sfmfoodbank.org/find-food/"
     }
-   ]
+   ],
+   "checked": "2026-12-24"
   },
   {
    "id": "line-shelter",
@@ -2715,7 +2894,8 @@
      "name": "SF · Join the adult shelter waitlist",
      "url": "https://www.sf.gov/join-adult-shelter-waitlist-san-francisco"
     }
-   ]
+   ],
+   "checked": "2026-12-24"
   },
   {
    "id": "line-foodbank",
@@ -2730,7 +2910,8 @@
      "name": "SF-Marin Food Bank · Food Locator",
      "url": "https://foodlocator.sfmfoodbank.org/"
     }
-   ]
+   ],
+   "checked": "2026-12-24"
   },
   {
    "id": "line-hsh",
@@ -2745,7 +2926,8 @@
      "name": "SF · HSH department",
      "url": "https://www.sf.gov/departments--homelessness-and-supportive-housing"
     }
-   ]
+   ],
+   "checked": "2026-12-24"
   },
   {
    "id": "line-woman-inc",
@@ -2760,7 +2942,8 @@
      "name": "Raphael House · Get help",
      "url": "https://www.raphaelhouse.org/help-for-homeless-families-individuals/"
     }
-   ]
+   ],
+   "checked": "2026-12-24"
   },
   {
    "id": "line-trafficking",
@@ -2775,7 +2958,380 @@
      "name": "SF SafeHouse",
      "url": "https://www.sfsafehouse.org/"
     }
-   ]
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "weather-next-door",
+   "auto": "weather",
+   "type": "shelter",
+   "name": "Next Door · Weather shelter",
+   "phone": "311",
+   "access": "weather",
+   "active": [
+    "2026-12-20",
+    "2026-12-28"
+   ],
+   "dated": {
+    "2026-12-20": [
+     "17:00",
+     "24:00"
+    ],
+    "2026-12-21": [
+     "00:00",
+     "24:00"
+    ],
+    "2026-12-22": [
+     "00:00",
+     "24:00"
+    ],
+    "2026-12-23": [
+     "00:00",
+     "24:00"
+    ],
+    "2026-12-24": [
+     "00:00",
+     "24:00"
+    ],
+    "2026-12-25": [
+     "00:00",
+     "24:00"
+    ],
+    "2026-12-26": [
+     "00:00",
+     "24:00"
+    ],
+    "2026-12-27": [
+     "00:00",
+     "24:00"
+    ],
+    "2026-12-28": [
+     "00:00",
+     "24:00"
+    ]
+   },
+   "en": {
+    "note": "Extra city shelter for cold and wet weather, through Dec 28, 2026. Walk in, first come, first served; no waitlist. Two meals a day. Up to two bags. Service animals welcome. Times are intake hours."
+   },
+   "es": {
+    "note": "Refugio adicional de la ciudad por frío y lluvia, hasta el 28 dic 2026. Sin cita ni lista de espera, por orden de llegada. Dos comidas al día. Hasta dos bolsas. Se aceptan animales de servicio. Son horas de ingreso."
+   },
+   "zh": {
+    "note": "市政府因低温雨天加开的收容点，开放至 2026 年 12 月 28 日。可直接前往，先到先得，无需排候补。每天两餐。最多带两个包。可带服务性动物。所列为接待时间。"
+   },
+   "sources": [
+    {
+     "name": "SF · Cold & Wet Weather Activation",
+     "url": "https://www.sf.gov/inclement-weather-protocol-for-dec-20-and-dec-23-2026/"
+    }
+   ],
+   "address": "1001 Polk St, San Francisco, CA 94109",
+   "lat": 37.78616,
+   "lng": -122.419941,
+   "area": "Tenderloin",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "weather-sanctuary",
+   "auto": "weather",
+   "type": "shelter",
+   "name": "Sanctuary · Weather shelter",
+   "phone": "311",
+   "access": "weather",
+   "active": [
+    "2026-12-20",
+    "2026-12-28"
+   ],
+   "dated": {
+    "2026-12-20": [
+     "17:00",
+     "24:00"
+    ],
+    "2026-12-21": [
+     "17:00",
+     "24:00"
+    ],
+    "2026-12-22": [
+     "17:00",
+     "24:00"
+    ],
+    "2026-12-23": [
+     "17:00",
+     "24:00"
+    ],
+    "2026-12-24": [
+     "17:00",
+     "24:00"
+    ],
+    "2026-12-25": [
+     "17:00",
+     "24:00"
+    ],
+    "2026-12-26": [
+     "17:00",
+     "24:00"
+    ],
+    "2026-12-27": [
+     "17:00",
+     "24:00"
+    ],
+    "2026-12-28": [
+     "17:00",
+     "24:00"
+    ]
+   },
+   "en": {
+    "note": "Extra city shelter for cold and wet weather, through Dec 28, 2026. Walk in, first come, first served; no waitlist. Two meals a day. Up to two bags. Service animals welcome. Times are intake hours."
+   },
+   "es": {
+    "note": "Refugio adicional de la ciudad por frío y lluvia, hasta el 28 dic 2026. Sin cita ni lista de espera, por orden de llegada. Dos comidas al día. Hasta dos bolsas. Se aceptan animales de servicio. Son horas de ingreso."
+   },
+   "zh": {
+    "note": "市政府因低温雨天加开的收容点，开放至 2026 年 12 月 28 日。可直接前往，先到先得，无需排候补。每天两餐。最多带两个包。可带服务性动物。所列为接待时间。"
+   },
+   "sources": [
+    {
+     "name": "SF · Cold & Wet Weather Activation",
+     "url": "https://www.sf.gov/inclement-weather-protocol-for-dec-20-and-dec-23-2026/"
+    }
+   ],
+   "address": "201 8th St, San Francisco, CA 94103",
+   "lat": 37.776117,
+   "lng": -122.41125,
+   "area": "South of Market",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "weather-st-mary-s-cathedral",
+   "auto": "weather",
+   "type": "shelter",
+   "name": "St. Mary’s Cathedral · Weather shelter",
+   "phone": "311",
+   "access": "weather",
+   "active": [
+    "2026-12-20",
+    "2026-12-28"
+   ],
+   "dated": {
+    "2026-12-20": [
+     "18:00",
+     "07:00"
+    ],
+    "2026-12-21": [
+     "18:00",
+     "07:00"
+    ],
+    "2026-12-22": [
+     "18:00",
+     "07:00"
+    ],
+    "2026-12-23": [
+     "18:00",
+     "07:00"
+    ],
+    "2026-12-24": [
+     "18:00",
+     "07:00"
+    ],
+    "2026-12-25": [
+     "18:00",
+     "07:00"
+    ],
+    "2026-12-26": [
+     "18:00",
+     "07:00"
+    ],
+    "2026-12-27": [
+     "18:00",
+     "07:00"
+    ],
+    "2026-12-28": [
+     "18:00",
+     "07:00"
+    ]
+   },
+   "en": {
+    "note": "Extra city shelter for cold and wet weather, through Dec 28, 2026. Walk in, first come, first served; no waitlist. Two meals a day. Up to two bags. Service animals welcome. Times are intake hours."
+   },
+   "es": {
+    "note": "Refugio adicional de la ciudad por frío y lluvia, hasta el 28 dic 2026. Sin cita ni lista de espera, por orden de llegada. Dos comidas al día. Hasta dos bolsas. Se aceptan animales de servicio. Son horas de ingreso."
+   },
+   "zh": {
+    "note": "市政府因低温雨天加开的收容点，开放至 2026 年 12 月 28 日。可直接前往，先到先得，无需排候补。每天两餐。最多带两个包。可带服务性动物。所列为接待时间。"
+   },
+   "sources": [
+    {
+     "name": "SF · Cold & Wet Weather Activation",
+     "url": "https://www.sf.gov/inclement-weather-protocol-for-dec-20-and-dec-23-2026/"
+    }
+   ],
+   "address": "1111 Gough St, San Francisco, CA 94109",
+   "lat": 37.784457,
+   "lng": -122.425412,
+   "area": "Western Addition",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "weather-canon-kip",
+   "auto": "weather",
+   "type": "shelter",
+   "name": "Canon Kip · Weather shelter",
+   "phone": "311",
+   "access": "weather",
+   "active": [
+    "2026-12-21",
+    "2026-12-28"
+   ],
+   "dated": {
+    "2026-12-21": [
+     "18:00",
+     "07:00"
+    ],
+    "2026-12-22": [
+     "18:00",
+     "07:00"
+    ],
+    "2026-12-23": [
+     "18:00",
+     "07:00"
+    ],
+    "2026-12-24": [
+     "18:00",
+     "07:00"
+    ],
+    "2026-12-25": [
+     "18:00",
+     "07:00"
+    ],
+    "2026-12-26": [
+     "18:00",
+     "07:00"
+    ],
+    "2026-12-27": [
+     "18:00",
+     "07:00"
+    ],
+    "2026-12-28": [
+     "18:00",
+     "07:00"
+    ]
+   },
+   "en": {
+    "note": "Extra city shelter for cold and wet weather, through Dec 28, 2026. Walk in, first come, first served; no waitlist. Two meals a day. Up to two bags. Service animals welcome. Times are intake hours."
+   },
+   "es": {
+    "note": "Refugio adicional de la ciudad por frío y lluvia, hasta el 28 dic 2026. Sin cita ni lista de espera, por orden de llegada. Dos comidas al día. Hasta dos bolsas. Se aceptan animales de servicio. Son horas de ingreso."
+   },
+   "zh": {
+    "note": "市政府因低温雨天加开的收容点，开放至 2026 年 12 月 28 日。可直接前往，先到先得，无需排候补。每天两餐。最多带两个包。可带服务性动物。所列为接待时间。"
+   },
+   "sources": [
+    {
+     "name": "SF · Cold & Wet Weather Activation",
+     "url": "https://www.sf.gov/inclement-weather-protocol-for-dec-20-and-dec-23-2026/"
+    }
+   ],
+   "address": "705 Natoma St, San Francisco, CA 94103",
+   "lat": 37.776325,
+   "lng": -122.412309,
+   "area": "South of Market",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "weather-mission-neighborhood-resource-center",
+   "auto": "weather",
+   "type": "shelter",
+   "name": "Mission Neighborhood Resource Center · Daytime respite",
+   "phone": "311",
+   "access": "weather",
+   "active": [
+    "2026-12-21",
+    "2026-12-28"
+   ],
+   "dated": {
+    "2026-12-21": [
+     "07:00",
+     "17:30"
+    ],
+    "2026-12-22": [
+     "07:00",
+     "17:30"
+    ],
+    "2026-12-23": [
+     "07:00",
+     "17:30"
+    ],
+    "2026-12-24": [
+     "06:00",
+     "12:00"
+    ],
+    "2026-12-25": [],
+    "2026-12-26": [
+     "06:00",
+     "14:00"
+    ],
+    "2026-12-27": [],
+    "2026-12-28": [
+     "07:00",
+     "17:30"
+    ]
+   },
+   "en": {
+    "note": "Extra city shelter for cold and wet weather, through Dec 28, 2026. Walk in, first come, first served; no waitlist. Drop-in Center for respite and warm lunch daily during activation period. Times are intake hours."
+   },
+   "es": {
+    "note": "Refugio adicional de la ciudad por frío y lluvia, hasta el 28 dic 2026. Sin cita ni lista de espera, por orden de llegada. Centro de día para descansar y comida caliente. Son horas de ingreso."
+   },
+   "zh": {
+    "note": "市政府因低温雨天加开的收容点，开放至 2026 年 12 月 28 日。可直接前往，先到先得，无需排候补。日间休息中心，提供热午餐。所列为接待时间。"
+   },
+   "sources": [
+    {
+     "name": "SF · Cold & Wet Weather Activation",
+     "url": "https://www.sf.gov/inclement-weather-protocol-for-dec-20-and-dec-23-2026/"
+    }
+   ],
+   "address": "165 Capp St, San Francisco, CA 94110",
+   "lat": 37.764049,
+   "lng": -122.418478,
+   "area": "Mission",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "city-san-francisco-housing-development-corporation-sf",
+   "type": "foodbank",
+   "name": "San Francisco Housing Development Corporation (SFHDC)",
+   "address": "4439 3rd Street, San Francisco, CA 94124",
+   "phone": null,
+   "access": "referral",
+   "city": true,
+   "hours": [
+    [
+     "1234",
+     "11:00",
+     "13:00"
+    ]
+   ],
+   "sources": [
+    {
+     "name": "SF Human Services · Free Food",
+     "url": "https://www.sfhsa.org/services/food/free-food-locations"
+    }
+   ],
+   "en": {
+    "note": "Western Addition and Fillmore residents, with a referral from a partner organization."
+   },
+   "es": {
+    "note": "Residentes de Western Addition y Fillmore, con referencia de una organización asociada."
+   },
+   "zh": {
+    "note": "限 Western Addition、Fillmore 居民，并需由合作机构转介。"
+   },
+   "lat": 37.737377,
+   "lng": -122.389569,
+   "area": "Bayview Hunters Point",
+   "checked": "2026-12-24"
   }
- ]
+ ],
+ "updated": "2026-12-24"
 }

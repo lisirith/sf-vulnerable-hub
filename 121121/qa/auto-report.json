@@ -1,0 +1,152 @@
+{
+ "today": "2026-12-24",
+ "publish": true,
+ "total": 89,
+ "confirmed": 89,
+ "changes": [
+  {
+   "id": "foodbank",
+   "name": "Food Bank 领取点列表",
+   "field": "list",
+   "from": "导出于 2026-11-06",
+   "to": "导出于 2026-12-17：新增 2 个（La Tiendita、OMI Senior Center），名额状态变化 9 个，领取日期更新 73 个",
+   "url": "https://foodlocator.sfmfoodbank.org/"
+  },
+  {
+   "id": "weather-next-door",
+   "name": "Next Door · Weather shelter",
+   "field": "added",
+   "from": "（无）",
+   "to": "市政府因低温雨天加开的收容点，开放至 2026 年 12 月 28 日。可直接前往，先到先得，无需排候补。每天两餐。最多带两个包。可带服务性动物。所列为接待时间。",
+   "url": "https://www.sf.gov/inclement-weather-protocol-for-dec-20-and-dec-23-2026/"
+  },
+  {
+   "id": "weather-sanctuary",
+   "name": "Sanctuary · Weather shelter",
+   "field": "added",
+   "from": "（无）",
+   "to": "市政府因低温雨天加开的收容点，开放至 2026 年 12 月 28 日。可直接前往，先到先得，无需排候补。每天两餐。最多带两个包。可带服务性动物。所列为接待时间。",
+   "url": "https://www.sf.gov/inclement-weather-protocol-for-dec-20-and-dec-23-2026/"
+  },
+  {
+   "id": "weather-st-mary-s-cathedral",
+   "name": "St. Mary’s Cathedral · Weather shelter",
+   "field": "added",
+   "from": "（无）",
+   "to": "市政府因低温雨天加开的收容点，开放至 2026 年 12 月 28 日。可直接前往，先到先得，无需排候补。每天两餐。最多带两个包。可带服务性动物。所列为接待时间。",
+   "url": "https://www.sf.gov/inclement-weather-protocol-for-dec-20-and-dec-23-2026/"
+  },
+  {
+   "id": "weather-canon-kip",
+   "name": "Canon Kip · Weather shelter",
+   "field": "added",
+   "from": "（无）",
+   "to": "市政府因低温雨天加开的收容点，开放至 2026 年 12 月 28 日。可直接前往，先到先得，无需排候补。每天两餐。最多带两个包。可带服务性动物。所列为接待时间。",
+   "url": "https://www.sf.gov/inclement-weather-protocol-for-dec-20-and-dec-23-2026/"
+  },
+  {
+   "id": "weather-mission-neighborhood-resource-center",
+   "name": "Mission Neighborhood Resource Center · Daytime respite",
+   "field": "added",
+   "from": "（无）",
+   "to": "市政府因低温雨天加开的收容点，开放至 2026 年 12 月 28 日。可直接前往，先到先得，无需排候补。日间休息中心，提供热午餐。所列为接待时间。",
+   "url": "https://www.sf.gov/inclement-weather-protocol-for-dec-20-and-dec-23-2026/"
+  },
+  {
+   "id": "pit-judah",
+   "name": "Pit Stop · Judah & La Playa",
+   "field": "hours",
+   "from": "每天：8:00–20:00",
+   "to": "每天：8:00–17:30",
+   "url": "https://sfpublicworks.org/pitstop"
+  },
+  {
+   "id": "pit-turk-hyde",
+   "name": "Pit Stop · Turk & Hyde",
+   "field": "hours",
+   "from": "每天：8:00–20:00",
+   "to": "每天：24 小时开放",
+   "url": "https://sfpublicworks.org/pitstop"
+  },
+  {
+   "id": "pit-eddy-larkin",
+   "name": "Pit Stop · Eddy & Larkin",
+   "field": "hours",
+   "from": "每天：18:00–6:00",
+   "to": "每天：24 小时开放",
+   "url": "https://sfpublicworks.org/pitstop"
+  },
+  {
+   "id": "martin-meals",
+   "name": "Martin de Porres House of Hospitality",
+   "field": "notice",
+   "from": "（无）",
+   "to": "Martin's will be closed December 25 through January 11.",
+   "url": "https://www.martindeporres.org/"
+  },
+  {
+   "id": "martin-showers",
+   "name": "Martin de Porres · Showers",
+   "field": "notice",
+   "from": "（无）",
+   "to": "Martin's will be closed December 25 through January 11.",
+   "url": "https://www.martindeporres.org/"
+  },
+  {
+   "id": "st-anthony-clothing",
+   "name": "St. Anthony’s Free Clothing",
+   "field": "notice",
+   "from": "（无）",
+   "to": "Friday, December 25 th Christmas",
+   "url": "https://www.stanthonysf.org/services/clothing/"
+  },
+  {
+   "id": "ap-lgbt-center",
+   "name": "SF LGBT Center Access Point",
+   "field": "notice",
+   "from": "（无）",
+   "to": "This Access Point will be closed 12/24/26 through 1/1/2027.",
+   "url": "https://www.sf.gov/location/sf-lgbt-center"
+  },
+  {
+   "id": "ap-3rd-street",
+   "name": "3rd Street Youth Center and Clinic",
+   "field": "notice",
+   "from": "（无）",
+   "to": "This Access Point will be closed 12/23/26 through 12/28/26, 12/31/26, and 1/1/2027.",
+   "url": "https://www.sf.gov/location/3rd-street-youth-center-and-clinic"
+  },
+  {
+   "id": "ap-riley",
+   "name": "Riley Center Access Point (survivors)",
+   "field": "notice",
+   "from": "（无）",
+   "to": "This Access Point will be closed 12/24/26, 12/25/26, 12/31/26 and 1/01/2027.",
+   "url": "https://www.sf.gov/location/st-vincent-de-paul-riley-center-access-point"
+  },
+  {
+   "id": "city-san-francisco-housing-development-corporation-sf",
+   "name": "San Francisco Housing Development Corporation (SFHDC)",
+   "field": "added",
+   "from": "（无）",
+   "to": "4439 3rd Street, San Francisco, CA 94124，周一至周四：11:00–13:00",
+   "url": "https://www.sfhsa.org/services/food/free-food-locations"
+  }
+ ],
+ "held": [],
+ "review": [
+  {
+   "id": "city-san-francisco-housing-development-corporation-sf",
+   "name": "San Francisco Housing Development Corporation (SFHDC)",
+   "kind": "translate",
+   "what": "新地点的资格要求需要翻译：“Eligibility: Western Addition and Fillmore residents referred by partner organizations”",
+   "url": "https://www.sfhsa.org/services/food/free-food-locations"
+  }
+ ],
+ "unread": [
+  {
+   "url": "https://svdp-sf.org/contact-us/",
+   "why": "HTTP 403"
+  }
+ ]
+}

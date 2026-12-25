@@ -15,7 +15,7 @@
       foodbankSub: 'Free groceries', mealsSub: 'Eat today', shelterSub: 'A place to sleep', hygieneSub: 'Wash, laundry, clothes', restroomSub: 'Public toilets', healthSub: 'Clinics and walk-in care', accessSub: 'Start here for housing', phoneSub: 'Call or text for help',
       tip_foodbank: 'Weekly pantries usually ask for a photo ID, and one piece of mail from the last 3 months if your ID has an old address. No income proof; immigration status is not checked. Need food today or have no address? Call 415-824-3663, or see Emergency food and Free meals.',
       tip_meals: 'Places marked “All welcome” list no eligibility rules. Call ahead on holidays.',
-      tip_shelter: 'Dolores Shelter is the only walk-up adult shelter. Other adult shelters use the city waitlist: 628-652-8000, Mon–Fri 9–5.',
+      tip_shelter: 'Most of the year, Dolores Shelter is the only walk-up adult shelter. Other adult shelters use the city waitlist: 628-652-8000, Mon–Fri 9–5.',
       tip_hygiene: 'Hours change and spaces fill up. Call before a long trip.',
       tip_restroom: 'City Pit Stops have running water, soap, towels and staff. Hours are published by SF Public Works.',
       tip_health: 'For a medical emergency call 911. For minor illness or injury, Maria X Martinez takes walk-ins.',
@@ -53,6 +53,7 @@
       n_lineWoman: '24/7 support line for domestic violence survivors.',
       n_lineTrafficking: 'Help for people experiencing human trafficking.',
       goTitle: 'How do you want to get there?', goInApp: 'Walk with this site’s map', goInAppHint: 'Free and simple, walking only', goGoogle: 'Open Google Maps', goGoogleHint: 'Turn-by-turn, if you have the app', goTransit: 'Bus or Muni route in Google Maps', cancel: 'Cancel',
+      b_weather: 'Weather shelter · walk in', closedSpan: 'Closed {span}', closedWord: 'closed', closedToday: 'Closed today', closedThrough: 'Closed through', holiday: 'Holiday today. Hours may differ, call first.', officialNotice: 'Official notice', unconfirmed: 'The official page has changed and we could not confirm every detail. Call before you go.', officialList: 'See the official list', weatherOpen: 'Extra walk-in shelter is open because of the weather', tip_weather: 'Because of the weather the city has opened extra shelter. It is listed first: walk in, no waitlist.',
       goPrivacy: 'Walking directions here send your location and destination to the free OpenStreetMap routing service. Nothing is saved by this site. Google Maps has its own privacy policy.',
       navLocating: 'Finding your location…', navRouting: 'Finding a walking route…', navNoGps: 'We could not get your location. Tap the map where you are, or use Google Maps.', navTapStart: 'Tap the map where you are now.', navFailed: 'The free route service is not responding.', navOffRoute: 'You left the route. Finding a new one…', navLong: 'This is a long walk. Google Maps can show bus and Muni options.', navArrived: 'You have arrived', end: 'End', steps: 'Steps', remaining: 'left', minutes: 'min', walk: 'walk', retry: 'Try again', recenter: 'Center on me', navOffline: 'No connection. The steps below still work.', stepsTitle: 'Walking steps',
       d_north: 'north', d_northeast: 'northeast', d_east: 'east', d_southeast: 'southeast', d_south: 'south', d_southwest: 'southwest', d_west: 'west', d_northwest: 'northwest',
@@ -71,7 +72,7 @@
       foodbankSub: 'Despensas gratis', mealsSub: 'Comer hoy', shelterSub: 'Un lugar para dormir', hygieneSub: 'Ducha, lavandería, ropa', restroomSub: 'Baños públicos', healthSub: 'Clínicas y atención sin cita', accessSub: 'Empieza aquí para vivienda', phoneSub: 'Llama o envía un mensaje',
       tip_foodbank: 'Las despensas semanales suelen pedir una identificación con foto y, si tiene una dirección antigua, una carta de los últimos 3 meses. No piden prueba de ingresos ni revisan el estatus migratorio. ¿Necesita comida hoy o no tiene dirección? Llame al 415-824-3663 o vea Comida de emergencia y Comidas gratis.',
       tip_meals: 'Los lugares marcados “Todos bienvenidos” no indican requisitos. En festivos, llame antes.',
-      tip_shelter: 'Dolores Shelter es el único refugio para adultos sin cita. Los demás usan la lista de espera municipal: 628-652-8000, lun–vie 9–5.',
+      tip_shelter: 'Normalmente, Dolores Shelter es el único refugio para adultos sin cita. Los demás usan la lista de espera municipal: 628-652-8000, lun–vie 9–5.',
       tip_hygiene: 'Los horarios cambian y los cupos se llenan. Llame antes de un viaje largo.',
       tip_restroom: 'Los Pit Stops de la ciudad tienen agua, jabón, toallas y personal. Horarios publicados por SF Public Works.',
       tip_health: 'En una emergencia médica llame al 911. Para enfermedades o heridas leves, Maria X Martinez atiende sin cita.',
@@ -109,6 +110,7 @@
       n_lineWoman: 'Línea de apoyo 24/7 para sobrevivientes de violencia doméstica.',
       n_lineTrafficking: 'Ayuda para personas víctimas de trata.',
       goTitle: '¿Cómo quiere llegar?', goInApp: 'Caminar con el mapa de este sitio', goInAppHint: 'Gratis y sencillo, solo a pie', goGoogle: 'Abrir Google Maps', goGoogleHint: 'Paso a paso, si tiene la app', goTransit: 'Ruta en autobús o Muni en Google Maps', cancel: 'Cancelar',
+      b_weather: 'Refugio por clima · sin cita', closedSpan: 'Cerrado: {span}', closedWord: 'cerrado', closedToday: 'Cerrado hoy', closedThrough: 'Cerrado hasta el', holiday: 'Hoy es festivo. El horario puede cambiar, llame antes.', officialNotice: 'Aviso oficial (en inglés)', unconfirmed: 'La página oficial cambió y no pudimos confirmar todos los datos. Llame antes de ir.', officialList: 'Ver la lista oficial', weatherOpen: 'Hay refugio adicional sin cita por el clima', tip_weather: 'Por el clima, la ciudad abrió refugios adicionales. Aparecen primero: sin cita ni lista de espera.',
       goPrivacy: 'La ruta a pie envía su ubicación y destino al servicio gratuito de rutas de OpenStreetMap. Este sitio no guarda nada. Google Maps tiene su propia política de privacidad.',
       navLocating: 'Buscando su ubicación…', navRouting: 'Buscando una ruta a pie…', navNoGps: 'No se pudo obtener su ubicación. Toque el mapa donde está o use Google Maps.', navTapStart: 'Toque el mapa donde está ahora.', navFailed: 'El servicio gratuito de rutas no responde.', navOffRoute: 'Salió de la ruta. Buscando otra…', navLong: 'Es una caminata larga. Google Maps puede mostrar autobús y Muni.', navArrived: 'Ha llegado', end: 'Terminar', steps: 'Pasos', remaining: 'restante', minutes: 'min', walk: 'a pie', retry: 'Reintentar', recenter: 'Centrar en mí', navOffline: 'Sin conexión. Los pasos siguen disponibles.', stepsTitle: 'Pasos a pie',
       d_north: 'norte', d_northeast: 'noreste', d_east: 'este', d_southeast: 'sureste', d_south: 'sur', d_southwest: 'suroeste', d_west: 'oeste', d_northwest: 'noroeste',
@@ -127,7 +129,7 @@
       foodbankSub: '免费领取食品', mealsSub: '今天吃饭', shelterSub: '找地方过夜', hygieneSub: '洗澡、洗衣、衣物', restroomSub: '有水可洗手', healthSub: '诊所和免预约门诊', accessSub: '申请住房从这里开始', phoneSub: '打电话或发短信求助',
       tip_foodbank: '每周领取点通常要出示带照片的身份证件；如果证件上是旧地址，还要带一封最近 3 个月内的信件。无需收入证明，也不会查移民身份。今天就需要食物，或没有地址？请拨打 415-824-3663，或查看“应急食物”和“免费餐食”。',
       tip_meals: '标注“所有人可来”的地点未列出资格限制。节假日请先致电。',
-      tip_shelter: 'Dolores Shelter 是唯一可现场排队的成人收容所。其他成人收容所需加入市政府候补名单：628-652-8000，周一至周五 9:00–17:00。',
+      tip_shelter: '平时，Dolores Shelter 是唯一可现场排队的成人收容所。其他成人收容所需加入市政府候补名单：628-652-8000，周一至周五 9:00–17:00。',
       tip_hygiene: '时间可能变化，名额也可能用完。路程较远时请先致电。',
       tip_restroom: '市政 Pit Stop 有自来水、肥皂、擦手纸和工作人员。时间由 SF Public Works 公布。',
       tip_health: '医疗紧急情况请拨打 911。轻症或小伤可直接去 Maria X Martinez。',
@@ -165,6 +167,7 @@
       n_lineWoman: '家庭暴力幸存者 24 小时支持热线。',
       n_lineTrafficking: '为人口贩运受害者提供帮助。',
       goTitle: '你想怎么去？', goInApp: '用本站地图步行导航', goInAppHint: '免费、简单，仅限步行', goGoogle: '打开 Google 地图', goGoogleHint: '逐步导航，需安装应用效果最好', goTransit: '在 Google 地图查看公交/Muni 路线', cancel: '取消',
+      b_weather: '天气收容·可直接去', closedSpan: '{span}关闭', closedWord: '关闭', closedToday: '今天关闭', closedThrough: '关闭至', holiday: '今天是节假日，时间可能不同，请先致电。', officialNotice: '官方通知（英文）', unconfirmed: '官网内容有变动，部分信息暂时无法核实，出发前请先致电。', officialList: '查看官方列表', weatherOpen: '因天气原因，临时收容点已开放，可直接前往', tip_weather: '因天气原因，市政府加开了收容点，排在最前面：可直接前往，不用排候补。',
       goPrivacy: '站内步行导航会把你的位置和目的地发送给免费的 OpenStreetMap 路线服务，本站不保存。Google 地图有自己的隐私政策。',
       navLocating: '正在获取位置…', navRouting: '正在规划步行路线…', navNoGps: '无法获取位置。请在地图上点选你现在的位置，或使用 Google 地图。', navTapStart: '请在地图上点选你现在的位置。', navFailed: '免费路线服务暂时没有响应。', navOffRoute: '你已偏离路线，正在重新规划…', navLong: '这段路走路较远。Google 地图可以查看公交和 Muni。', navArrived: '你已到达', end: '结束', steps: '步骤', remaining: '剩余', minutes: '分钟', walk: '步行', retry: '重试', recenter: '回到我的位置', navOffline: '没有网络，下面的步骤仍可查看。', stepsTitle: '步行步骤',
       d_north: '北', d_northeast: '东北', d_east: '东', d_southeast: '东南', d_south: '南', d_southwest: '西南', d_west: '西', d_northwest: '西北',
@@ -179,7 +182,7 @@
   };
   const DAYS = { en: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'], es: ['dom', 'lun', 'mar', 'mié', 'jue', 'vie', 'sáb'], zh: ['周日', '周一', '周二', '周三', '周四', '周五', '周六'] };
   const DAY_CODES = ['SUN', 'MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT'];
-  const TIER = { emergency: 0, allwelcome: 0, walkup: 0, public: 0, dropin: 0, line24: 0, seasonal: 1, line: 1, enrolling: 1, pantryOpen: 1, intake: 1, signup: 1, women: 1, accessAdult: 1, accessVeteran: 1, accessFamily: 1, accessYouth: 1, accessSurvivor: 1, waitlist: 2, call: 2, appointment: 2, limited: 3, pantryWait: 3, referral: 4 };
+  const TIER = { weather: -1, emergency: 0, allwelcome: 0, walkup: 0, public: 0, dropin: 0, line24: 0, seasonal: 1, line: 1, enrolling: 1, pantryOpen: 1, intake: 1, signup: 1, women: 1, accessAdult: 1, accessVeteran: 1, accessFamily: 1, accessYouth: 1, accessSurvivor: 1, waitlist: 2, call: 2, appointment: 2, limited: 3, pantryWait: 3, referral: 4 };
   const iconPaths = {
     pin: '<path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/>',
     phone: '<path d="M5 3H3a1 1 0 0 0-1 1c0 10 8 18 18 18a1 1 0 0 0 1-1v-3l-5-2-2 2a15 15 0 0 1-8-8l2-2-2-5Z"/>',
@@ -232,6 +235,9 @@
   function openState(r, now) {
     if (!now) return null;
     if (r.active && (now.date < r.active[0] || now.date > r.active[1])) return null;
+    if (closedOn(r, now.date)) return { s: 'closed' };
+    if (r.dated) return datedState(r, now);
+    if (isHoliday(now.date) && holidayMatters(r)) return null;
     const wins = windowsFor(r, now);
     if (!wins || !wins.length || wins.some(w => w[4] === 'alt')) return null;
     let later = null;
@@ -246,6 +252,29 @@
     }
     return later === null ? { s: 'closed' } : { s: 'later', at: later };
   }
+  /* The official closing period that covers this date, if any. */
+  function closedOn(r, date) { return ((r.notice && r.notice.closed) || []).filter(s => date >= s[0] && date <= s[1])[0] || null; }
+  /* Places whose hours are published day by day, such as weather shelters. */
+  function datedState(r, now) {
+    const last = r.dated[addDays(now.date, -1)], day = r.dated[now.date];
+    if (last && last.length && toMin(last[1]) <= toMin(last[0]) && now.min < toMin(last[1])) return { s: 'open', until: toMin(last[1]) };
+    if (!day) return null;
+    if (!day.length) return { s: 'closed' };
+    const o = toMin(day[0]), c = toMin(day[1]);
+    if (o === 0 && c === 1440) return { s: 'open', all: true };
+    if (now.min < o) return { s: 'later', at: o };
+    return c <= o || now.min < c ? { s: 'open', until: c } : { s: 'closed' };
+  }
+  /* San Francisco city holidays, including the observed day when one falls on a weekend. */
+  function isHoliday(date) {
+    const FIXED = ['01-01', '06-19', '07-04', '11-11', '12-25'], d = weekdayOf(date), m = Number(date.slice(5, 7)), day = Number(date.slice(8)), nth = Math.ceil(day / 7);
+    if (FIXED.indexOf(date.slice(5)) >= 0) return true;
+    if (d === 1 && (((m === 1 || m === 2) && nth === 3) || (m === 5 && day > 24) || (m === 9 && nth === 1) || (m === 10 && nth === 2))) return true;
+    if (m === 11 && ((d === 4 && nth === 4) || (d === 5 && day > 22 && day < 30))) return true;
+    return (d === 1 && FIXED.indexOf(addDays(date, -1).slice(5)) >= 0) || (d === 5 && FIXED.indexOf(addDays(date, 1).slice(5)) >= 0);
+  }
+  /* Pantries publish their own dates, and places that never close are not affected. */
+  function holidayMatters(r) { return !r.pantry && !r.dated && !!(r.hours && r.hours.length) && !(r.hours.length === 1 && r.hours[0][1] === '00:00' && r.hours[0][2] === '24:00'); }
   function windowsFor(r, now) {
     if (!r.pantry) return r.hours || null;
     const d = DAY_CODES.indexOf(r.day);
@@ -256,6 +285,7 @@
   function validTime(r) { return !!r.start && !!r.end && toMin(r.start) >= 300; }
   function minText(min, lang) {
     const m = min % 1440, h = Math.floor(m / 60), mm = m % 60;
+    if (min === 1440) return { en: 'midnight', es: 'medianoche', zh: '24:00' }[lang];
     if (lang === 'zh') return h + ':' + String(mm).padStart(2, '0');
     const h12 = h % 12 || 12;
     return h12 + (mm ? ':' + String(mm).padStart(2, '0') : '') + ' ' + (h < 12 ? 'am' : 'pm');
@@ -263,7 +293,7 @@
   function rangeText(o, c, lang) {
     const a = toMin(o), b = toMin(c);
     if (a === 0 && b === 1440) return labels[lang].open24;
-    if (lang !== 'zh' && (a < 720) === (b % 1440 < 720) && b % 1440 > a) return minText(a, lang).replace(/ (am|pm)$/, '') + '–' + minText(b, lang);
+    if (lang !== 'zh' && b < 1440 && (a < 720) === (b < 720) && b > a) return minText(a, lang).replace(/ (am|pm)$/, '') + '–' + minText(b, lang);
     return minText(a, lang) + '–' + minText(b, lang);
   }
   function daysText(days, lang) {
@@ -275,8 +305,28 @@
     if (days === '06') return names[6] + (lang === 'zh' ? '、' : '–') + names[0];
     return order.map(d => names[d]).join(lang === 'zh' ? '、' : ', ');
   }
-  function hoursText(r, lang) {
+  function monthDay(date, lang) { return new Date(date + 'T12:00:00Z').toLocaleDateString({ en: 'en-US', es: 'es-US', zh: 'zh-CN' }[lang], { month: 'short', day: 'numeric', timeZone: 'UTC' }); }
+  function spanLabel(s, lang) { return monthDay(s[0], lang) + (s[1] === s[0] ? '' : '–' + monthDay(s[1], lang)); }
+  function datedText(r, lang, now) {
+    const t = labels[lang] || labels.en, groups = [];
+    Object.keys(r.dated).sort().filter(d => !now || d >= now.date).forEach(d => {
+      const v = r.dated[d], text = v.length ? rangeText(v[0], v[1], lang) : t.closedWord, g = groups[groups.length - 1];
+      if (g && g.text === text && addDays(g.span[1], 1) === d) g.span[1] = d; else groups.push({ span: [d, d], text });
+    });
+    return groups.map(g => spanLabel(g.span, lang) + (lang === 'zh' ? '：' : ': ') + g.text).join('; ');
+  }
+  /* What an official notice means for the visitor; empty when the status line already says it. */
+  function noticeText(r, lang, now) {
+    const t = labels[lang] || labels.en, n = r.notice;
+    if (!n || (now && now.date > n.until)) return '';
+    if (!n.closed) return t.officialNotice + ': ' + n.text;
+    const left = n.closed.filter(s => !now || s[1] >= now.date);
+    if (!left.length || (now && left.length === 1 && left[0][0] <= now.date)) return '';
+    return t.closedSpan.replace('{span}', left.map(s => spanLabel(s, lang)).join(lang === 'zh' ? '、' : ', '));
+  }
+  function hoursText(r, lang, now) {
     const t = labels[lang] || labels.en;
+    if (r.dated) return datedText(r, lang, now);
     if (r.pantry) {
       if (r.day === 'MUL') return t.multipleDays;
       if (!r.day) return validTime(r) ? rangeText(r.start, r.end, lang) : t.hoursVary;
@@ -298,6 +348,9 @@
   function statusLine(r, lang, now) {
     const t = labels[lang] || labels.en;
     if (r.active && now && now.date < r.active[0]) return { cls: 'later', text: t.startsOn + ' ' + shortDate(r.active[0], lang) };
+    const shut = now && closedOn(r, now.date);
+    if (shut) return { cls: 'closed', text: shut[0] === shut[1] ? t.closedToday : t.closedThrough + ' ' + shortDate(shut[1], lang) };
+    if (now && isHoliday(now.date) && holidayMatters(r)) return { cls: 'later', text: t.holiday };
     const st = openState(r, now);
     let out = null;
     if (st) {
@@ -312,7 +365,7 @@
     }
     return out;
   }
-  function placeNote(r, lang) { return r.noteKey ? (labels[lang] || labels.en)['n_' + r.noteKey] : ((r[lang] || r.en || {}).note || ''); }
+  function placeNote(r, lang) { return [(r[lang] || r.en || {}).note, r.noteKey && (labels[lang] || labels.en)['n_' + r.noteKey]].filter(Boolean).join(lang === 'zh' ? '' : ' '); }
   function badgeOf(r) { return r.access; }
   function isTaking(r) { return r.access === 'enrolling' || r.access === 'emergency' || r.access === 'pantryOpen'; }
   function searchText(r) {
@@ -326,8 +379,8 @@
       && (!chips.enrolling || isTaking(r))
       && (!chips.anyzip || r.whole === true)
       && (!chips.emergency || r.kind === 'efb'));
-    const here = o.here;
-    return list.map((r, i) => ({ r, i, d: here && hasPoint(r) ? distance(here, r) : Infinity, t: TIER[r.access] == null ? 2 : TIER[r.access] }))
+    const here = o.here; // Places closed today by official notice go to the end.
+    return list.map((r, i) => ({ r, i, d: here && hasPoint(r) ? distance(here, r) : Infinity, t: (TIER[r.access] == null ? 2 : TIER[r.access]) + (now && closedOn(r, now.date) ? 9 : 0) }))
       .sort((a, b) => a.t - b.t || a.d - b.d || a.r.name.localeCompare(b.r.name))
       .map(x => x.r);
   }
@@ -351,7 +404,7 @@
     return '<a class="button button-call" href="' + telHref(r.phone, r.ext) + '" aria-label="' + escape(t.call + ' ' + formatPhone(r.phone) + (r.ext ? ' ext ' + r.ext : '')) + '">' + icon('phone') + '<span>' + escape(formatPhone(r.phone)) + (r.ext ? ' ×' + escape(r.ext) : '') + '</span></a>';
   }
   function card(r, lang, ctx) {
-    const c = ctx || {}, t = labels[lang] || labels.en, now = c.now, status = statusLine(r, lang, now), note = placeNote(r, lang), hours = hoursText(r, lang);
+    const c = ctx || {}, t = labels[lang] || labels.en, now = c.now, status = statusLine(r, lang, now), note = placeNote(r, lang), hours = hoursText(r, lang, now), notice = noticeText(r, lang, now);
     const dist = c.here && hasPoint(r) ? '<span class="distance">' + escape(miles(distance(c.here, r), lang)) + '</span>' : '';
     const canGo = hasPoint(r) && !r.confidential;
     const phone = r.phone === null || r.phone === undefined ? '<a class="button button-call" href="tel:211" aria-label="' + escape(t.noPhone) + '">' + icon('phone') + '<span>211</span></a>' : phoneBlock(r, t);
@@ -367,18 +420,21 @@
     }
     if (r.pantry && r.info && (r.info[lang] || r.info.en)) facts.push('<p class="fact">' + escape(r.info[lang] || r.info.en) + '</p>');
     if (r.phoneKey || r.pantry) facts.push('<p class="fact">' + escape(t['p_' + (r.phoneKey || (r.phoneIsHotline ? 'hotline' : 'main'))] + ': ' + formatPhone(r.phone)) + '</p>');
-    if (r.url) facts.push('<a href="' + escape(r.url) + '" target="_blank" rel="noopener noreferrer">' + escape(t.waitlistJoin) + '</a>');
+    if (r.notice && (!now || now.date <= r.notice.until)) facts.push('<p class="fact" lang="en">' + escape(t.officialNotice + ': ' + r.notice.text) + '</p>');
+    const link = r.url ? '<a href="' + escape(r.url) + '" target="_blank" rel="noopener noreferrer"' + (r.urlKey ? ' class="button button-primary"' : '') + '>' + escape(t[r.urlKey || 'waitlistJoin']) + '</a>' : '';
+    if (link && !r.urlKey) facts.push(link);
     if (extras) facts.push('<p class="fact">' + escape(t.moreNumbers) + ':</p>' + extras);
     if (r.sms) facts.push('<a href="sms:' + escape(r.sms) + '">' + escape(t.text + ' ' + formatPhone(r.sms)) + '</a>');
     const src = (r.sources || []).map(s => '<a href="' + escape(s.url) + '" target="_blank" rel="noopener noreferrer">' + escape(s.name) + '</a>').join('');
-    const checked = r.checked || c.checked;
+    const checked = r.checked || (r.pantry && c.foodDate) || c.checked;
     return '<li class="resource" id="r-' + escape(r.id) + '" data-id="' + escape(r.id) + '">' +
       '<div class="resource-top"><span class="badge badge-' + escape(badgeOf(r)) + '">' + escape(t['b_' + badgeOf(r)] || '') + '</span>' + (r.city ? '<span class="area">' + escape(t.cityListed) + '</span>' : r.area ? '<span class="area">' + escape(r.area) + '</span>' : r.zip ? '<span class="area">' + escape(r.zip) + '</span>' : '') + dist + '</div>' +
       '<h3>' + escape(r.name) + '</h3><p class="address">' + escape(addressLine(r, lang)) + '</p>' +
       (status ? '<p class="status status-' + status.cls + '">' + escape(status.text) + '</p>' : (!hours && r.type !== 'phone' && r.type !== 'restroom' ? '<p class="status status-closed">' + escape(t.hoursVary) + '</p>' : '')) +
       (hours && !r.pantry ? '<p class="hours">' + escape(hours) + '</p>' : '') +
+      (notice ? '<p class="warn">' + escape(notice) + '</p>' : '') + (r.unconfirmed ? '<p class="warn">' + escape(t.unconfirmed) + '</p>' : '') +
       (note ? '<p class="note">' + escape(note) + '</p>' : '') +
-      '<div class="actions' + (canGo ? '' : ' actions-phone') + '">' + (canGo ? '<button type="button" class="button button-primary" data-go="' + escape(r.id) + '">' + icon('walk') + '<span>' + escape(t.go) + '</span></button>' : '') + phone + (canGo ? '<button type="button" class="button button-secondary" data-map="' + escape(r.id) + '" aria-label="' + escape(t.onMap + ' · ' + r.name) + '">' + icon('map') + '<span>' + escape(t.onMap) + '</span></button>' : '') + '</div>' +
+      '<div class="actions' + (canGo ? '' : ' actions-phone') + '">' + (canGo ? '<button type="button" class="button button-primary" data-go="' + escape(r.id) + '">' + icon('walk') + '<span>' + escape(t.go) + '</span></button>' : r.urlKey ? link : '') + phone + (canGo ? '<button type="button" class="button button-secondary" data-map="' + escape(r.id) + '" aria-label="' + escape(t.onMap + ' · ' + r.name) + '">' + icon('map') + '<span>' + escape(t.onMap) + '</span></button>' : '') + '</div>' +
       '<details><summary>' + escape(t.details) + '</summary><div class="more">' + facts.join('') + (src ? '<p class="fact">' + escape(t.sources) + (checked ? ' (' + escape(t.checked + ' ' + dateLabel(checked, lang)) + ')' : '') + ':</p>' + src : '') + '</div></details></li>';
   }
   function validEnroll(v) { return /^\d{2}:\d{2}$/.test(v) && toMin(v) >= 300; }
@@ -450,8 +506,8 @@
     const t = labels[lang], now = null;
     const groups = CATEGORIES.map(cat => {
       const rows = places.filter(r => r.type === cat).sort((a, b) => a.name.localeCompare(b.name)).map(r => {
-        const hours = hoursText(r, lang), note = placeNote(r, lang), phone = r.phone === null || r.phone === undefined ? null : r.phone;
-        return '<li><b>' + escape(r.name) + '</b><br>' + escape(addressLine(r, lang)) + (hours ? '<br>' + escape(hours) : '') + (note ? '<br>' + escape(note) : '') + '<br>' + (phone ? '<a href="' + telHref(phone, r.ext) + '">' + escape(formatPhone(phone)) + (r.ext ? ' ext ' + escape(r.ext) : '') + '</a>' : '<a href="tel:211">211</a>') + (hasPoint(r) && !r.confidential ? ' · <a href="' + escape(directions(r)) + '">' + escape(t.goGoogle) + '</a>' : '') + (r.active ? ' · ' + escape(t.b_seasonal) : '') + '</li>';
+        const hours = hoursText(r, lang, { date: checked }), note = placeNote(r, lang), phone = r.phone === null || r.phone === undefined ? null : r.phone, warn = [noticeText(r, lang), r.unconfirmed ? t.unconfirmed : ''].filter(Boolean).join(' ');
+        return '<li><b>' + escape(r.name) + '</b><br>' + escape(addressLine(r, lang)) + (warn ? '<br><strong>' + escape(warn) + '</strong>' : '') + (hours ? '<br>' + escape(hours) : '') + (note ? '<br>' + escape(note) : '') + '<br>' + (phone ? '<a href="' + telHref(phone, r.ext) + '">' + escape(formatPhone(phone)) + (r.ext ? ' ext ' + escape(r.ext) : '') + '</a>' : '<a href="tel:211">211</a>') + (hasPoint(r) && !r.confidential ? ' · <a href="' + escape(directions(r)) + '">' + escape(t.goGoogle) + '</a>' : '') + (r.urlKey ? ' · <a href="' + escape(r.url) + '">' + escape(t[r.urlKey]) + '</a>' : '') + (r.active ? ' · ' + escape(t['b_' + r.access]) : '') + '</li>';
       }).join('');
       return '<h2 id="' + cat + '">' + escape(t[cat]) + '</h2><ul>' + rows + '</ul>';
     }).join('');
@@ -459,5 +515,5 @@
       '<h1>SF Neighbor</h1><p>' + escape(t.intro) + '</p><p>' + escape(t.checkedLine) + ' ' + escape(dateLabel(checked, lang)) + '. ' + escape(t.footerNote) + '</p><p><a href="./">' + escape(t.back) + '</a> · <a href="plain.html">English</a> · <a href="plain-es.html">Español</a> · <a href="plain-zh.html">中文</a></p><p><a href="tel:911">' + escape(t.emergency) + '</a> · <a href="tel:988">' + escape(t.crisis) + '</a></p>' +
       '<p>' + CATEGORIES.map(c => '<a href="#' + c + '">' + escape(t[c]) + '</a>').join(' · ') + '</p>' + groups + '</html>';
   }
-  return { CATEGORIES, FOOD_HOTLINE, labels, icon, escape, distance, hasPoint, filter, directions, destination, formatPhone, telHref, digits, dateLabel, shortDate, sfNow, openState, statusLine, hoursText, isActive, placeNote, addressLine, card, miles, minText, pantryFromRaw, pantriesFromExport, nextPantryDate, buildSteps, stepText, decodePolyline6, plainPage, addDays };
+  return { CATEGORIES, FOOD_HOTLINE, labels, icon, escape, distance, hasPoint, filter, directions, destination, formatPhone, telHref, digits, dateLabel, shortDate, sfNow, openState, statusLine, hoursText, noticeText, closedOn, isHoliday, isActive, placeNote, addressLine, card, miles, minText, pantryFromRaw, pantriesFromExport, nextPantryDate, buildSteps, stepText, decodePolyline6, plainPage, addDays };
 });

@@ -1,0 +1,72 @@
+# Checks every official source once a day and updates the website by itself.
+# This is a copy of automation/auto-update.yml in the project; edit it there and run tools/sync-repo.cjs.
+name: Auto update
+
+on:
+  schedule:
+    # 13:23 UTC = 5:23 am in San Francisco (6:23 am in summer), before breakfast service starts.
+    - cron: '23 13 * * *'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Publish even if unusually many things changed at once'
+        type: boolean
+        default: false
+  push:
+    # Runs once right after a person changes the tool or the data. Its own updates do not start it again.
+    branches: [main]
+    paths: ['.github/workflows/auto-update.yml', '121121/tools/**', '121121/data/**']
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: auto-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      FORCE: ${{ inputs.force && '--force' || '' }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Check official sources and rebuild the site
+        id: check
+        run: node 121121/tools/auto-update.cjs --repo . $FORCE
+
+      - name: Test the new version
+        if: steps.check.outputs.publish == 'true'
+        run: |
+          node --test 121121/tests/data.test.cjs 121121/tests/core.test.cjs 121121/tests/auto-update.test.cjs
+          node 121121/tests/smoke.cjs
+
+      - name: Save to GitHub
+        id: save
+        if: steps.check.outputs.publish == 'true'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add --all
+          git commit --quiet --file "$RUNNER_TEMP/sf-neighbor-commit.txt"
+          if git push origin HEAD:main; then
+            echo 'pushed=true' >> "$GITHUB_OUTPUT"
+          else
+            # Someone pushed in the meantime: their push starts a new run, which does this work again.
+            git fetch --quiet origin main
+            test "$(git rev-parse origin/main)" != "$GITHUB_SHA"
+            echo '::notice::main moved on during this run; the next run takes over.'
+          fi
+
+      - name: Confirm the website shows the new version
+        if: steps.save.outputs.pushed == 'true'
+        run: node 121121/tools/confirm-live.cjs
+
+      - name: Ask a person about anything unclear
+        if: always() && steps.check.outcome == 'success'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node 121121/tools/report-issue.cjs

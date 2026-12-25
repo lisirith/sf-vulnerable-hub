@@ -8,4 +8,8 @@ Keep system fonts and no images. One column on phones; list and map side by side
 
 The map library, tiles and routing load only when asked for. Use canvas markers, no zoom animation, and no tile caching. Stop GPS when the page is hidden.
 
-Dates show when a source was reviewed. Never label a shelter as having beds without an authoritative live feed. Never publish a confidential shelter address or pin. Preserve names and street addresses in English in translated views so people can match street signs.
+Dates show when a source was last confirmed. Never label a shelter as having beds without an authoritative live feed. Never publish a confidential shelter address or pin. Preserve names and street addresses in English in translated views so people can match street signs.
+
+Amber notices say what a visitor should do: a closing with its dates, a holiday, or details we could not confirm. A place closed today moves to the end of its list. Extra bad-weather shelter comes first while it is open (blue), because it needs no waitlist. On city holidays never claim that a place with ordinary hours is open.
+
+The daily check may publish only facts it read on the official page and could validate. When in doubt it keeps the published value, warns the visitor to call, and asks a person.

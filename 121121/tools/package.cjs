@@ -4,7 +4,7 @@ require('./build.cjs');
 const root=path.resolve(__dirname,'..'),dist=path.join(root,'dist');
 const data=JSON.parse(fs.readFileSync(path.join(root,'data/resources.json'),'utf8'));
 if(!data.contactEmail)console.warn('NOTE: contactEmail is empty in data/resources.json, so in-site walking directions are off. Google Maps directions still work.');
-const files=['index.html','plain.html','plain-es.html','plain-zh.html','css/site.css','js/core.js','js/app.js','js/nav.js','sw.js','assets/favicon.svg','vendor/leaflet/leaflet.js','vendor/leaflet/leaflet.css','vendor/leaflet/LICENSE'];
+const files=['index.html','sitemap.xml','robots.txt','plain.html','plain-es.html','plain-zh.html','css/site.css','js/core.js','js/app.js','js/nav.js','sw.js','assets/favicon.svg','vendor/leaflet/leaflet.js','vendor/leaflet/leaflet.css','vendor/leaflet/LICENSE'];
 // dist/ doubles as the GitHub Pages repository, so its Git data must survive every rebuild.
 fs.mkdirSync(dist,{recursive:true});
 for(const name of fs.readdirSync(dist))if(!name.startsWith('.git'))fs.rmSync(path.join(dist,name),{recursive:true,force:true});

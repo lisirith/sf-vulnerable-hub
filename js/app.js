@@ -6,7 +6,8 @@
   try { data = JSON.parse(document.getElementById('resource-data').textContent); } catch (_) { return; }
   const $ = id => document.getElementById(id);
   const PAGE = 25;
-  const FOOD_URLS = ['https://foodlocator.sfmfoodbank.org/data/sites.sample.json', 'https://foodlocator.sfmfoodbank.org/data/sites.json'];
+  /* The daily check records where the Food Bank currently publishes its list. */
+  const FOOD_URLS = [data.foodbank.source, 'https://foodlocator.sfmfoodbank.org/data/sites.sample.json', 'https://foodlocator.sfmfoodbank.org/data/sites.json'].filter((u, i, a) => u && a.indexOf(u) === i);
   const saveData = !!(navigator.connection && navigator.connection.saveData);
   const wide = window.matchMedia('(min-width:900px)');
   const CHIPS = { foodbank: ['emergency', 'enrolling', 'anyzip'], meals: ['open'], shelter: [], hygiene: ['open'], restroom: ['open'], health: ['open'], access: ['open'], phone: [] };
@@ -21,6 +22,8 @@
   function all() { return data.resources.concat(pantries); }
   function now() { return C.sfNow(); }
   function find(id) { return all().filter(r => r.id === id)[0] || null; }
+  /* True while the city's bad-weather shelters are open, not merely announced. */
+  function weatherOn() { const n = now(); return !!n && data.resources.some(r => r.access === 'weather' && n.date >= r.active[0] && n.date <= r.active[1]); }
 
   /* Routing: the browser Back button closes the map, the sheet and navigation. */
   function parseHash() {
@@ -68,7 +71,7 @@
   /* List -------------------------------------------------------------- */
   function renderCategory() {
     $('cat-title').textContent = t(cat);
-    $('tip').textContent = t('tip_' + cat);
+    $('tip').textContent = (cat === 'shelter' && weatherOn() ? t('tip_weather') + ' ' : '') + t('tip_' + cat);
     const links = $('tip-links');
     links.hidden = cat !== 'shelter';
     links.innerHTML = cat === 'shelter'
@@ -89,7 +92,7 @@
     if (!cat) return;
     const n = now();
     visible = C.filter(all(), { category: cat, query, chips, here }, n);
-    const ctx = { now: n, here, checked: data.checked };
+    const ctx = { now: n, here, checked: data.checked, foodDate: foodGenerated.slice(0, 10) };
     $('list').innerHTML = visible.slice(0, limit).map(r => C.card(r, lang, ctx)).join('');
     $('list').hidden = !visible.length;
     $('empty').hidden = !!visible.length;
@@ -99,7 +102,7 @@
     if (window.SFMap && window.SFMap.isReady()) window.SFMap.setPlaces(visible.filter(C.hasPoint));
   }
   function showMore() {
-    const n = now(), ctx = { now: n, here, checked: data.checked }, from = limit;
+    const n = now(), ctx = { now: n, here, checked: data.checked, foodDate: foodGenerated.slice(0, 10) }, from = limit;
     limit += PAGE;
     $('list').insertAdjacentHTML('beforeend', visible.slice(from, limit).map(r => C.card(r, lang, ctx)).join(''));
     $('more').hidden = visible.length <= limit;
@@ -114,6 +117,7 @@
     $('checked-date').textContent = C.dateLabel(data.checked, lang);
     $('text-version').href = lang === 'en' ? 'plain.html' : 'plain-' + lang + '.html';
     if (locationKey) $('location-status').textContent = t(locationKey);
+    $('weather-banner').hidden = !weatherOn();
     if (cat) { renderCategory(); renderList(); }
     if (navRoute) renderSteps();
   }
@@ -330,7 +334,7 @@
   $('save-list').addEventListener('click', () => {
     try {
       const lines = ['SF Neighbor — ' + t(cat), t('checkedLine') + ': ' + data.checked, ''];
-      visible.forEach(r => { const phone = r.phone || '211'; lines.push(r.name, C.addressLine(r, lang), C.hoursText(r, lang), C.placeNote(r, lang), C.formatPhone(phone) + (r.ext ? ' ext ' + r.ext : ''), C.hasPoint(r) && !r.confidential ? C.directions(r) : '', ''); });
+      visible.forEach(r => { const phone = r.phone || '211'; lines.push(r.name, C.addressLine(r, lang), C.noticeText(r, lang, now()), C.hoursText(r, lang, now()), C.placeNote(r, lang), C.formatPhone(phone) + (r.ext ? ' ext ' + r.ext : ''), C.hasPoint(r) && !r.confidential ? C.directions(r) : '', ''); });
       lines.push(t('emergency'), t('crisis'));
       const url = URL.createObjectURL(new Blob(['﻿' + lines.filter((l, i, a) => l !== '' || a[i - 1] !== '').join('\r\n')], { type: 'text/plain;charset=utf-8' }));
       const a = document.createElement('a'); a.href = url; a.download = 'sf-neighbor-' + cat + '-' + lang + '.txt'; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 1000);
