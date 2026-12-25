@@ -2,11 +2,115 @@
  "today": "2026-12-24",
  "publish": true,
  "total": 95,
- "confirmed": 95,
+ "confirmed": 56,
  "changes": [],
  "held": [],
  "review": [],
  "unread": [
+  {
+   "url": "https://www.sf.gov/interfaith-winter-shelter",
+   "why": "网站要求人工验证（HTTP 202）"
+  },
+  {
+   "url": "https://www.sf.gov/departments--homelessness-and-supportive-housing",
+   "why": "网站要求人工验证（HTTP 202）"
+  },
+  {
+   "url": "https://www.sf.gov/join-adult-shelter-waitlist-san-francisco",
+   "why": "网站要求人工验证（HTTP 202）"
+  },
+  {
+   "url": "https://www.sf.gov/information--temporary-shelter-families-and-pregnant-people",
+   "why": "网站要求人工验证（HTTP 202）"
+  },
+  {
+   "url": "https://www.sf.gov/information/shelter-women-and-children-experiencing-domestic-violence",
+   "why": "网站要求人工验证（HTTP 202）"
+  },
+  {
+   "url": "https://www.sf.gov/resource/2024/local-drop-centers-people-experiencing-homelessness-san-francisco",
+   "why": "网站要求人工验证（HTTP 202）"
+  },
+  {
+   "url": "https://www.sf.gov/location/maria-x-martinez-health-resource-center",
+   "why": "网站要求人工验证（HTTP 202）"
+  },
+  {
+   "url": "https://www.sf.gov/location/tom-waddell-urban-health-clinic",
+   "why": "网站要求人工验证（HTTP 202）"
+  },
+  {
+   "url": "https://www.sf.gov/location/episcopal-community-services-ecs",
+   "why": "网站要求人工验证（HTTP 202）"
+  },
+  {
+   "url": "https://www.sf.gov/location/dolores-street-community-services",
+   "why": "网站要求人工验证（HTTP 202）"
+  },
+  {
+   "url": "https://www.sf.gov/location/swords-plowshares-swords",
+   "why": "网站要求人工验证（HTTP 202）"
+  },
+  {
+   "url": "https://www.sf.gov/location/central-city-access-point",
+   "why": "网站要求人工验证（HTTP 202）"
+  },
+  {
+   "url": "https://www.sf.gov/location/bayview-access-point",
+   "why": "网站要求人工验证（HTTP 202）"
+  },
+  {
+   "url": "https://www.sf.gov/location/mission-access-point",
+   "why": "网站要求人工验证（HTTP 202）"
+  },
+  {
+   "url": "https://www.sf.gov/location/larkin-street-youth-services",
+   "why": "网站要求人工验证（HTTP 202）"
+  },
+  {
+   "url": "https://www.sf.gov/location/lyric-center-lgbtqq-youth",
+   "why": "网站要求人工验证（HTTP 202）"
+  },
+  {
+   "url": "https://www.sf.gov/location/sf-lgbt-center",
+   "why": "网站要求人工验证（HTTP 202）"
+  },
+  {
+   "url": "https://www.sf.gov/location/3rd-street-youth-center-and-clinic",
+   "why": "网站要求人工验证（HTTP 202）"
+  },
+  {
+   "url": "https://www.sf.gov/location/safehouse-access-point",
+   "why": "网站要求人工验证（HTTP 202）"
+  },
+  {
+   "url": "https://www.sf.gov/location/st-vincent-de-paul-riley-center-access-point",
+   "why": "网站要求人工验证（HTTP 202）"
+  },
+  {
+   "url": "https://www.sf.gov/information/asian-womens-shelter-access-point",
+   "why": "网站要求人工验证（HTTP 202）"
+  },
+  {
+   "url": "https://www.sf.gov/make-right-call-right-help",
+   "why": "网站要求人工验证（HTTP 202）"
+  },
+  {
+   "url": "https://www.sf.gov/san-francisco-street-team",
+   "why": "网站要求人工验证（HTTP 202）"
+  },
+  {
+   "url": "https://www.sf.gov/resource/2024/get-person-homelessness-help-san-francisco",
+   "why": "网站要求人工验证（HTTP 202）"
+  },
+  {
+   "url": "https://sf.gov/location/behavioral-health-access-center-bhac",
+   "why": "网站要求人工验证（HTTP 202）"
+  },
+  {
+   "url": "https://www.sf.gov/information/drop-centers-people-experiencing-homelessness",
+   "why": "网站要求人工验证（HTTP 202）"
+  },
   {
    "url": "https://svdp-sf.org/contact-us/",
    "why": "HTTP 403"
