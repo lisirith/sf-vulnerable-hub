@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24",
+ "checked": "2026-12-26",
  "timezone": "America/Los_Angeles",
  "contactEmail": "lisirith1@gmail.com",
  "resources": [
@@ -52,7 +52,7 @@
    "lat": 37.785291,
    "lng": -122.411697,
    "area": "Tenderloin",
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "st-anthony",
@@ -104,7 +104,7 @@
    "lat": 37.781787,
    "lng": -122.412543,
    "area": "Tenderloin",
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "mother-brown",
@@ -151,7 +151,7 @@
    "lat": 37.726728,
    "lng": -122.388658,
    "area": "Bayview Hunters Point",
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "martin-meals",
@@ -196,7 +196,7 @@
      ]
     ]
    },
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "ymca-meals",
@@ -231,7 +231,7 @@
    "lat": 37.793189,
    "lng": -122.406886,
    "area": "Chinatown",
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "ymca-senior-meals",
@@ -265,7 +265,7 @@
    "lat": 37.793189,
    "lng": -122.406886,
    "area": "Chinatown",
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "btw-meals",
@@ -299,7 +299,7 @@
    "lat": 37.784336,
    "lng": -122.446059,
    "area": "Presidio Heights",
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "refettorio-meals",
@@ -334,7 +334,7 @@
    "lat": 37.781836,
    "lng": -122.420354,
    "area": "Tenderloin",
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "city-apa-grant",
@@ -369,7 +369,7 @@
    "lat": 37.791767,
    "lng": -122.405632,
    "area": "Financial District/South Beach",
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "city-apa-raymond",
@@ -404,7 +404,7 @@
    "lat": 37.712343,
    "lng": -122.403988,
    "area": "Visitacion Valley",
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "city-apa-sunnydale",
@@ -439,7 +439,7 @@
    "lat": 37.710676,
    "lng": -122.412206,
    "area": "Visitacion Valley",
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "city-bayanihan",
@@ -483,7 +483,7 @@
    "lat": 37.778522,
    "lng": -122.411003,
    "area": "South of Market",
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "city-btw",
@@ -518,7 +518,7 @@
    "lat": 37.784336,
    "lng": -122.446059,
    "area": "Presidio Heights",
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "city-ymca",
@@ -553,7 +553,7 @@
    "lat": 37.793189,
    "lng": -122.406886,
    "area": "Chinatown",
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "city-curry",
@@ -588,7 +588,7 @@
    "lat": 37.782466,
    "lng": -122.417747,
    "area": "Tenderloin",
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "city-district10",
@@ -627,7 +627,7 @@
    "lat": 37.732935,
    "lng": -122.391769,
    "area": "Bayview Hunters Point",
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "city-refettorio",
@@ -662,7 +662,7 @@
    "lat": 37.781836,
    "lng": -122.420354,
    "area": "Tenderloin",
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "city-colibri",
@@ -706,7 +706,7 @@
    "lat": 37.711174,
    "lng": -122.447208,
    "area": "Outer Mission",
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "city-little-market",
@@ -745,7 +745,7 @@
    "lat": 37.75646,
    "lng": -122.41703,
    "area": "Mission",
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "city-selfhelp-excelsior",
@@ -782,7 +782,7 @@
    "lat": 37.71767,
    "lng": -122.4403,
    "area": "Outer Mission",
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "city-selfhelp-sunset",
@@ -819,7 +819,7 @@
    "lat": 37.741738,
    "lng": -122.499867,
    "area": "Sunset/Parkside",
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "city-richmond",
@@ -858,7 +858,7 @@
    "lat": 37.775118,
    "lng": -122.489886,
    "area": "Outer Richmond",
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "dolores",
@@ -898,7 +898,7 @@
    "lat": 37.75646,
    "lng": -122.41703,
    "area": "Mission",
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "winter-1",
@@ -1220,7 +1220,7 @@
    "lat": 37.787763,
    "lng": -122.417695,
    "area": "Nob Hill",
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "family-stayover",
@@ -1323,7 +1323,7 @@
    "zh": {
     "note": "面向 12–17 岁青少年的危机收容所。青少年和家庭可拨打 24 小时热线。"
    },
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "la-casa",
@@ -1428,7 +1428,7 @@
    "lat": 37.782234,
    "lng": -122.413219,
    "area": "Tenderloin",
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "bayview-dropin",
@@ -1467,7 +1467,7 @@
    "lat": 37.726728,
    "lng": -122.388658,
    "area": "Bayview Hunters Point",
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "mnrc",
@@ -1532,7 +1532,7 @@
    "lat": 37.769847,
    "lng": -122.41939,
    "area": "Mission",
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "glide-walkin",
@@ -1571,7 +1571,7 @@
    "lat": 37.785291,
    "lng": -122.411697,
    "area": "Tenderloin",
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "st-anthony-resource",
@@ -1606,7 +1606,7 @@
    "lat": 37.781787,
    "lng": -122.412543,
    "area": "Tenderloin",
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "st-anthony-clothing",
@@ -1641,17 +1641,7 @@
    "lat": 37.781787,
    "lng": -122.412543,
    "area": "Tenderloin",
-   "notice": {
-    "text": "Closed: Friday, December 25th Christmas.",
-    "until": "2026-12-25",
-    "closed": [
-     [
-      "2026-12-25",
-      "2026-12-25"
-     ]
-    ]
-   },
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "st-anthony-tech",
@@ -1691,7 +1681,7 @@
    "lat": 37.782234,
    "lng": -122.413219,
    "area": "Tenderloin",
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "martin-showers",
@@ -1736,7 +1726,7 @@
      ]
     ]
    },
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "pit-market-castro",
@@ -1766,7 +1756,7 @@
    ],
    "lat": 37.762671,
    "lng": -122.435199,
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "pit-grove-larkin",
@@ -1796,7 +1786,7 @@
    ],
    "lat": 37.778685,
    "lng": -122.416621,
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "pit-embarcadero",
@@ -1823,7 +1813,7 @@
    ],
    "lat": 37.794897,
    "lng": -122.394947,
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "pit-hallidie",
@@ -1850,7 +1840,7 @@
    ],
    "lat": 37.78423,
    "lng": -122.408399,
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "pit-un-plaza",
@@ -1877,7 +1867,7 @@
    ],
    "lat": 37.780141,
    "lng": -122.413685,
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "pit-16-mission",
@@ -1907,7 +1897,7 @@
    ],
    "lat": 37.765061,
    "lng": -122.419696,
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "pit-24-mission",
@@ -1937,7 +1927,7 @@
    ],
    "lat": 37.752243,
    "lng": -122.418463,
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "pit-franklin-sq",
@@ -1963,7 +1953,7 @@
    ],
    "lat": 37.765247,
    "lng": -122.408603,
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "pit-14th",
@@ -1989,7 +1979,7 @@
    ],
    "lat": 37.768459,
    "lng": -122.421094,
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "pit-judah",
@@ -2019,7 +2009,7 @@
    ],
    "lat": 37.760302,
    "lng": -122.508895,
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "pit-draves",
@@ -2046,7 +2036,7 @@
    ],
    "lat": 37.776892,
    "lng": -122.405825,
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "pit-turk-hyde",
@@ -2076,7 +2066,7 @@
    ],
    "lat": 37.782593,
    "lng": -122.415716,
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "pit-eddy-larkin",
@@ -2106,7 +2096,7 @@
    ],
    "lat": 37.783315,
    "lng": -122.417548,
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "pit-myrtle-larkin",
@@ -2136,7 +2126,7 @@
    ],
    "lat": 37.785647,
    "lng": -122.418018,
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "pit-eddy-jones",
@@ -2166,7 +2156,7 @@
    ],
    "lat": 37.783943,
    "lng": -122.412615,
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "maria-x",
@@ -2305,7 +2295,7 @@
    "lat": 37.782234,
    "lng": -122.413219,
    "area": "Tenderloin",
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "bhac",
@@ -2373,7 +2363,7 @@
    "lat": 37.777576,
    "lng": -122.412603,
    "area": "South of Market",
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "ap-ecs",
@@ -2836,7 +2826,7 @@
      "url": "https://988lifeline.org/"
     }
    ],
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "line-311",
@@ -2878,7 +2868,7 @@
      "url": "https://www.sfmfoodbank.org/find-food/"
     }
    ],
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "line-shelter",
@@ -2911,7 +2901,7 @@
      "url": "https://foodlocator.sfmfoodbank.org/"
     }
    ],
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "line-hsh",
@@ -2943,7 +2933,7 @@
      "url": "https://www.raphaelhouse.org/help-for-homeless-families-individuals/"
     }
    ],
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "line-trafficking",
@@ -2959,7 +2949,7 @@
      "url": "https://www.sfsafehouse.org/"
     }
    ],
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "id": "weather-next-door",
@@ -3330,7 +3320,7 @@
    "lat": 37.737377,
    "lng": -122.389569,
    "area": "Bayview Hunters Point",
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   }
  ],
  "updated": "2026-12-24"

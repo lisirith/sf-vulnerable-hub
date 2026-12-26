@@ -2,6 +2,10 @@
 
 由每天的自动核查写入，最新的在最上面。每条都附官网来源。
 
+## 2026-12-26
+
+- **St. Anthony’s Free Clothing** · 临时通知：Closed: Friday, December 25th Christmas. → （已撤下）（[官网](https://www.stanthonysf.org/services/clothing/)）
+
 ## 2026-12-24
 
 - **Food Bank 领取点列表** · 列表：导出于 2026-11-06 → 导出于 2026-12-17：新增 2 个（La Tiendita、OMI Senior Center），名额状态变化 9 个，领取日期更新 73 个（[官网](https://foodlocator.sfmfoodbank.org/)）

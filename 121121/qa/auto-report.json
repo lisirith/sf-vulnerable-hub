@@ -1,9 +1,18 @@
 {
- "today": "2026-12-24",
+ "today": "2026-12-26",
  "publish": true,
  "total": 95,
  "confirmed": 56,
- "changes": [],
+ "changes": [
+  {
+   "id": "st-anthony-clothing",
+   "name": "St. Anthony’s Free Clothing",
+   "field": "notice",
+   "from": "Closed: Friday, December 25th Christmas.",
+   "to": "（已撤下）",
+   "url": "https://www.stanthonysf.org/services/clothing/"
+  }
+ ],
  "held": [],
  "review": [],
  "unread": [
