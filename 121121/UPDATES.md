@@ -2,6 +2,11 @@
 
 由每天的自动核查写入，最新的在最上面。每条都附官网来源。
 
+## 2026-12-28
+
+- **Martin de Porres House of Hospitality** · 临时通知：Martin's will be closed December 25 through January 11. → Martin's is closed through January 11.（[官网](https://www.martindeporres.org/)）
+- **Martin de Porres · Showers** · 临时通知：Martin's will be closed December 25 through January 11. → Martin's is closed through January 11.（[官网](https://www.martindeporres.org/)）
+
 ## 2026-12-26
 
 - **St. Anthony’s Free Clothing** · 临时通知：Closed: Friday, December 25th Christmas. → （已撤下）（[官网](https://www.stanthonysf.org/services/clothing/)）

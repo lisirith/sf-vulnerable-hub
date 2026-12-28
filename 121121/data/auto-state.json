@@ -55,5 +55,10 @@
   "ap-riley": "St. Vincent De Paul – Riley Center Access Point"
  },
  "todo": {},
- "published": "2026-12-26"
+ "published": "2026-12-28",
+ "home": {
+  "checked": "2026-12-28",
+  "review": []
+ },
+ "pending": true
 }
