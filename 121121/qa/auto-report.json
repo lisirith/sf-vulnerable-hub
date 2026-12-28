@@ -1,18 +1,9 @@
 {
- "today": "2026-12-26",
+ "today": "2026-12-28",
  "publish": true,
  "total": 95,
- "confirmed": 56,
- "changes": [
-  {
-   "id": "st-anthony-clothing",
-   "name": "St. Anthony’s Free Clothing",
-   "field": "notice",
-   "from": "Closed: Friday, December 25th Christmas.",
-   "to": "（已撤下）",
-   "url": "https://www.stanthonysf.org/services/clothing/"
-  }
- ],
+ "confirmed": 54,
+ "changes": [],
  "held": [],
  "review": [],
  "unread": [
@@ -123,6 +114,14 @@
   {
    "url": "https://svdp-sf.org/contact-us/",
    "why": "HTTP 403"
+  },
+  {
+   "url": "https://felton.org/social-services/adult/mother-browns-kitchen/",
+   "why": "超时"
+  },
+  {
+   "url": "https://felton.org/social-services/adult/bayview-drop-in-center",
+   "why": "超时"
   }
  ]
 }
