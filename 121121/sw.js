@@ -1,5 +1,5 @@
 /* Only caches this site's own files. Map tiles and third-party data are never stored here. */
-const CACHE='sf-neighbor-053d8c60e8c1';
+const CACHE='sf-neighbor-3ac61da75c76';
 const ASSETS=["./","./css/site.css","./js/core.js","./js/app.js","./assets/favicon.svg"];
 const LAZY=["./js/nav.js","./vendor/leaflet/leaflet.js","./vendor/leaflet/leaflet.css"];
 const scoped=p=>new URL(p,self.registration.scope).href;
