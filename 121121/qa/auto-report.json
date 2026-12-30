@@ -1,11 +1,19 @@
 {
- "today": "2026-12-29",
+ "today": "2026-12-30",
  "publish": true,
- "total": 95,
- "confirmed": 56,
+ "total": 91,
+ "confirmed": 54,
  "changes": [],
  "held": [],
- "review": [],
+ "review": [
+  {
+   "id": "weather-notice",
+   "name": "Cold & Wet Weather Activation",
+   "kind": "list",
+   "what": "市政府启动了天气收容，但页面读不成地点列表，网站先放了官方链接",
+   "url": "https://www.sf.gov/departments--homelessness-and-supportive-housing"
+  }
+ ],
  "unread": [
   {
    "url": "https://www.sf.gov/interfaith-winter-shelter",
@@ -114,6 +122,14 @@
   {
    "url": "https://svdp-sf.org/contact-us/",
    "why": "HTTP 403"
+  },
+  {
+   "url": "https://felton.org/social-services/adult/mother-browns-kitchen/",
+   "why": "超时"
+  },
+  {
+   "url": "https://felton.org/social-services/adult/bayview-drop-in-center",
+   "why": "超时"
   }
  ]
 }
