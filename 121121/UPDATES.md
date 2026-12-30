@@ -2,6 +2,15 @@
 
 由每天的自动核查写入，最新的在最上面。每条都附官网来源。
 
+## 2026-12-30
+
+- **City weather shelters** · 新增：（无） → 市政府因低温雨天加开了收容点。请查看官方列表或拨打 311。（[官网](https://www.sf.gov/departments--homelessness-and-supportive-housing)）
+- **Next Door · Weather shelter** · 移除：市政府因低温雨天加开的收容点，开放至 2027 年 1 月 3 日。可直接前往，先到先得，无需排候补。每天两餐。最多带两个包。可带服务性动物。所列为接待时间。 → 天气临时收容已结束，已撤下（[官网](https://www.sf.gov/inclement-weather-protocol-for-dec-20-and-dec-23-2026/)）
+- **Sanctuary · Weather shelter** · 移除：市政府因低温雨天加开的收容点，开放至 2027 年 1 月 3 日。可直接前往，先到先得，无需排候补。每天两餐。最多带两个包。可带服务性动物。所列为接待时间。 → 天气临时收容已结束，已撤下（[官网](https://www.sf.gov/inclement-weather-protocol-for-dec-20-and-dec-23-2026/)）
+- **St. Mary’s Cathedral · Weather shelter** · 移除：市政府因低温雨天加开的收容点，开放至 2027 年 1 月 3 日。可直接前往，先到先得，无需排候补。每天两餐。最多带两个包。可带服务性动物。所列为接待时间。 → 天气临时收容已结束，已撤下（[官网](https://www.sf.gov/inclement-weather-protocol-for-dec-20-and-dec-23-2026/)）
+- **Canon Kip · Weather shelter** · 移除：市政府因低温雨天加开的收容点，开放至 2027 年 1 月 3 日。可直接前往，先到先得，无需排候补。每天两餐。最多带两个包。可带服务性动物。所列为接待时间。 → 天气临时收容已结束，已撤下（[官网](https://www.sf.gov/inclement-weather-protocol-for-dec-20-and-dec-23-2026/)）
+- **Mission Neighborhood Resource Center · Daytime respite** · 移除：市政府因低温雨天加开的收容点，开放至 2027 年 1 月 3 日。可直接前往，先到先得，无需排候补。日间休息中心，提供热午餐。所列为接待时间。 → 天气临时收容已结束，已撤下（[官网](https://www.sf.gov/inclement-weather-protocol-for-dec-20-and-dec-23-2026/)）
+
 ## 2026-12-29
 
 - **Food Bank 领取点列表** · 列表：导出于 2026-12-17 → 导出于 2026-12-29：名额状态变化 3 个，领取日期更新 75 个（[官网](https://foodlocator.sfmfoodbank.org/)）

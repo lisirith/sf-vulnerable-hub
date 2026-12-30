@@ -55,9 +55,18 @@
   "ap-riley": "St. Vincent De Paul – Riley Center Access Point"
  },
  "todo": {},
- "published": "2026-12-29",
+ "published": "2026-12-30",
  "home": {
-  "checked": "2026-12-29",
-  "review": []
- }
+  "checked": "2026-12-30",
+  "review": [
+   {
+    "id": "weather-notice",
+    "name": "Cold & Wet Weather Activation",
+    "kind": "list",
+    "what": "市政府启动了天气收容，但页面读不成地点列表，网站先放了官方链接",
+    "url": "https://www.sf.gov/departments--homelessness-and-supportive-housing"
+   }
+  ]
+ },
+ "pending": true
 }
