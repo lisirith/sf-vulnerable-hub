@@ -1,8 +1,8 @@
 {
- "today": "2026-12-30",
+ "today": "2027-01-01",
  "publish": true,
  "total": 91,
- "confirmed": 54,
+ "confirmed": 56,
  "changes": [],
  "held": [],
  "review": [
@@ -108,11 +108,11 @@
    "why": "网站要求人工验证（HTTP 202）"
   },
   {
-   "url": "https://sf.gov/location/behavioral-health-access-center-bhac",
+   "url": "https://www.sf.gov/resource/2024/get-person-homelessness-help-san-francisco",
    "why": "网站要求人工验证（HTTP 202）"
   },
   {
-   "url": "https://www.sf.gov/resource/2024/get-person-homelessness-help-san-francisco",
+   "url": "https://sf.gov/location/behavioral-health-access-center-bhac",
    "why": "网站要求人工验证（HTTP 202）"
   },
   {
@@ -122,14 +122,6 @@
   {
    "url": "https://svdp-sf.org/contact-us/",
    "why": "HTTP 403"
-  },
-  {
-   "url": "https://felton.org/social-services/adult/mother-browns-kitchen/",
-   "why": "超时"
-  },
-  {
-   "url": "https://felton.org/social-services/adult/bayview-drop-in-center",
-   "why": "超时"
   }
  ]
 }
